@@ -66,9 +66,10 @@ step "4/4 Проверка сайта"
 # Байтовая сверка: коды 200 не доказывают, что отдана новая версия.
 # vendor/*.js сверяем так же, а не кодом 200: обрезанная копия библиотеки
 # отдаётся с кодом 200, блок снимков от неё молча вернётся к обычной сетке,
-# и по виду страницы этого не заметить.
+# и по виду страницы этого не заметить. То же у faberge.woff2: не доехал файл —
+# и все заголовки сайта тихо встают в Georgia, скрипт при кодах 200 этого не увидит.
 for f in styles.css index.html motion.css motion-scroll.css motion.js \
-         shots-pin.js shots-pin.css \
+         shots-pin.js shots-pin.css assets/fonts/faberge.woff2 \
          vendor/gsap.min.js vendor/ScrollTrigger.min.js; do
   curl -sS --max-time 25 -H 'Cache-Control: no-cache' "$SITE/$f?d=$want" \
     | cmp -s - "$f" || die "$f на домене не совпадает с локальным — отдаётся другая версия"
