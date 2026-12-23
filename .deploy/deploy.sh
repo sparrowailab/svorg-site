@@ -78,6 +78,7 @@ for path in /cases/mpshine.html /cases/vag-motor.html /cases/warehouse-returns.h
             /cases/cosmetology.html /assets/sparrow-mark-dark.svg \
             /assets/hero-photo5.jpg /assets/about-photo11.jpg \
             /assets/vag-engine.webp /assets/rhythm-ui.jpg /assets/llmtokenapi.png \
+            /assets/warehouse-dashboard.jpg /assets/warehouse-inspections.jpg /assets/warehouse-avito-bot.jpg \
             /assets/mp-hero.jpg /assets/mp-anom.jpg /assets/mp-queue.jpg; do
   code=$(http "$path"); [ "$code" = "200" ] || die "$path отдаёт $code"
   printf '  %-32s %s\n' "$path" "$code"
