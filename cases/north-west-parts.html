@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>North West Parts · Sparrow</title>
 <meta name="description" content="Идеальный склад без пересортицы на 19 000 SKU. ИИ-инвентаризация в e-commerce авто-запчастей. −89% возвратов." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
@@ -23,164 +23,306 @@
 <meta name="twitter:description" content="Идеальный склад без пересортицы на 19 000 SKU. ИИ-инвентаризация в e-commerce авто-запчастей. −89% возвратов." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/cases/north-west-parts.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="../assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../motion.css?v=11" />
-<link rel="stylesheet" href="../motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20" />
+<script src="../motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="../index.html">
       <img class="brand-mark" src="../assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="../products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="../cases.html" class="active"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="../about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="../about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="../cases.html" class="is-active">Кейсы</a>
+      <a href="../products.html">Продукты</a>
+      <a href="../index.html#formats">Услуги и цены</a>
+      <a href="../about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<div class="container">
-  <nav class="breadcrumbs">
-    <a href="../cases.html">Кейсы</a><span class="sep"><span class="arr">→</span></span><span>E-COMMERCE&nbsp;· АВТОЗАПЧАСТИ</span>
-  </nav>
-</div>
+<main id="top">
 
-<section class="container case-hero" data-screen-label="Case · North West Parts">
-  <div class="cat"><span>E-COMMERCE</span><span class="dot">·</span><span>АВТОЗАПЧАСТИ</span></div>
-  <h1 style="view-transition-name:case-north-west-parts">North West Parts</h1>
-  <div class="sub">Продажа оригинальных автозапчастей из Европы и США. Со склада на 19&nbsp;000&nbsp;SKU перестала уезжать не та деталь.</div>
-  <div class="case-meta"><span>2024</span><span class="dot">·</span><span>4&nbsp;месяца</span><span class="dot">·</span><span>Архитектор и разработчик</span></div>
-  
-</section>
-
-<section class="container">
-  <div class="metrics-grid">
-    <div class="metric-card ochre"><div class="num mono">0%</div><div class="lbl">Ошибок по наличию</div></div><div class="metric-card"><div class="num mono">−89%</div><div class="lbl">Возвратов из-за пересортицы&nbsp;· 9% → 1%</div></div><div class="metric-card"><div class="num mono">4&nbsp;мин</div><div class="lbl">Обработка заказа</div></div><div class="metric-card"><div class="num mono">+700%</div><div class="lbl">Заказов в день&nbsp;· 35 → 280</div></div>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Проблема</div>
-  <h2>Склад на 19&nbsp;000&nbsp;позиций никто не держал в голове.</h2>
-  <ul class="pain-list"><li>19&nbsp;000&nbsp;артикулов — вручную за ними не уследить.</li><li>Менеджеры тратили 40&#8288;–&#8288;60&nbsp;минут на одну заявку.</li><li>В 18% заказов продавали то, чего на складе уже не было.</li><li>9% заказов возвращались: со склада уезжала не та деталь.</li></ul>
-</section>
-
-<section class="container section">
-    <div class="label">Решение</div>
-    <h2>Робот сам сверяет деталь с машиной.</h2>
-    <div class="solution-grid"><div class="sol-card"><div class="t">Live-синхронизация</div><div class="d">Обновление остатков каждые 60&nbsp;минут, мгновенная проверка наличия.</div></div><div class="sol-card"><div class="t">VIN-проверка</div><div class="d">Робот разбирает VIN и сам проверяет, подойдёт ли деталь к этой машине.</div></div><div class="sol-card"><div class="t">Полный цикл</div><div class="d">Консультация, расчёт доставки, оформление, трек-номер.</div></div></div>
-  </section>
-
-<section class="container section">
-  <div class="label">Технологии</div>
-  <div class="tech-row"><span class="tech">1С:Предприятие</span><span class="tech">VIN-декодер NHTSA</span><span class="tech">ЮKassa</span></div>
-</section>
-
-<section class="container section">
-  <div class="label">Результаты</div>
-  <h2>До и после</h2>
-  <table class="compare">
-    <thead><tr><th>Показатель</th><th>До</th><th>После</th><th>Изменение</th></tr></thead>
-    <tbody>
-      <tr><td>Время обработки заявки</td><td class="num">45&nbsp;мин</td><td class="num">4&nbsp;мин</td><td>−91%</td></tr><tr><td>Ошибки по наличию</td><td class="num">18%</td><td class="num">0%</td><td>−100%</td></tr><tr><td>Заказов в день</td><td class="num">35</td><td class="num">280</td><td>+700%</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section class="container lesson">
-  <div class="label">Что я понял на этом проекте</div>
-  <p>Никакая нейросеть не спасёт, если данные о складе неактуальны. Половина работы здесь — не ИИ, а инженерия данных: чистый и свежий контур 1С оказался важнее, чем выбор модели.</p>
-</section>
-
-<section class="container period">
-  <div class="label">Период и формат работы</div>
-  <p>2024&nbsp;год, около четырёх месяцев работы. Я отвечал за архитектуру, интеграцию с 1С и сборку логики VIN-валидации; на стороне клиента работали техдиректор и складская служба.</p><p>Команда: я плюс один backend-разработчик на интеграциях с ЮKassa и логистическими сервисами.</p>
-</section>
-
-<section class="container cta-row">
-  <div class="related">
-    <h3>Похожие кейсы</h3>
-    <div class="related-list">
-    <a class="related-card" href="wowmebel.html">
-      <div class="rc-cat">E-commerce&nbsp;· Производство</div>
-      <div class="rc-title">WowМебель</div>
-      <div class="rc-sub">ИИ-ассистент продаж 24/7.</div>
-    </a>
-    <a class="related-card" href="werman.html">
-      <div class="rc-cat">Производство&nbsp;· B2B</div>
-      <div class="rc-title">Werman</div>
-      <div class="rc-sub">ИИ-инженер для подбора станков.</div>
-    </a></div>
-  </div>
-  <div class="contact-card">
-    <h3>Если у вас со склада уезжает не та деталь</h3>
-    <p>Расскажу, как мы вычищали складской контур и почему без этого ИИ здесь не работает. Посчитаем, во что вам обходится ваш процент возвратов.</p>
-    <a href="../about.html#contacts" class="btn-primary">Связаться</a>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="../assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="../products.html">Продукты</a></li>
-          <li><a href="../cases.html">Кейсы</a></li>
-          <li><a href="../about.html">О себе</a></li>
-          <li><a href="../about.html#contacts">Контакты</a></li>
-        </ul>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
-        </ul>
-      </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">/&nbsp;рабочий принцип</div>
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+      </svg>
+    </div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <a href="../cases.html">Кейсы</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">North West Parts</span>
+      </nav>
+      <div class="page-eyebrow">E-commerce · Автозапчасти</div>
+      <h1 class="page-title" style="view-transition-name:case-north-west-parts">North West Parts</h1>
+      <p class="page-sub">Продажа оригинальных автозапчастей из Европы и США. Со склада на 19&nbsp;000&nbsp;SKU перестала уезжать не та деталь.</p>
+      <div class="case-meta-row">
+        <span class="sc-tag mono">2024</span>
+        <span class="sc-tag mono">4&nbsp;месяца</span>
+        <span class="sc-tag">Архитектор и разработчик</span>
       </div>
     </div>
+  </section>
+
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="case-metrics-grid cols-4">
+        <div class="cm-card is-accent spotlight-box" data-reveal style="--d:0">
+          <div class="cm-val mono">0%</div>
+          <div class="cm-lbl">Ошибок по наличию</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:1">
+          <div class="cm-val mono">−89%</div>
+          <div class="cm-lbl">Возвратов из-за пересортицы · 9% → 1%</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:2">
+          <div class="cm-val mono">4&nbsp;мин</div>
+          <div class="cm-lbl">Обработка заказа</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:3">
+          <div class="cm-val mono">+700%</div>
+          <div class="cm-lbl">Заказов в день · 35 → 280</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Проблема</div>
+      <h2 class="cs-title">Склад на 19&nbsp;000&nbsp;позиций никто не держал в голове.</h2>
+      <div class="pain-list">
+        <div class="pain-item spotlight-box" data-reveal style="--d:0">
+          <div class="pi-num">01</div>
+          <div class="pi-title">19&nbsp;000&nbsp;артикулов: вручную за ними не уследить.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:1">
+          <div class="pi-num">02</div>
+          <div class="pi-title">Менеджеры тратили 40&#8288;–&#8288;60&nbsp;минут на одну заявку.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:2">
+          <div class="pi-num">03</div>
+          <div class="pi-title">В 18% заказов продавали то, чего на складе уже не было.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:3">
+          <div class="pi-num">04</div>
+          <div class="pi-title">9% заказов возвращались: со склада уезжала не та деталь.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Решение</div>
+      <h2 class="cs-title">Робот сам сверяет деталь с машиной.</h2>
+      <div class="sol-grid">
+        <div class="sol-card spotlight-box" data-reveal style="--d:0">
+          <div class="sc-num">01</div>
+          <h3>Live-синхронизация</h3>
+          <p>Обновление остатков каждые 60&nbsp;минут, мгновенная проверка наличия.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:1">
+          <div class="sc-num">02</div>
+          <h3>VIN-проверка</h3>
+          <p>Робот разбирает VIN и сам проверяет, подойдёт ли деталь к этой машине.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:2">
+          <div class="sc-num">03</div>
+          <h3>Полный цикл</h3>
+          <p>Консультация, расчёт доставки, оформление, трек-номер.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:34px;">
+        <div class="cs-label">Технологии</div>
+        <div class="tech-row">
+          <span class="tech-pill">1С:Предприятие</span>
+          <span class="tech-pill">VIN-декодер NHTSA</span>
+          <span class="tech-pill">ЮKassa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Результаты</div>
+      <h2 class="cs-title">До и после</h2>
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Показатель</th>
+              <th>До</th>
+              <th>После</th>
+              <th>Изменение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Время обработки заявки</td>
+              <td class="mono">45&nbsp;мин</td>
+              <td class="mono is-after">4&nbsp;мин</td>
+              <td class="mono">−91%</td>
+            </tr>
+            <tr>
+              <td>Ошибки по наличию</td>
+              <td class="mono">18%</td>
+              <td class="mono is-after">0%</td>
+              <td class="mono">−100%</td>
+            </tr>
+            <tr>
+              <td>Заказов в день</td>
+              <td class="mono">35</td>
+              <td class="mono is-after">280</td>
+              <td class="mono">+700%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap" style="display:flex;flex-direction:column;gap:18px;">
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <div class="cs-label" style="color:var(--lime);">Что я понял на этом проекте</div>
+        <p>Никакая нейросеть не спасёт, если данные о складе неактуальны. Половина работы здесь не ИИ, а инженерия данных: чистый и свежий контур 1С оказался важнее, чем выбор модели.</p>
+      </div>
+
+      <div class="period-card spotlight-box" data-reveal>
+        <div class="cs-label">Период и формат работы</div>
+        <div class="prose">
+          <p>2024&nbsp;год, около четырёх месяцев работы. Я отвечал за архитектуру, интеграцию с 1С и сборку логики VIN-валидации; на стороне клиента работали техдиректор и складская служба.</p>
+          <p>Команда: я плюс один backend-разработчик на интеграциях с ЮKassa и логистическими сервисами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="related-cta-grid">
+        <div>
+          <div class="cs-label">Похожие кейсы</div>
+          <div class="related-list">
+            <a class="related-item spotlight-box" href="wowmebel.html">
+              <div>
+                <div class="ri-title">WowМебель</div>
+                <div class="ri-meta">E-commerce · Производство · ИИ-ассистент продаж 24/7</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+            <a class="related-item spotlight-box" href="werman.html">
+              <div>
+                <div class="ri-title">Werman</div>
+                <div class="ri-meta">Производство · B2B · ИИ-инженер для подбора станков</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <h3>Если у вас со склада уезжает не та деталь</h3>
+            <p>Расскажу, как мы вычищали складской контур и почему без этого ИИ здесь не работает. Посчитаем, во что вам обходится ваш процент возвратов.</p>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Связаться</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Написать в Telegram</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="../assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="../cases.html">Кейсы (15)</a></li>
+          <li><a href="../products.html">Продукты (5)</a></li>
+          <li><a href="../about.html">О себе</a></li>
+          <li><a href="../lessons.html">Разборы неудач</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="../products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
+      </div>
+    </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="../motion.js?v=11" defer></script>
 </body>
 </html>

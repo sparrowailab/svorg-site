@@ -3,330 +3,458 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
-<title>MPShine · Sparrow</title>
-<meta name="description" content="Замена Excel-макросов на единую операционную систему для склада селлера маркетплейсов. Real-time заработок, защита от приписок, биллинг для фулфилмента." />
+<title>MPShine · Промышленная ERP / WMS-платформа склада · Sparrow</title>
+<meta name="description" content="Операционная платформа склада и трёх маркетплейсов: веб-кабинеты, приложения под iOS и Android, адресное хранение, BarTender, МПС-прогноз v2 и биллинг для фулфилмента." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
 <meta property="og:site_name" content="Sparrow" />
-<meta property="og:title" content="MPShine · Sparrow" />
-<meta property="og:description" content="Замена Excel-макросов на единую операционную систему для склада селлера маркетплейсов. Real-time заработок, защита от приписок, биллинг для фулфилмента." />
+<meta property="og:title" content="MPShine · Промышленная ERP / WMS-платформа склада · Sparrow" />
+<meta property="og:description" content="Операционная платформа склада и трёх маркетплейсов: веб-кабинеты, приложения под iOS и Android, адресное хранение, BarTender, МПС-прогноз v2 и биллинг для фулфилмента." />
 <meta property="og:url" content="https://sparrow-ai.tech/cases/mpshine.html" />
 <meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 <meta property="og:image:alt" content="Воробей · знак Sparrow" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="MPShine · Sparrow" />
-<meta name="twitter:description" content="Замена Excel-макросов на единую операционную систему для склада селлера маркетплейсов. Real-time заработок, защита от приписок, биллинг для фулфилмента." />
+<meta name="twitter:title" content="MPShine · Промышленная ERP / WMS-платформа склада · Sparrow" />
+<meta name="twitter:description" content="Операционная платформа склада и трёх маркетплейсов: веб-кабинеты, приложения под iOS и Android, адресное хранение, BarTender, МПС-прогноз v2 и биллинг для фулфилмента." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/cases/mpshine.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="../assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../motion.css?v=11" />
-<link rel="stylesheet" href="../motion-scroll.css?v=11" />
-<link rel="stylesheet" href="../shots-pin.css?v=6" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20" />
+<script src="../motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<!-- ====== NAVBAR ====== -->
-<header class="nav">
-  <div class="container nav-inner">
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="../index.html">
       <img class="brand-mark" src="../assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="../products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="../cases.html" class="active"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="../about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="../about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="../cases.html" class="is-active">Кейсы</a>
+      <a href="../products.html">Продукты</a>
+      <a href="../index.html#formats">Услуги и цены</a>
+      <a href="../about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<!-- ====== BREADCRUMBS ====== -->
-<div class="container">
-  <nav class="breadcrumbs">
-    <a href="../cases.html">Кейсы</a><span class="sep"><span class="arr">→</span></span><span>Флагман</span>
-  </nav>
-</div>
-
-<!-- ====== HERO ====== -->
-<section class="container mpshine-hero" data-screen-label="01 Hero">
-  <div class="cat"><span>СКЛАДСКАЯ АВТОМАТИЗАЦИЯ</span><span class="dot">·</span><span>МАРКЕТПЛЕЙСЫ</span><span class="dot">·</span><span>ФУЛФИЛМЕНТ</span></div>
-  <h1 style="view-transition-name:case-mpshine">MPShine</h1>
-  <div class="sub">Весь склад держался на двух файлах Excel с макросами. Теперь это одна система, в которой работают с телефона и с компьютера: реальное время для упаковщика, мониторинг для менеджера, биллинг для&nbsp;владельца.</div>
-  <div class="meta">
-    <span>2026</span><span class="dot">·</span><span>Внутренняя система клиента</span><span class="dot">·</span><span>Веб-кабинет, телефон и&nbsp;приложение склада</span>
-  </div>
-</section>
-
-<!-- ====== METRICS ====== -->
-<section class="container">
-  <div class="metrics-grid three">
-    <div class="metric-card ochre">
-      <div class="num mono">20&nbsp;листов</div>
-      <div class="lbl">Excel-макросов заменила одна система</div>
-      <div class="num-sub">было&nbsp;· два файла и ручной перенос между ними</div>
+<main>
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.065)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+      </svg>
     </div>
-    <div class="metric-card">
-      <div class="num mono">Real-time</div>
-      <div class="lbl">Видимость заработка для сотрудника</div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a>
+        <span class="bc-sep" aria-hidden="true">/</span>
+        <a href="../cases.html">Кейсы</a>
+        <span class="bc-sep" aria-hidden="true">/</span>
+        <span class="bc-curr">MPShine</span>
+      </nav>
+      <div class="page-eyebrow">Флагман · Промышленная ERP / WMS-платформа · 2024-2026</div>
+      <h1 class="page-title" style="view-transition-name:case-mpshine">MPShine</h1>
+      <p class="page-sub">Операционная платформа склада и трёх маркетплейсов. Начиналось с замены двадцати листов Excel-макросов, а выросло в промышленную ERP-систему: веб-кабинеты, нативные приложения под iOS и Android, адресное хранение по полкам, печать через BarTender, МПС-прогноз поставок v2 и биллинг для сторонних заказчиков фулфилмента.</p>
     </div>
-    <div class="metric-card">
-      <div class="num mono">0</div>
-      <div class="lbl">Расчёт зарплаты вручную</div>
-      <div class="num-sub">было&nbsp;· раз в&nbsp;месяц по&nbsp;Excel</div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ====== TOCHKA A ====== -->
-<section class="container section">
-  <div class="label">До внедрения</div>
-  <h2>Склад держался на&nbsp;Excel-макросах.</h2>
-  <div class="long-body">
-    <p>Бизнес-модель клиента: закупка у поставщиков, собственный склад, упаковка и отгрузка на Ozon и Wildberries. Параллельно идут услуги фулфилмента для других селлеров, чьи товары проходят через тот же склад.</p>
-    <p>Всё хозяйство держалось на россыпи Excel-макросов: под каждую операцию свой файл и ручной перенос данных между ними. Заработок упаковщиков считали <strong>в конце месяца</strong> по таблице, поэтому человек весь месяц не знал, сколько уже заработал, и переставал стараться.</p>
-    <p>Защиты от приписок не было: можно ввести «упаковал 700&nbsp;терок», когда на первичном складе их 400, и никто не заметит до сверки. Пересортицы, недостачи и переупаковки всплывали через несколько дней после факта и превращались в расследование по нескольким файлам.</p>
-  </div>
-</section>
-
-<!-- ====== ROLE-BY-ROLE ====== -->
-<section class="container section" data-screen-label="02 Roles intro">
-  <div class="label">Что изменилось для каждой роли</div>
-  <h2>Пять ролей, у каждой свой экран.</h2>
-  <div class="section-sub">Приёмщик, сборщик, упаковщик, менеджер и&nbsp;кабинет заказчика работают в разных экранах одной системы. Ниже три разбора: упаковщик, менеджер и&nbsp;владелец, который видит всё сразу.</div>
-</section>
-
-<!-- 6.1 Упаковщик -->
-<section class="container role-block" data-screen-label="03 Role · Упаковщик">
-  <div class="num-label">01</div>
-  <h3>Упаковщик.</h3>
-  <div class="role-sub">Ясная работа, виден заработок.</div>
-  <div class="role-split">
-  <div class="long-body">
-    <p>Упаковщик на складе работает руками. Электронная таблица для него лишний барьер: он не видит, сколько уже заработал, и работает вслепую.</p>
-    <p>Теперь упаковщик открывает свой рабочий день в веб-приложении на телефоне и сканирует штрих-коды камерой: каждое действие сразу уходит в систему. На экране у него счётчик заработанных денег в реальном времени, а что делать дальше, система подсказывает сама.</p>
-    <p>Упаковщик может запросить аванс одним нажатием, видит свой график смен, знает свою месячную статистику.</p>
-  </div>
-  <figure class="role-shot">
-    <span class="rs-pic"><a class="shot-zoom" href="../assets/mp-packer.jpg" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/mp-packer.jpg" alt="MPShine на телефоне упаковщика: заработок за смену, кнопка начала упаковки и история по дням" loading="lazy" width="390" height="844" /></a></span>
-    <figcaption>Экран упаковщика на телефоне: заработок за смену сверху, история по дням ниже. Нажмите, чтобы открыть целиком.</figcaption>
-  </figure>
-  </div>
-  <div class="solution-grid">
-    <div class="sol-card"><div class="t">Телефон, браузер или компьютер</div><div class="d">Одна и та же работа на любом устройстве: сайт в браузере, приложение склада на телефоне, рабочий компьютер на складе. Штрих-коды — камерой телефона или сканером-пистолетом.</div></div>
-    <div class="sol-card"><div class="t">Заработок в реальном времени</div><div class="d">Счётчик обновляется после каждого сканирования. Сотрудник видит свой доход прямо в течение смены.</div></div>
-    <div class="sol-card"><div class="t">Подсказки следующих действий</div><div class="d">Система ведёт упаковщика по очереди задач, не давая ему думать «что делать дальше».</div></div>
-    <div class="sol-card"><div class="t">Запрос аванса в один клик</div><div class="d">Не нужно ловить менеджера в коридоре. Заявка отправляется в систему, менеджер подтверждает с любой суммой.</div></div>
-  </div>
-</section>
-
-<!-- 6.2 Менеджер -->
-<section class="container role-block" data-screen-label="04 Role · Менеджер">
-  <div class="num-label">02</div>
-  <h3>Менеджер.</h3>
-  <div class="role-sub">Видеть всё сразу, не разбираться постфактум.</div>
-  <div class="long-body">
-    <p>Раньше менеджер узнавал о приписках, недостачах и пересортицах через несколько дней, при сверке Excel-файлов. Сейчас аномалии прилетают в Telegram сразу: кто, что, во сколько, на какой смене.</p>
-    <p>Менеджер видит активность каждого упаковщика в реальном времени. Может закрыть смену сотрудника, который забыл нажать «я ушёл». Подтверждает аванс одним кликом. Назначает перепроверку конкретных артикулов конкретным сотрудникам.</p>
-  </div>
-  <div class="solution-grid">
-    <div class="sol-card"><div class="t">Telegram-уведомления об аномалиях</div><div class="d">Приписки и недостачи видно сразу. В сообщении — кто, что и когда.</div></div>
-    <div class="sol-card"><div class="t">Дашборд по сотрудникам</div><div class="d">Видимость активности всей смены в одном экране. Кто работает, что делает, сколько уже заработал.</div></div>
-    <div class="sol-card"><div class="t">Документная ревизия склада</div><div class="d">Полная инвентаризация с разделением на излишки и недостачу. Несколько упаковщиков работают параллельно, каждому оплачиваются свои строки.</div></div>
-    <div class="sol-card"><div class="t">Одобрение выплат</div><div class="d">Аванс или плановая выплата — в один клик. С произвольной суммой или по графику периода.</div></div>
-  </div>
-</section>
-
-<!-- 6.3 Владелец -->
-<section class="container role-block" data-screen-label="05 Role · Владелец">
-  <div class="num-label">03</div>
-  <h3>Владелец.</h3>
-  <div class="role-sub">Складской сервис превратился в&nbsp;продукт.</div>
-  <div class="long-body">
-    <p>Клиент оказывает услуги фулфилмента другим селлерам: упаковывает их товары на своём складе. Внутри компании это отдельный бизнес со своей экономикой.</p>
-    <p>В систему встроен <strong>личный кабинет заказчика&nbsp;ФФ</strong>: каждый клиент видит свои операции, баланс, может оплачивать счета с автоматической комиссией. Это превратило складскую функцию из внутреннего инструмента в полноценный сервис с биллингом и юридической документацией.</p>
-  </div>
-  <div class="solution-grid">
-    <div class="sol-card"><div class="t">Личный кабинет клиента ФФ</div><div class="d">Каждый заказчик видит свои операции в реальном времени, баланс, историю списаний и зачислений.</div></div>
-    <div class="sol-card"><div class="t">Автоматические счета и комиссия</div><div class="d">Счёт формируется автоматически с комиссией 10%, PDF-документ генерируется с реквизитами и подписями.</div></div>
-    <div class="sol-card"><div class="t">Лимит долга и soft-блокировка</div><div class="d">Когда долг клиента превышает лимит, упаковка его товаров приостанавливается. Ревизия при этом продолжает работать.</div></div>
-    <div class="sol-card"><div class="t">Интеграция с Ozon</div><div class="d">Двусторонняя синхронизация с маркетплейсом: остатки, заказы, отгрузки. Без ручного импорта-экспорта файлов.</div></div>
-  </div>
-</section>
-
-<!-- ====== SHOTS ====== -->
-<section class="container section shots-section" data-screen-label="06 Интерфейс">
-  <div class="label">Интерфейс</div>
-  <h2>Как это выглядит.</h2>
-  <div class="section-sub">Три экрана системы: общий кабинет, разбор аномалий и очередь упаковки. Данные на снимках демонстрационные.</div>
-  <div class="shots-grid full">
-    <figure class="shot-frame">
-      <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url mono">MPShine&nbsp;· кабинет менеджера</span></div>
-      <div class="shot-pic"><a class="shot-zoom" href="../assets/mp-hero.jpg" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/mp-hero.jpg" alt="MPShine · кабинет менеджера: сводка по складу, заявки на аванс, подтверждение приходов и экран упаковщика на телефоне рядом" loading="lazy" width="1200" height="900" /></a></div>
-      <figcaption>Кабинет менеджера и телефон упаковщика&nbsp;— одна система. Слева сводка по складу, справа рабочий экран смены.<span class="zoom-hint">Нажмите, чтобы открыть снимок целиком</span></figcaption>
-    </figure>
-    <figure class="shot-frame">
-      <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url mono">MPShine&nbsp;· аномалии</span></div>
-      <div class="shot-pic"><a class="shot-zoom" href="../assets/mp-anom.jpg" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/mp-anom.jpg" alt="MPShine · аномалии упаковки: список задач на проверку с временем, исполнителем и статусом" loading="lazy" width="1200" height="750" /></a></div>
-      <figcaption>Аномалии и пересорт видно в день, когда они случились, а не через неделю при сверке файлов.<span class="zoom-hint">Нажмите, чтобы открыть снимок целиком</span></figcaption>
-    </figure>
-    <figure class="shot-frame">
-      <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url mono">MPShine&nbsp;· очередь упаковки</span></div>
-      <div class="shot-pic"><a class="shot-zoom" href="../assets/mp-queue.jpg" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/mp-queue.jpg" alt="MPShine · очередь упаковки: заказы с прогрессом, остатком и комментарием менеджера" loading="lazy" width="1200" height="750" /></a></div>
-      <figcaption>Очередь упаковки&nbsp;— система сама выдаёт следующий заказ, упаковщику не нужно выбирать.<span class="zoom-hint">Нажмите, чтобы открыть снимок целиком</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- ====== TURNING POINTS ====== -->
-<section class="container section" data-screen-label="06 Turning points">
-  <div class="label">Поворотные моменты проекта</div>
-  <h2>Где проект менял курс.</h2>
-  <div class="section-sub">Большой проект состоит из решений, принятых там, где «как было задумано» столкнулось с реальностью. Три таких места в этом кейсе.</div>
-
-  <div class="turning-point">
-    <div class="num-label">01</div>
-    <h3>Защита от приписок перестала блокировать ввод.</h3>
-    <div class="tp-body">
-      <p>Изначально логика была такая: упаковщик пытается списать больше, чем есть на остатке, — ввод блокируется. На практике это сломалось сразу: поставщик мог прислать 515&nbsp;шт вместо заказанных 500, и упаковщик честно работал с фактом. Блокировка останавливала реальную работу.</p>
-      <p>Поменяли принцип: уходим в минус, <strong>обязательно</strong> уведомляем менеджера. Это превратило защиту из жёсткой стенки в детектор аномалий. Сейчас я применяю этот же принцип в других проектах: не блокировать пользователя, но видеть отклонения от нормы.</p>
-    </div>
-  </div>
-
-  <div class="turning-point">
-    <div class="num-label">02</div>
-    <h3>Учётная система превратилась в биллинговую платформу.</h3>
-    <div class="tp-body">
-      <p>Стартовали с задачи учёта упаковки. По ходу проекта выяснилось, что услуги фулфилмента сторонним селлерам — это отдельный бизнес со своей экономикой. Каждой операции нужны две цены: одна сотруднику (расценка), другая клиенту (комиссионная стоимость услуги).</p>
-      <p>Добавили вторую цену в модель расценки, появились личный кабинет заказчика, счета, оплаты, лимиты долга. Один продукт незаметно стал двумя: учётным для своих и сервисным для клиентов.</p>
-    </div>
-  </div>
-
-  <div class="turning-point">
-    <div class="num-label">03</div>
-    <h3>Под одним словом «пересчёт» жили три разных сценария.</h3>
-    <div class="tp-body">
-      <p>Изначально «пересчёт» был одной кнопкой: счётчик, который начисляет деньги упаковщику. На живом складе выяснилось, что под этим словом живут три разные процедуры: полная документная ревизия с протоколом, поштучная приёмка нового товара с размещением на полки и стихийный пересчёт по запросу менеджера.</p>
-      <p>Разделили на три отдельных интерфейса с разной логикой работы и разными правами доступа. Это сняло половину путаницы у менеджера.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ====== TECH ====== -->
-<section class="container section">
-  <div class="label">Технологии</div>
-  <div class="tech-row">
-    <span class="tech">Django 5</span>
-    <span class="tech">PostgreSQL</span>
-    <span class="tech">Docker</span>
-    <span class="tech">Ozon API</span>
-    <span class="tech">Telegram Bot API</span>
-    <span class="tech">Camera API</span>
-    <span class="tech">Reportlab (PDF)</span>
-    <span class="tech">Openpyxl (Excel)</span>
-  </div>
-</section>
-
-<!-- ====== REFLECTION ====== -->
-<section class="container reflection-block" data-screen-label="07 Reflection">
-  <div class="label">Рефлексия</div>
-  <div class="body">
-    <p>Упаковщику не нужно знать, что такое PackagingSession и StockMovement. Ему нужно отсканировать штрих-код и увидеть, сколько он за это заработал. Всю сложность ролей мы убрали внутрь: снаружи у каждого свой короткий экран, и система сама ведёт человека по шагам.</p>
-    <p>Снаружи это выглядит как одна система, а внутри их несколько: учёт для своих, сервис для клиентов фулфилмента, биллинг. Держит их вместе общее доменное ядро. Попытка собрать «одно решение для всех» развалилась бы здесь на первой же роли.</p>
-  </div>
-</section>
-
-<!-- ====== CTA ====== -->
-<section class="container cta-row">
-  <div class="related">
-    <h3>Похожие кейсы</h3>
-    <div class="related-list">
-      <a class="related-card" href="north-west-parts.html">
-        <div class="rc-cat">E-commerce&nbsp;· Автозапчасти</div>
-        <div class="rc-title">North West Parts</div>
-        <div class="rc-sub">Идеальный склад без пересортицы на 19&nbsp;000&nbsp;SKU.</div>
-      </a>
-      <a class="related-card" href="ozon-unit.html">
-        <div class="rc-cat">Свой продукт&nbsp;· Для селлеров</div>
-        <div class="rc-title">Ozon-юнит</div>
-        <div class="rc-sub">Юнит-экономика с учётом 15+&nbsp;статей расходов.</div>
-      </a>
-    </div>
-  </div>
-  <div class="contact-card">
-    <h3>Склад, который держится на одном файле Excel</h3>
-    <p>Покажу, как выглядят пять ролей изнутри и во что обошлось перевести людей с макросов. Сроки и бюджет назову честно, вместе с тем, что пошло не так.</p>
-    <a href="../about.html#contacts" class="btn-primary">Связаться</a>
-  </div>
-</section>
-
-<!-- ====== FOOTER ====== -->
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="../assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="case-metrics-grid cols-4">
+        <div class="cm-card is-accent spotlight-box" data-reveal style="--d:0">
+          <div class="cm-val mono">Web + App</div>
+          <div class="cm-lbl">Веб-кабинеты + iOS и Android приложения склада</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:1">
+          <div class="cm-val mono">1 277</div>
+          <div class="cm-lbl">Коммитов в боевой кодовой базе (5 Docker-контейнеров)</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:2">
+          <div class="cm-val mono">424+</div>
+          <div class="cm-lbl">Автоконтролей CI и финансовых инвариантов баланса</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:3">
+          <div class="cm-val mono">3 площадки</div>
+          <div class="cm-lbl">Ozon, Wildberries и Яндекс Маркет в одном контуре</div>
+        </div>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="../products.html">Продукты</a></li>
-          <li><a href="../cases.html">Кейсы</a></li>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">До внедрения</div>
+      <h2 class="cs-title">Склад держался на двадцати листах Excel-макросов.</h2>
+      <p class="cs-sub">Бизнес-модель заказчика: закупка у поставщиков, собственный склад, упаковка и отгрузка на Ozon, Wildberries и Яндекс Маркет. Параллельно через этот же склад проходят товары сторонних селлеров по услуге фулфилмента.</p>
+      <div class="pain-list">
+        <div class="pain-item spotlight-box" data-reveal style="--d:0">
+          <span class="pi-num">01</span>
+          <div class="pi-title">20 листов макросов и два файла</div>
+          <div class="pi-desc">Под каждую операцию жил отдельный файл, а данные между ними сотрудники переносили руками.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:1">
+          <span class="pi-num">02</span>
+          <div class="pi-title">Зарплата упаковщиков раз в месяц</div>
+          <div class="pi-desc">Сотрудник весь месяц не знал, сколько уже заработал, работал вслепую и терял мотивацию к середине смены.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:2">
+          <span class="pi-num">03</span>
+          <div class="pi-title">Нет защиты от приписок</div>
+          <div class="pi-desc">В таблицу можно было записать «упаковал 700 штук», когда на первичном складе их лежало 400, и расхождение вскрывалось только при сверке.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:3">
+          <span class="pi-num">04</span>
+          <div class="pi-title">Позднее обнаружение пересорта</div>
+          <div class="pi-desc">Недостачи, переупаковки и ошибки по артикулам всплывали через несколько дней и превращались в разбор архивов по нескольким таблицам.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Архитектура и роли</div>
+      <h2 class="cs-title">Пять ролей и два мобильных приложения.</h2>
+      <p class="cs-sub">Приёмщик, сборщик, упаковщик, менеджер и заказчик фулфилмента работают в своих экранах внутри единого доменного ядра. Никому не нужно видеть лишние поля, но все действия сразу попадают в общий контур.</p>
+
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <div class="role-card spotlight-box" data-reveal style="--d:0">
+          <div class="role-split">
+            <div style="display: flex; flex-direction: column; gap: 14px;">
+              <div class="cs-label" style="margin-bottom: 0;">01 · Упаковщик и сотрудник смены</div>
+              <h3 style="font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1;">Ясная работа, заработок виден сразу.</h3>
+              <div class="prose">
+                <p>Упаковщик на складе работает руками: таблицы для него лишний барьер. Теперь он открывает смену в мобильном приложении или веб-кабинете и сканирует штрихкоды камерой телефона или сканером-пистолетом.</p>
+                <p>Каждое сканирование сразу обновляет счётчик заработка в реальном времени. Система сама подсказывает следующую задачу из очереди, показывает статистику смены и даёт запросить аванс в один клик.</p>
+              </div>
+              <div class="sol-grid cols-2">
+                <div class="sol-card">
+                  <span class="sc-num">01</span>
+                  <h3>Нативные приложения</h3>
+                  <p>Отдельные сборки под iOS (TestFlight) и Android (0.5.35) плюс веб-версия для терминалов на столах.</p>
+                </div>
+                <div class="sol-card">
+                  <span class="sc-num">02</span>
+                  <h3>Счётчик и аванс в клик</h3>
+                  <p>Доход обновляется после каждого ШК, а заявку на аванс не нужно согласовывать в коридоре.</p>
+                </div>
+              </div>
+            </div>
+            <div class="role-phone-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран упаковщика MPShine в полном размере">
+              <img src="../assets/mp-packer.jpg" alt="MPShine на телефоне упаковщика: заработок за смену, кнопка начала упаковки и история по дням" loading="lazy" />
+              <span class="zoom-pill mono">Открыть 100%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="role-card spotlight-box" data-reveal style="--d:1">
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div class="cs-label" style="margin-bottom: 0;">02 · Менеджер склада</div>
+            <h3 style="font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1;">Видеть аномалии сразу, а не при сверке через неделю.</h3>
+            <div class="prose">
+              <p>Менеджер видит живую активность всей смены на одном экране: кто в работе, сколько уже упаковано, где отставание по срокам. Если человек ушёл и забыл закрыть смену, менеджер завершает её сам.</p>
+            </div>
+            <div class="sol-grid cols-2">
+              <div class="sol-card">
+                <span class="sc-num">01</span>
+                <h3>Сигналы в Telegram</h3>
+                <p>Аномалии, пересорт и подозрительные списания прилетают мгновенно: кто, что и на какой смене.</p>
+              </div>
+              <div class="sol-card">
+                <span class="sc-num">02</span>
+                <h3>Документная ревизия</h3>
+                <p>Параллельная инвентаризация с разделением на излишки и недостачу и точным начислением строк сотрудникам.</p>
+              </div>
+              <div class="sol-card">
+                <span class="sc-num">03</span>
+                <h3>Одобрение выплат</h3>
+                <p>Подтверждение авансов и плановых выплат в один клик с произвольной суммой или по графику.</p>
+              </div>
+              <div class="sol-card">
+                <span class="sc-num">04</span>
+                <h3>Точечные перепроверки</h3>
+                <p>Назначение пересчёта конкретных артикулов конкретным сотрудникам прямо из списка аномалий.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="role-card spotlight-box" data-reveal style="--d:2">
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div class="cs-label" style="margin-bottom: 0;">03 · Владелец и заказчик фулфилмента</div>
+            <h3 style="font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1;">Внутренний склад стал полноценным B2B-сервисом.</h3>
+            <div class="prose">
+              <p>Услуги фулфилмента сторонним селлерам вынесены в отдельный внешний портал <strong>client.mpshine.ru</strong>. Каждый клиент видит свои товары, операции, баланс и счета без звонков менеджеру.</p>
+            </div>
+            <div class="sol-grid cols-2">
+              <div class="sol-card">
+                <span class="sc-num">01</span>
+                <h3>Портал client.mpshine.ru</h3>
+                <p>Отдельный личный кабинет заказчика с операциями в реальном времени, историей списаний и актами.</p>
+              </div>
+              <div class="sol-card">
+                <span class="sc-num">02</span>
+                <h3>Автосчета и комиссия</h3>
+                <p>Автоматическое формирование счетов с учётом тарифа и PDF-документы с реквизитами и подписями.</p>
+              </div>
+              <div class="sol-card">
+                <span class="sc-num">03</span>
+                <h3>Лимит долга и soft-блокировка</h3>
+                <p>При превышении лимита баланса упаковка товаров должника приостанавливается, а ревизия продолжает работать.</p>
+              </div>
+              <div class="sol-card">
+                <span class="sc-num">04</span>
+                <h3>Три маркетплейса по API</h3>
+                <p>Ozon, Wildberries и Яндекс Маркет в одном контуре: остатки, заказы, поставки и история движений.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Промышленные модули</div>
+      <h2 class="cs-title">Что выросло поверх базового учёта.</h2>
+      <p class="cs-sub">За два года эксплуатации система превратилась в промышленный контур с пятью Docker-сервисами, мобильными клиентами, прогнозированием поставок и строгими финансовыми инвариантами.</p>
+      <div class="sol-grid">
+        <article class="sol-card spotlight-box" data-reveal style="--d:0">
+          <span class="sc-num">01</span>
+          <h3>iOS и Android приложения</h3>
+          <p>Нативные мобильные приложения под iOS (TestFlight) и Android (версия 0.5.35) для быстрого сканирования ШК и работы в зоне упаковки без браузерных ограничений.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:1">
+          <span class="sc-num">02</span>
+          <h3>Адресное хранение и BarTender</h3>
+          <p>Учёт размещения по ячейкам и полкам склада, плюс прямой мост печати этикеток через промышленный софт BarTender.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:2">
+          <span class="sc-num">03</span>
+          <h3>МПС-прогноз поставок v2</h3>
+          <p>Модуль расчёта потребностей и планов отгрузки на площадки со вкладкой контроля точности прогнозов по каждому маркетплейсу.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:3">
+          <span class="sc-num">04</span>
+          <h3>Портал заказчиков ФФ</h3>
+          <p>Изолированный контур client.mpshine.ru: прозрачный баланс, автогенерация счетов и мягкая блокировка операций при просрочке лимита.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:4">
+          <span class="sc-num">05</span>
+          <h3>Два внутренних Telegram-бота</h3>
+          <p>Один бот принимает фото чеков и распознаёт их через OCR, второй держит оперативную поддержку сотрудников и уведомления по смене.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:5">
+          <span class="sc-num">06</span>
+          <h3>424+ автоконтролей CI</h3>
+          <p>Финансовый леджер с двусторонней проверкой баланса, 1 277 коммитов в продакшен-коде и 424+ автотестов на каждый релиз.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Живые экраны</div>
+      <h2 class="cs-title">Как это выглядит в работе.</h2>
+      <p class="cs-sub">Три экрана системы: кабинет менеджера, список аномалий и очередь упаковки. На снимках показаны демонстрационные данные клиента.</p>
+      <div class="shots-gallery cols-3">
+        <figure class="shot-card spotlight-box" data-reveal style="--d:0">
+          <div class="shot-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран кабинета менеджера MPShine в полном размере">
+            <img src="../assets/mp-hero.jpg" alt="MPShine: кабинет менеджера со сводкой по складу, заявками на аванс и мобильным экраном упаковщика" loading="lazy" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+          <figcaption class="shot-caption">Кабинет менеджера и экран упаковщика в единой системе. Демонстрационные данные клиента.</figcaption>
+        </figure>
+        <figure class="shot-card spotlight-box" data-reveal style="--d:1">
+          <div class="shot-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран аномалий MPShine в полном размере">
+            <img src="../assets/mp-anom.jpg" alt="MPShine: список аномалий упаковки с временем, исполнителем и статусом проверки" loading="lazy" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+          <figcaption class="shot-caption">Аномалии и пересорт видны в день события, а не через неделю при сверке таблиц. Демонстрационные данные клиента.</figcaption>
+        </figure>
+        <figure class="shot-card spotlight-box" data-reveal style="--d:2">
+          <div class="shot-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран очереди упаковки MPShine в полном размере">
+            <img src="../assets/mp-queue.jpg" alt="MPShine: очередь упаковки с прогрессом выполнения, остатком и комментарием менеджера" loading="lazy" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+          <figcaption class="shot-caption">Очередь упаковки сама выдаёт следующий заказ, чтобы сотрудник не выбирал вручную. Демонстрационные данные клиента.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Поворотные моменты</div>
+      <h2 class="cs-title">Где проект менял курс.</h2>
+      <p class="cs-sub">Крупная внутренняя система всегда строится там, где идеальная схема сталкивается с живым складом. Три решения, которые спасли проект от тупиков.</p>
+      <div class="turning-list">
+        <article class="tp-card spotlight-box" data-reveal style="--d:0">
+          <span class="tp-tag">01 · Детектор вместо блокировки</span>
+          <h3>Защита от приписок перестала блокировать ввод.</h3>
+          <p>Сначала при попытке списать больше остатка система жёстко останавливала упаковщика. В реальности поставщик мог привезти 515 штук вместо заказанных 500, и работа вставала. Мы разрешили уходить в минус, но с обязательным сигналом менеджеру в Telegram: защита превратилась из стенки в детектор аномалий.</p>
+        </article>
+        <article class="tp-card spotlight-box" data-reveal style="--d:1">
+          <span class="tp-tag">02 · Две экономики в одном ядре</span>
+          <h3>Учёт стал биллинговой платформой.</h3>
+          <p>По ходу внедрения выяснилось, что фулфилмент сторонним селлерам требует двух цен на каждую операцию: расценки сотруднику и тарифа с комиссией заказчику. Добавили вторую цену в модель расценок, вынесли портал client.mpshine.ru, счета и лимиты долга.</p>
+        </article>
+        <article class="tp-card spotlight-box" data-reveal style="--d:2">
+          <span class="tp-tag">03 · Разделение одного слова</span>
+          <h3>Под словом «пересчёт» жили три разных сценария.</h3>
+          <p>На складе «пересчётом» называли три разные процедуры: полную документную ревизию с протоколом, поштучную приёмку нового товара на полки и быструю перепроверку по запросу менеджера. Разделили их на три отдельных интерфейса с разными правами, и половина путаницы исчезла.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Технологии</div>
+      <div class="tech-row">
+        <span class="tech-pill">Django 5</span>
+        <span class="tech-pill">PostgreSQL</span>
+        <span class="tech-pill">Docker (5 сервисов)</span>
+        <span class="tech-pill">iOS &amp; Android App</span>
+        <span class="tech-pill">Ozon / WB / Я.Маркет API</span>
+        <span class="tech-pill">BarTender Bridge</span>
+        <span class="tech-pill">Telegram Bot API</span>
+        <span class="tech-pill">CI · 424+ автоконтролей</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <span class="cs-label" style="color: var(--lime); margin-bottom: 0;">Что я вынес из этого проекта</span>
+        <h3>Снаружи короткий экран под роль, внутри строгое доменное ядро.</h3>
+        <p>Упаковщику не нужно знать, как устроен складской леджер и двойной расчёт себестоимости. Ему нужно отсканировать штрихкод и сразу увидеть, сколько он заработал. Всю сложность мы спрятали внутрь ядра и покрыли 424+ проверками, а наружу вывели понятные экраны для каждой роли.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="related-cta-grid">
+        <div>
+          <div class="cs-label">Похожие кейсы</div>
+          <div class="related-list">
+            <a class="related-item spotlight-box" href="warehouse-returns.html">
+              <div>
+                <div class="ri-title">Склад возвратов Ozon и ИИ-продажа на Авито</div>
+                <div class="ri-meta">E-commerce · Склад и ИИ-продажи · NDA</div>
+              </div>
+              <span class="ri-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="related-item spotlight-box" href="north-west-parts.html">
+              <div>
+                <div class="ri-title">North West Parts</div>
+                <div class="ri-meta">E-commerce · Автозапчасти · 19 000 SKU</div>
+              </div>
+              <span class="ri-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <h3>Склад, который держится на Excel-макросах?</h3>
+            <p>Покажу, как устроены роли, мобильное сканирование и финансовый контур изнутри. На разборе честно оценю, что стоит переносить в свою систему в первую очередь.</p>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener" style="align-self: flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Обсудить проект в Telegram</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>@SergChina</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="../assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="../cases.html">Кейсы (15)</a></li>
+          <li><a href="../products.html">Продукты (5)</a></li>
           <li><a href="../about.html">О себе</a></li>
-          <li><a href="../about.html#contacts">Контакты</a></li>
+          <li><a href="../lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="../products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">/&nbsp;рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="../motion.js?v=11" defer></script>
-<!-- GSAP только на этой странице: закреплённый блок снимков -->
-<script src="../vendor/gsap.min.js" defer></script>
-<script src="../vendor/ScrollTrigger.min.js" defer></script>
-<script src="../shots-pin.js?v=12" defer></script>
 </body>
 </html>

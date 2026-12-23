@@ -3,1135 +3,814 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
-<title>Sparrow · ИИ-системы под ключ · от 100 000 ₽ за 1–3 месяца</title>
-<meta name="description" content="Собираю ИИ-системы под ваш процесс: от 100 000 ₽, 1–3 месяца работы, 50+ внедрений с 2023. Пересорт 9%→1%, анализ заёмщика 3 часа→2 минуты, +100% прибыли за квартал. Свои продукты — OpenCowork, Micmiky, Ozon-юнит. Разбор бесплатно." />
+<title>Sparrow · Собственный софт и ИИ-системы под бизнес за 1 месяц</title>
+<meta name="description" content="50+ внедрений, 15 публичных кейсов и пять собственных продуктов в продакшене: Ozon-юнит, LLMTOKENAPI, Ритм, OpenCowork и Micmiky. Разбор процесса 40 мин бесплатно." />
+<meta name="author" content="Сергей Воробьев" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:site_name" content="Sparrow" />
+<meta property="og:title" content="Sparrow · Собственный софт и ИИ-системы под бизнес за 1 месяц" />
+<meta property="og:description" content="50+ внедрений, 15 публичных кейсов и пять собственных продуктов в продакшене." />
+<meta property="og:url" content="https://sparrow-ai.tech/" />
+<meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
+<meta property="og:image:alt" content="Воробей · знак Sparrow" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Sparrow · Собственный софт и ИИ-системы под бизнес за 1 месяц" />
+<meta name="twitter:description" content="50+ внедрений, 15 публичных кейсов и пять собственных продуктов в продакшене." />
+<meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
+
+<link rel="canonical" href="https://sparrow-ai.tech/" />
+<link rel="apple-touch-icon" href="assets/sparrow-icon.png" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<style>
-@font-face{
-  font-family:'Faberge';
-  src:url('/assets/fonts/faberge.woff2') format('woff2');
-  font-weight:400;font-style:normal;font-display:swap;
-}
-:root{
-  --bg:#EDEFF2;
-  --surface:#FFFFFF;
-  --ink:#0E0E10;
-  --ink-2:#1A1A1E;
-  --chip:#1A1A1E;
-  --gray:#3A3D43;
-  --muted:#636873;
-  --muted-d:#9DA1A8;
-  --line:#E3E6EA;
-  --line-d:#2B2B30;
-  --lime:#C9F24E;
-  --lime-deep:#BCE633;
-  --lime-text:#3C4A0A;
-  --lime-soft:#EAF6C8;
-  --container:1180px;
-  --pad:32px;
-}
-*{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-html,body{
-  background:var(--bg);color:var(--ink);
-  font-family:'Onest',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  font-size:18px;line-height:1.6;font-weight:400;
-  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;
-}
-::selection{background:var(--lime);color:var(--ink);}
-a{color:inherit;text-decoration:none;}
-ul{list-style:none;}
-button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
-.container{max-width:var(--container);margin:0 auto;padding:0 var(--pad);}
-.mono{font-family:'JetBrains Mono',ui-monospace,monospace;}
-.serif{font-family:'Faberge',Georgia,serif;font-weight:400;}
-
-/* mono eyebrow with lime dot */
-.tag{display:inline-flex;align-items:center;gap:9px;
-  font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;
-  letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);}
-.tag.on-dark{color:var(--muted-d);}
-
-/* section titles */
-.s-title{font-family:'Faberge',Georgia,serif;font-weight:400;
-  font-size:46px;letter-spacing:-0.01em;line-height:1.08;margin-top:16px;}
-
-/* ============ ДОВОДКА §14.10A ============ */
-/* перенос строк: заголовки балансируем, короткие абзацы и подписи — pretty */
-h1,h2,h3,h4,.display,.f-title,.cc-title,.rc-title,.d-title,.lad-n,.pc-title{text-wrap:balance;}
-p,.sub,.hero-sub,.cc-sub,.lad-d,.d-sub,.rc-sub,.fr-tag,figcaption,.sol-card .d,.cs-l,.lbl{text-wrap:pretty;}
-/* цифры счётчиков и метрик не дёргаются при смене разряда */
-.cs-n,.metric-card .num,.fm-n,.cc-metric,.mono{font-variant-numeric:tabular-nums;}
-/* фокус с клавиатуры виден на любом фоне */
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{
-  outline:2px solid var(--lime-deep);outline-offset:3px;border-radius:6px;}
-/* уважение к настройке «меньше движения» */
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto;}
-  *,*::before,*::after{
-    animation-duration:.01ms!important;animation-iteration-count:1!important;
-    transition-duration:.01ms!important;}
-  .case-card:hover,.product-card:hover,.shot-frame:hover,.btn-primary:hover,
-  .btn-primary-lg:hover,.lad:hover,.direction:hover{transform:none;}
-}
-
-/* ============ NAV ============ */
-.nav{position:sticky;top:0;z-index:60;background:rgba(237,239,242,0.86);
-  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px var(--pad);}
-.brand{display:flex;align-items:center;gap:18px;}
-.brand-logo{height:34px;width:auto;display:block;}
-.brand-name{font-family:'Faberge',Georgia,serif;font-size:33px;line-height:1;letter-spacing:0.01em;color:var(--ink);}
-.nav-menu{display:flex;align-items:center;gap:4px;}
-.nav-menu>li{position:relative;}
-.nav-link{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
-  padding:9px 14px;border-radius:9px;font-size:15px;font-weight:500;color:var(--ink);
-  transition:background .18s ease;}
-.nav-link:hover{background:#E1E4E9;}
-.nav-link .caret{font-size:10px;color:var(--muted);transition:transform .2s ease;}
-.has-dd:hover .caret{transform:rotate(180deg);}
-.btn-write{margin-left:8px;padding:10px 18px;border-radius:9px;background:var(--lime);
-  color:var(--lime-text);font-weight:600;font-size:15px;transition:background .18s ease;}
-.btn-write:hover{background:var(--lime-deep);}
-.dd{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);
-  min-width:320px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px;
-  opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease;
-  box-shadow:0 18px 50px -28px rgba(20,30,50,.35);}
-.has-dd:hover .dd{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0);}
-.dd::before{content:"";position:absolute;top:-16px;left:0;right:0;height:16px;}
-.dd-item{display:flex;align-items:flex-start;gap:12px;padding:13px 14px;border-radius:11px;transition:background .15s ease;}
-.dd-item:hover{background:#F2F4F7;}
-.dd-ic{width:36px;height:36px;border-radius:9px;background:var(--ink);flex:none;display:grid;place-items:center;}
-.dd-ic svg{width:18px;height:18px;}
-.dd-tt{display:flex;align-items:center;gap:6px;font-weight:600;font-size:15px;}
-.dd-tt .ext{color:var(--muted);font-size:13px;}
-.dd-sub{font-size:13px;color:var(--muted);line-height:1.4;margin-top:2px;}
-.hamb{display:none;}
-
-/* ============ HERO ============ */
-.hero{background:var(--ink);color:#fff;border-radius:24px;margin:24px auto 0;position:relative;overflow:hidden;}
-.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.55fr 1fr;gap:56px;align-items:center;padding:78px 56px;}
-.hero h1{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:74px;letter-spacing:-0.01em;line-height:1.02;color:#fff;}
-.hero h1 .lime{color:var(--lime);}
-.hero-sub{margin-top:26px;font-size:19px;line-height:1.55;color:var(--muted-d);max-width:540px;}
-.hero-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;}
-.btn-lime{display:inline-flex;align-items:center;gap:10px;padding:18px 28px;border-radius:12px;
-  background:var(--lime);color:var(--lime-text);font-weight:600;font-size:17px;line-height:1;
-  transition:background .18s ease,transform .18s ease;}
-.btn-lime:hover{background:var(--lime-deep);transform:translateY(-1px);}
-.btn-ghost{display:inline-flex;align-items:center;gap:10px;padding:18px 28px;border-radius:12px;
-  border:1px solid var(--line-d);color:#fff;font-weight:600;font-size:17px;line-height:1;transition:border-color .18s ease,color .18s ease;}
-.btn-ghost:hover{border-color:var(--lime);color:var(--lime);}
-.hero-note{margin-top:20px;display:inline-flex;align-items:flex-start;gap:9px;
-  font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.1em;
-  text-transform:uppercase;color:var(--muted-d);}
-.hero-stats{display:flex;flex-direction:column;gap:14px;}
-.stat{background:var(--chip);border:1px solid var(--line-d);border-radius:16px;padding:22px 26px;}
-.stat .n{font-family:'JetBrains Mono',monospace;font-size:34px;font-weight:500;letter-spacing:-0.035em;color:var(--lime);line-height:1;white-space:nowrap;}
-.stat .l{margin-top:8px;font-size:14px;color:var(--muted-d);}
-
-/* ============ SECTION ============ */
-.section{padding-top:116px;}
-.sec-head{max-width:780px;}
-
-/* ============ PROOF (values) ============ */
-.proof-grid{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.val{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;
-  display:flex;flex-direction:column;justify-content:space-between;min-height:168px;}
-.val .vh{font-weight:600;font-size:17px;line-height:1.3;letter-spacing:-0.01em;}
-.val .vnum{margin-top:18px;font-family:'JetBrains Mono',monospace;font-size:25px;font-weight:500;letter-spacing:-0.02em;line-height:1;}
-.val .vnum .from{color:var(--muted);}
-.val .vnum .arr{color:#5C6B16;padding:0 4px;}
-.val .vnum .to{color:var(--ink);}
-.val .src{margin-top:9px;font-size:13px;color:var(--muted);line-height:1.4;}
-a.val{color:inherit;position:relative;transition:border-color .18s ease,transform .18s ease;}
-a.val:hover{border-color:#CBD0D7;transform:translateY(-2px);}
-a.val .vh{padding-right:30px;}
-.val-go{position:absolute;top:22px;right:22px;font-family:'JetBrains Mono',monospace;font-size:17px;color:var(--muted);opacity:0;transform:translateX(-4px);transition:opacity .18s ease,transform .18s ease,color .18s ease;}
-a.val:hover .val-go{opacity:1;transform:translateX(0);color:#5C6B16;}
-
-/* ============ PRODUCTS ============ */
-.do-grid{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-.do-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;}
-.do-name{font-size:30px;font-weight:600;letter-spacing:-0.025em;margin-top:14px;}
-.do-line{margin-top:12px;font-size:15.5px;line-height:1.55;color:var(--gray);}
-.shot{margin-top:22px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff;}
-.win-bar{height:34px;display:flex;align-items:center;gap:7px;padding:0 13px;background:#F2F4F7;border-bottom:1px solid var(--line);}
-.win-bar i{width:11px;height:11px;border-radius:50%;background:#D6DAE0;display:block;}
-.shot img{display:block;width:100%;height:200px;object-fit:cover;object-position:top left;}
-.do-foot{margin-top:auto;padding-top:24px;}
-.go-btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:11px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;line-height:1;transition:background .18s ease;}
-.go-btn:hover{background:var(--ink-2);}
-.go-btn .ar{transition:transform .18s ease;}
-.go-btn:hover .ar{transform:translate(2px,-2px);}
-.go-link{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;color:var(--ink);}
-.go-link .ar{transition:transform .18s ease;}
-.go-link:hover .ar{transform:translateX(3px);}
-.do-card.implement{background:var(--ink);color:#fff;border-color:transparent;}
-.do-card.implement .do-line{color:var(--muted-d);}
-.do-card.implement .tag{color:var(--muted-d);}
-.implement-stat{margin-top:22px;font-family:'JetBrains Mono',monospace;font-size:60px;font-weight:500;letter-spacing:-0.04em;line-height:1;color:var(--lime);}
-.do-card.implement .go-link{color:var(--lime);}
-
-/* ============ PRICE ============ */
-.price-grid{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.price-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;}
-.price-card.top{background:var(--ink);color:#fff;border-color:transparent;}
-.price-card.top .tag{color:var(--muted-d);}
-.pc-sum{margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:36px;font-weight:500;letter-spacing:-0.035em;line-height:1;}
-.pc-sum .unit{font-size:19px;color:var(--muted);letter-spacing:-0.01em;}
-.price-card.top .pc-sum{color:var(--lime);}
-.price-card.top .pc-sum .unit{color:var(--muted-d);}
-.pc-what{margin-top:15px;font-size:15.5px;line-height:1.55;color:var(--gray);}
-.price-card.top .pc-what{color:var(--muted-d);}
-.pc-drivers{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);}
-.price-card.top .pc-drivers{border-top-color:var(--line-d);}
-.pc-drivers .dl{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:11px;}
-.pc-drivers li{font-size:14px;color:var(--gray);line-height:1.5;padding-left:15px;position:relative;margin-bottom:5px;}
-.pc-drivers li::before{content:"·";position:absolute;left:3px;color:#5C6B16;font-weight:600;}
-.price-card.top .pc-drivers li{color:var(--muted-d);}
-.price-card.top .pc-drivers li::before{color:var(--lime);}
-.pc-ref{margin-top:auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:7px;}
-.pc-ref a{font-size:13px;font-weight:600;padding:7px 12px;border-radius:8px;background:#F2F4F7;color:var(--ink);transition:background .15s ease;}
-.pc-ref a:hover{background:var(--lime-soft);}
-.pc-ref a.go-link{background:none;padding:0;color:var(--lime);}
-.pc-ref a.go-link:hover{background:none;}
-
-/* payback */
-.payback{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);
-  border-radius:16px;padding:28px 32px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;}
-.payback h3{font-size:20px;font-weight:600;letter-spacing:-0.01em;line-height:1.35;}
-.payback p{margin-top:8px;font-size:15px;color:var(--gray);line-height:1.5;}
-.payback .pb-n{font-family:'JetBrains Mono',monospace;font-size:42px;font-weight:500;letter-spacing:-0.035em;color:#5C6B16;line-height:1;white-space:nowrap;}
-.payback .pb-l{margin-top:9px;font-size:13px;color:var(--muted);text-align:right;}
-
-/* terms */
-.terms{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
-  background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 32px;}
-.term .tn{font-weight:600;font-size:15.5px;letter-spacing:-0.01em;}
-.term .td{margin-top:6px;font-size:13.5px;color:var(--muted);line-height:1.45;}
-
-/* steps */
-.steps{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:30px 34px;}
-.steps h3{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-0.01em;line-height:1.15;margin-top:14px;}
-.steps-list{margin-top:24px;}
-.st{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:17px 0;border-top:1px solid var(--line);}
-.st:first-child{border-top:none;padding-top:0;}
-.st .st-w{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.1em;
-  text-transform:uppercase;color:#5C6B16;padding-top:4px;}
-.st .st-t{font-size:16px;color:var(--gray);line-height:1.55;}
-.st .st-t b{color:var(--ink);font-weight:600;}
-
-/* handover */
-.hand-head{margin-top:34px;}
-.handover{margin-top:18px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.hv{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 30px;display:flex;flex-direction:column;}
-.hv-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;
-  padding-bottom:18px;border-bottom:1px solid var(--line);}
-.hv h3{font-size:20px;font-weight:600;letter-spacing:-0.015em;}
-.hv .hv-p{font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:500;color:#5C6B16;white-space:nowrap;}
-.hv .hv-p.muted{color:var(--muted);}
-.hv ul{margin-top:18px;}
-.hv li{font-size:15px;color:var(--gray);line-height:1.5;padding-left:25px;position:relative;margin-bottom:10px;}
-.hv li::before{content:"✓";position:absolute;left:1px;top:1px;color:#5C6B16;font-weight:600;font-size:13px;}
-.hv .hv-note{margin-top:auto;padding-top:20px;font-size:14px;color:var(--muted);line-height:1.5;}
-
-/* bonus */
-.bonus{margin-top:16px;background:var(--lime-soft);border:1px solid #DBE9B2;border-radius:16px;padding:30px 34px;}
-.bonus h3{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-0.01em;line-height:1.15;margin-top:14px;}
-.bonus .tag{color:#5C6B16;}
-.bonus-list{margin-top:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-.bn{background:var(--surface);border:1px solid #E4EFCB;border-radius:14px;padding:24px 26px;}
-.bn-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;}
-.bn .bn-t{font-weight:600;font-size:17px;letter-spacing:-0.01em;}
-.bn .bn-v{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;color:#5C6B16;white-space:nowrap;}
-.bn .bn-d{margin-top:12px;font-size:15px;color:var(--gray);line-height:1.55;}
-
-/* guarantee */
-.guar{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:30px 34px;}
-.guar h3{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-0.01em;line-height:1.15;margin-top:14px;}
-.guar-list{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px 28px;}
-.gu{border-left:3px solid var(--lime);padding:2px 0 2px 18px;}
-.gu .gu-t{font-weight:600;font-size:17px;letter-spacing:-0.01em;line-height:1.3;}
-.gu .gu-d{margin-top:9px;font-size:15px;color:var(--gray);line-height:1.55;}
-.gu .gu-l{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-weight:600;color:var(--ink);
-  border-bottom:1px solid #CBD0D7;transition:border-color .15s ease;}
-.gu .gu-l:hover{border-bottom-color:var(--lime-deep);}
-.gu .gu-l .ar{transition:transform .18s ease;}
-.gu .gu-l:hover .ar{transform:translateX(3px);}
-
-/* cost of waiting */
-.wait{margin-top:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.wt{background:var(--chip);border:1px solid var(--line-d);border-radius:16px;padding:24px 26px;}
-.wt .wt-n{font-family:'JetBrains Mono',monospace;font-size:30px;font-weight:500;letter-spacing:-0.03em;
-  color:var(--lime);line-height:1;white-space:nowrap;}
-.wt .wt-l{margin-top:10px;font-size:14.5px;color:var(--muted-d);line-height:1.5;}
-
-/* first step */
-.first-step{margin-top:16px;background:var(--ink);color:#fff;border-radius:20px;padding:38px 40px;
-  display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;position:relative;overflow:hidden;}
-.first-step .fs-in{position:relative;z-index:2;}
-.first-step h3{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:32px;line-height:1.14;}
-.first-step p{margin-top:12px;font-size:16px;color:var(--muted-d);line-height:1.55;max-width:620px;}
-.fs-limit{margin-top:16px;display:inline-flex;align-items:center;gap:9px;font-family:'JetBrains Mono',monospace;
-  font-size:12px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--lime);}
-.first-step .btn-lime{position:relative;z-index:2;}
-
-/* ============ LEARNED ============ */
-.learned{margin-top:42px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.lr{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);
-  border-radius:14px;padding:26px 28px;display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease;}
-a.lr:hover{transform:translateY(-2px);border-color:#CBD0D7;border-left-color:var(--lime-deep);}
-.lr .lq{font-size:19px;line-height:1.45;letter-spacing:-0.012em;color:var(--ink);}
-.lr .lq em{font-style:normal;}
-.lr .lf{margin-top:auto;padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:14px;}
-.lr .lc{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.11em;
-  text-transform:uppercase;color:var(--muted);}
-.lr .la{font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--muted);
-  opacity:0;transform:translateX(-4px);transition:opacity .18s ease,transform .18s ease,color .18s ease;}
-a.lr:hover .la{opacity:1;transform:translateX(0);color:#5C6B16;}
-
-
-/* ============ LADDER ============ */
-.lead{margin-top:18px;font-size:17px;line-height:1.6;color:var(--gray);max-width:700px;}
-.ladder{margin-top:42px;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px;align-items:stretch;}
-.lad{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 28px;
-  display:flex;flex-direction:column;color:inherit;transition:transform .18s ease,border-color .18s ease;}
-a.lad:hover{transform:translateY(-2px);border-color:#CBD0D7;}
-.lad-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
-.lad-p{font-size:13px;font-weight:500;letter-spacing:-0.01em;color:#5C6B16;white-space:nowrap;}
-.lad-n{margin-top:18px;font-family:'Faberge',Georgia,serif;font-size:44px;font-weight:400;letter-spacing:-0.01em;line-height:1.02;}
-.lad-n.sm{font-size:32px;letter-spacing:-0.01em;}
-.lad-d{margin-top:14px;font-size:15.5px;line-height:1.55;color:var(--gray);}
-.lad-f{margin-top:auto;padding-top:22px;}
-.lad-col{display:flex;flex-direction:column;gap:16px;}
-.lad-col .lad{flex:1;}
-.lad-nums{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;}
-.lad-nums .n{font-family:'JetBrains Mono',monospace;font-size:19px;font-weight:500;letter-spacing:-0.02em;line-height:1;color:var(--ink);}
-.lad-nums .l{margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted);}
-
-.lad.main{background:var(--ink);color:#fff;border-color:transparent;position:relative;overflow:hidden;}
-.lad.main>*{position:relative;z-index:2;}
-.lad.main .lad-n{color:#fff;}
-.lad.main .lad-d{color:var(--muted-d);}
-.lad.main .lad-p{color:var(--lime);}
-.lad.main .go-link{color:var(--lime);}
-a.lad.main:hover{transform:translateY(-2px);}
-
-.lad.hand{border-left:3px solid var(--lime);}
-
-/* ============ WHY (method/trust) ============ */
-.method-grid{margin-top:42px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.method{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:14px;padding:22px 24px;}
-.method h3{font-size:18px;font-weight:600;letter-spacing:-0.01em;}
-.method p{margin-top:7px;font-size:15px;color:var(--gray);line-height:1.5;}
-
-/* ============ FOUNDER ============ */
-.founder{margin-top:42px;background:var(--surface);border:1px solid var(--line);border-radius:20px;
-  padding:44px 48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
-.founder h3{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:32px;letter-spacing:-0.01em;line-height:1.12;}
-.founder p{font-size:17px;line-height:1.65;color:var(--gray);}
-.founder p .hl{font-weight:500;color:var(--ink);}
-/* ============ TEAM ============ */
-.team{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:36px 40px;}
-.team h3{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-0.01em;line-height:1.15;margin-top:14px;}
-.team-rows{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.tm{border:1px solid var(--line);border-radius:14px;padding:22px 24px;}
-.tm .tm-n{font-weight:600;font-size:16.5px;letter-spacing:-0.01em;}
-.tm .tm-r{margin-top:7px;font-size:14.5px;color:var(--gray);line-height:1.5;}
-.team-note{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);
-  font-size:16px;line-height:1.6;color:var(--gray);}
-.team-note .hl{font-weight:500;color:var(--ink);}
-
-/* proof → все кейсы */
-.proof-more{margin-top:26px;padding-top:26px;border-top:1px solid var(--line);
-  display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;}
-.proof-more p{font-size:16px;line-height:1.6;color:var(--gray);max-width:640px;}
-.btn-dark{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:11px;
-  background:var(--ink);color:#fff;font-weight:600;font-size:16px;line-height:1;white-space:nowrap;
-  transition:background .18s ease;}
-.btn-dark:hover{background:var(--ink-2);}
-
-/* ============ PARTNERS ============ */
-.pgrid{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.pc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px 26px;}
-.pc .pc-n{font-size:22px;font-weight:600;letter-spacing:-0.02em;line-height:1.2;}
-.pc .pc-i{margin-top:9px;font-size:14px;color:var(--muted);line-height:1.5;}
-a.pc{color:inherit;display:block;transition:transform .18s ease,border-color .18s ease;}
-a.pc:hover{transform:translateY(-2px);border-color:#CBD0D7;}
-.pc-go{font-size:15px;color:var(--muted);opacity:0;transition:opacity .18s ease,color .18s ease;}
-a.pc:hover .pc-go{opacity:1;color:#5C6B16;}
-.pnda{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);
-  font-size:16px;color:var(--gray);line-height:1.6;max-width:760px;}
-
-/* ============ FLAGSHIP ============ */
-.flag{margin-top:116px;background:var(--ink);color:#fff;border-radius:24px;padding:62px 56px;position:relative;overflow:hidden;}
-.flag-top{position:relative;z-index:2;display:grid;grid-template-columns:1.5fr auto;gap:40px;align-items:end;}
-.flag h2{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:60px;letter-spacing:-0.01em;line-height:1.02;margin-top:18px;}
-.flag-line{margin-top:20px;font-size:18px;line-height:1.55;color:var(--muted-d);max-width:620px;}
-.flag-stats{position:relative;z-index:2;margin-top:42px;display:flex;flex-wrap:wrap;gap:28px 64px;padding-top:34px;border-top:1px solid var(--line-d);}
-.fs{min-width:150px;}
-.fs .fs-n{font-family:'JetBrains Mono',monospace;font-size:32px;font-weight:500;letter-spacing:-0.03em;color:var(--lime);line-height:1;white-space:nowrap;}
-.fs .fs-l{margin-top:9px;font-size:14px;color:var(--muted-d);}
-
-/* ============ FINAL / PROMISE ============ */
-.final{margin-top:116px;background:var(--ink);color:#fff;border-radius:24px;padding:88px 56px;text-align:center;position:relative;overflow:hidden;}
-.final .in{position:relative;z-index:2;}
-.final h2{font-family:'Faberge',Georgia,serif;font-weight:400;font-size:54px;letter-spacing:-0.005em;line-height:1.08;max-width:880px;margin:18px auto 0;}
-.final h2 .lime{color:var(--lime);}
-.final p{margin-top:24px;font-size:18px;line-height:1.55;color:var(--muted-d);max-width:580px;margin-left:auto;margin-right:auto;}
-.final .btn-lime{margin-top:34px;}
-.final .signoff{margin-top:18px;font-size:14px;color:var(--muted-d);}
-
-/* ============ FOOTER ============ */
-.footer{padding:78px var(--pad) 54px;}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;}
-.foot-brand{display:flex;align-items:center;gap:22px;}
-.foot-logo{height:40px;width:auto;display:block;}
-.foot-name{font-family:'Faberge',Georgia,serif;font-size:39px;line-height:1;letter-spacing:0.01em;color:var(--ink);}
-.foot-tag{margin-top:18px;font-size:15px;color:var(--muted);max-width:320px;line-height:1.5;}
-.foot-mono{margin-top:14px;font-size:12px;color:var(--muted);letter-spacing:0.04em;}
-.foot-col h4{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;}
-.foot-col li{margin-bottom:3px;}
-.foot-col a{font-size:15px;display:inline-flex;align-items:center;gap:6px;padding:4px 0;transition:color .15s ease;}
-.foot-col a:hover{text-decoration:underline;text-underline-offset:3px;}
-.foot-col a .ext{font-size:12px;color:var(--muted);}
-.foot-bottom{margin-top:54px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:var(--muted);}
-.foot-bottom .mono{letter-spacing:0.04em;}
-
-/* ============ RESPONSIVE ============ */
-@media (max-width:980px){
-  .hero-in{grid-template-columns:1fr;gap:40px;padding:54px 36px;}
-  .hero-stats{flex-direction:row;flex-wrap:wrap;}
-  .stat{flex:1;min-width:150px;}
-  .proof-grid{grid-template-columns:repeat(2,1fr);}
-  .pgrid{grid-template-columns:repeat(2,1fr);}
-  .ladder{grid-template-columns:1fr;}
-  .lad-col{flex-direction:row;}
-  .lad-n{font-size:34px;}
-  .learned{grid-template-columns:1fr;}
-  .price-grid{grid-template-columns:1fr;}
-  .terms{grid-template-columns:repeat(2,1fr);}
-  .handover{grid-template-columns:1fr;}
-  .bonus-list{grid-template-columns:1fr;}
-  .bonus{padding:26px 24px;}
-  .guar-list{grid-template-columns:1fr;gap:18px;}
-  .guar{padding:26px 24px;}
-  .wait{grid-template-columns:1fr;}
-  .steps{padding:26px 24px;}
-  .st{grid-template-columns:1fr;gap:7px;}
-  .st .st-w{padding-top:0;}
-  .payback{grid-template-columns:1fr;gap:20px;}
-  .payback .pb-l{text-align:left;}
-  .first-step{grid-template-columns:1fr;gap:26px;}
-  .do-grid{grid-template-columns:1fr;}
-  .method-grid{grid-template-columns:1fr;}
-  .founder{grid-template-columns:1fr;gap:24px;padding:36px 28px;}
-  .team{padding:30px 28px;}
-  .team-rows{grid-template-columns:1fr;}
-  .flag-top{grid-template-columns:1fr;align-items:start;}
-}
-/* Шапка уходит в мобильный режим на 860 px, а не на 680 (решение 2026-10-09).
-   Меню главной шире, чем на внутренних страницах: бренд 167 + отступ 24 +
-   меню 530 + поля 2x32 = 785 px, с системным шрифтом вместо Onest — 804 px.
-   На 681 px документ был шире окна на 72 px, кнопка «Написать» уезжала
-   за край. Порог общий со styles.css, чтобы шапка не переключалась
-   на главной и на остальных страницах на разной ширине. */
-@media (max-width:860px){
-  .nav-menu{display:none;}
-  /* Цель нажатия 44 px (WCAG 2.5.5). Коробка 44x44, отрицательные поля
-     возвращают прежнее место в строке: полоски стоят там же, высота шапки
-     не меняется — растёт только область касания */
-  .hamb{display:flex;flex-direction:column;justify-content:center;align-items:center;
-    gap:5px;width:44px;height:44px;padding:0;margin:-6px -3px;}
-  .hamb span{width:22px;height:2px;background:var(--ink);border-radius:2px;}
-}
-@media (max-width:680px){
-  :root{--pad:20px;}
-  .brand-logo{height:26px;}
-  .brand-name{font-size:25px;}
-  .brand{gap:13px;}
-  .hero{margin-top:16px;border-radius:18px;}
-  .hero-in{padding:40px 24px;}
-  .hero h1{font-size:44px;}
-  .hero-sub{font-size:17px;}
-  .stat .n{font-size:30px;}
-  .proof-grid{grid-template-columns:1fr;}
-  /* nowrap-кнопка задавала минимум шире экрана: страница скроллилась вбок на 320 */
-  .proof-more{grid-template-columns:1fr;gap:18px;}
-  .btn-dark{white-space:normal;justify-content:center;text-align:center;padding:15px 22px;}
-  .terms{grid-template-columns:1fr;gap:18px;padding:24px;}
-  .price-card{padding:24px;}
-  .payback{padding:24px;}
-  .first-step{padding:30px 24px;}
-  .first-step h3{font-size:25px;}
-  .section{padding-top:76px;}
-  .s-title{font-size:32px;}
-  .pgrid{grid-template-columns:1fr;}
-  .proof-more{grid-template-columns:1fr;gap:18px;}
-  .lad-col{flex-direction:column;}
-  .lad{padding:24px;}
-  .lad-n{font-size:30px;}
-  .flag{margin-top:76px;padding:40px 26px;border-radius:18px;}
-  .flag h2{font-size:42px;}
-  .final{margin-top:76px;padding:56px 26px;border-radius:18px;}
-  .final h2{font-size:34px;}
-  .foot-grid{grid-template-columns:1fr;gap:32px;}
-  .foot-bottom{flex-direction:column;align-items:flex-start;}
-  /* Ссылки подвала: 24 px строки + 2x10 padding = 44 px цели нажатия.
-     Кегль и начертание прежние, растёт только высота строки списка */
-  .foot-col a{padding:10px 0;}
-}
-
-/* ============ БРЕНД · 8 октября ============ */
-/* Пара «до → после» — фирменная деталь. Лайм только на «после»: на светлом подчёркивание,
-   на тёмном цвет цифры. Синхронно с тем же блоком в styles.css. */
-.ba{display:inline-flex;align-items:baseline;gap:.22em;white-space:nowrap;}
-.ba-from{color:var(--muted);font-size:.6em;letter-spacing:-0.01em;}
-.ba-arr{color:#5C6B16;font-size:.6em;}
-.ba-to{color:var(--ink);text-decoration:underline;text-decoration-color:var(--lime);
-  text-decoration-thickness:.11em;text-underline-offset:.14em;text-decoration-skip-ink:none;}
-.stat .ba-from,.stat .ba-arr,.wt .ba-from,.wt .ba-arr{color:var(--muted-d);}
-.stat .ba-to,.wt .ba-to{color:var(--lime);text-decoration:none;}
-.payback .pb-n{color:var(--ink);}
-/* карточки «что уже починил»: та же пара */
-.val .vnum{font-size:30px;}
-.val .vnum .from{font-size:.6em;}
-.val .vnum .arr{font-size:.6em;padding:0 .2em;}
-.val .vnum .to{text-decoration:underline;text-decoration-color:var(--lime);
-  text-decoration-thickness:.11em;text-underline-offset:.14em;text-decoration-skip-ink:none;}
-
-/* Спокойный отклик карточек-ссылок: 3 px вверх, контур светится лаймом. Только мышь. */
-@media (hover:hover) and (pointer:fine){
-  a.val:hover,a.pc:hover,a.lad:hover{transform:translateY(-3px);border-color:var(--lime-deep);}
-  a.lr:hover{transform:translateY(-3px);border-color:var(--lime-deep);}
-  a.lad.main:hover{border-color:transparent;}
-}
-
-/* Мобильное меню главной: кнопка была, а обработчика не было — меню не открывалось */
-.nav-inner{position:relative;}
-.hamb span{transition:transform .2s ease,opacity .2s ease;}
-@media (max-width:860px){
-  .hamb.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  .hamb.open span:nth-child(2){opacity:0;}
-  .hamb.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-  .nav-menu.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;
-    background:var(--bg);border-bottom:1px solid var(--line);padding:10px var(--pad) 18px;}
-  .nav-menu.open .nav-link{padding:13px 10px;font-size:16px;}
-  .nav-menu.open .dd,.nav-menu.open .caret{display:none;}
-  .nav-menu.open .btn-write{display:block;margin:8px 0 0;text-align:center;}
-}
-
-/* БРЕНД · заголовки карточек — Faberge, как все заголовки (бренд-бук: Faberge для заголовков, Onest 400–600 для текста) */
-.do-name{font-family:'Faberge',Georgia,serif;font-weight:400;letter-spacing:-0.01em;line-height:1.08;}
-.do-name{font-size:34px;}
-
-/* Касание — не наведение. Базовые правила :hover срабатывают и после тапа:
-   палец убран, а карточка осталась приподнятой до следующего касания.
-   Для экранов без мыши гасим только сдвиг, цвет контура не трогаем. */
-@media (hover:none){
-  .btn-lime:hover,a.val:hover,a.lr:hover,a.lad:hover,a.lad.main:hover,a.pc:hover{transform:none;}
-  a.val:hover .val-go,a.lr:hover .la,
-  .go-btn:hover .ar,.go-link:hover .ar,.gu .gu-l:hover .ar{transform:none;}
-}
-/* ---------- Печать ---------- */
-/* `position:sticky` на бумаге отсчитывается не от начала документа, а от той
-   прокрутки, с которой человек нажал печать: шапка уезжала на третий лист и
-   печаталась поверх текста (замерено на mpshine.html при scrollY 4500 —
-   поверх блока «Владелец»; то же на werman.html и about.html). В обычном
-   потоке она встаёт один раз сверху первого листа. */
-@media print{
-  .nav{position:static;}
-}
-</style>
-<link rel="stylesheet" href="motion.css?v=11" />
-<link rel="stylesheet" href="motion-scroll.css?v=11" />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=20" />
+<script src="motion.js?v=20" defer></script>
 </head>
 <body>
 
-<!-- ============ NAV ============ -->
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html" aria-label="Sparrow&nbsp;· на главную">
-      <img class="brand-logo" src="assets/sparrow-mark-dark.svg" alt="" />
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav>
-      <ul class="nav-menu">
-        <li class="has-dd">
-          <a class="nav-link" href="products.html">Продукты <span class="caret">▾</span></a>
-          <div class="dd">
-            <a class="dd-item" href="https://opencowork.ru" target="_blank" rel="noopener">
-              <span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C9F24E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg></span>
-              <span>
-                <span class="dd-tt">OpenCowork&nbsp;· AI-сотрудник <span class="ext mono">↗</span></span>
-                <span class="dd-sub">Ставите задачу — агент делает и возвращает результат</span>
-              </span>
-            </a>
-            <a class="dd-item" href="https://micmiky.ru" target="_blank" rel="noopener">
-              <span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C9F24E" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="9" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3M9 20h6"/></svg></span>
-              <span>
-                <span class="dd-tt">Micmiky&nbsp;· AI для встреч <span class="ext mono">↗</span></span>
-                <span class="dd-sub">Запись без бота, задачи и КП после встречи</span>
-              </span>
-            </a>
-            <a class="dd-item" href="https://ozon-calculator.ru" target="_blank" rel="noopener">
-              <span class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C9F24E" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h4"/></svg></span>
-              <span>
-                <span class="dd-tt">Ozon-юнит&nbsp;· юнит-экономика <span class="ext mono">↗</span></span>
-                <span class="dd-sub">Маржа за 30&nbsp;секунд, 15+&nbsp;статей расходов</span>
-              </span>
-            </a>
-          </div>
-        </li>
-        <li><a class="nav-link" href="cases.html">Кейсы</a></li>
-        <li><a class="nav-link" href="#why">Почему я</a></li>
-        <li><a class="nav-link" href="about.html">О себе</a></li>
-        <li><a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a></li>
-      </ul>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="cases.html">Кейсы</a>
+      <a href="products.html">Продукты</a>
+      <a href="#formats">Услуги и цены</a>
+      <a href="about.html">О себе</a>
     </nav>
-    <button class="hamb" aria-label="Меню"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<!-- ============ HERO ============ -->
-<section class="container" data-screen-label="01 Hero">
-  <div class="hero">
-    <div class="hero-3d" aria-hidden="true">
-      <div class="l lime" style="--z:-240px;--i:4;--o:.13"></div>
-      <div class="l" style="--z:-160px;--i:3;--o:.05"></div>
-      <div class="l" style="--z:-95px;--i:2;--o:.065"></div>
-      <div class="l" style="--z:-42px;--i:1;--o:.08"></div>
-      <div class="l" style="--z:12px;--i:0;--o:.10"></div>
+<main id="top">
+
+  <!-- 1. ARCHITECTURAL HERO + ANIMATED GRID PATTERN -->
+  <section class="hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.065)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+        <g>
+          <rect class="grid-pulse" x="96" y="48" width="47" height="47" fill="#0E0E10" style="animation-delay:0.2s" />
+          <rect class="grid-pulse" x="288" y="96" width="47" height="47" fill="#C9F24E" style="animation-delay:1.4s" />
+          <rect class="grid-pulse" x="480" y="48" width="47" height="47" fill="#0E0E10" style="animation-delay:2.6s" />
+          <rect class="grid-pulse" x="672" y="144" width="47" height="47" fill="#C9F24E" style="animation-delay:0.8s" />
+          <rect class="grid-pulse" x="864" y="48" width="47" height="47" fill="#0E0E10" style="animation-delay:3.1s" />
+          <rect class="grid-pulse" x="1056" y="192" width="47" height="47" fill="#C9F24E" style="animation-delay:1.9s" />
+          <rect class="grid-pulse" x="192" y="288" width="47" height="47" fill="#C9F24E" style="animation-delay:2.2s" />
+          <rect class="grid-pulse" x="576" y="336" width="47" height="47" fill="#0E0E10" style="animation-delay:0.5s" />
+          <rect class="grid-pulse" x="960" y="384" width="47" height="47" fill="#C9F24E" style="animation-delay:3.8s" />
+          <rect class="grid-pulse" x="384" y="432" width="47" height="47" fill="#0E0E10" style="animation-delay:1.1s" />
+        </g>
+      </svg>
     </div>
-    <div class="hero-in">
-      <div class="hero-text">
-        <span class="tag on-dark">ИИ-системы для бизнеса&nbsp;· с&nbsp;2023</span>
-        <h1 style="margin-top:24px;">Бизнес теряет деньги там, куда <span class="lime">никто не смотрит</span></h1>
-        <p class="hero-sub">Заявка пришла в два ночи, ответили утром — клиент уже купил у других. Кладовщик собрал не тот артикул, и товар едет назад за ваш счёт. Менеджер третий час читает документ, который читается за две минуты.<br><br>Я нахожу такие места и закрываю их системой. Сколько каждое стоит вам в месяц, считаем вслух на первом разговоре, по вашим цифрам. Дальше смета: что делаю, за сколько, к какому числу. 1&#8288;–&#8288;3&nbsp;месяца, от&nbsp;100&nbsp;000&nbsp;₽.</p>
-        <div class="hero-cta">
-          <a class="btn-lime" href="#price">Сколько это стоит</a>
-          <a class="btn-ghost" href="cases.html">Смотреть кейсы</a>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-lead-title" data-reveal style="--d:0">
+            <span class="who">Сергей Воробьев · Sparrow.</span>
+            Собственный софт и ИИ-системы под ваш бизнес за 1&nbsp;месяц.
+          </h1>
+          <p class="hero-sub" data-reveal style="--d:1">
+            Снижаю ручную работу и ошибки, ускоряю процессы и даю ощутимый сдвиг в заявках и деньгах. Параллельно развиваю пять своих сервисов в продакшене: клиентам ставлю только то, что проверил под живой нагрузкой.
+          </p>
+          <div class="hero-actions" data-reveal style="--d:2">
+            <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Записаться на разбор</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Написать в Telegram</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+            <a class="btn-fx btn-fx-outline" href="#work">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Смотреть 15 кейсов</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Перейти к работам</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-ledger" data-reveal style="--d:3">
+            <div class="hl-card spotlight-box">
+              <div class="hl-num mono" data-ticker="50" data-suffix="+ систем">50+ систем</div>
+              <div class="hl-lbl">собрал под бизнес с&nbsp;2023&nbsp;года</div>
+            </div>
+            <div class="hl-card spotlight-box">
+              <div class="hl-num mono">1&nbsp;месяц</div>
+              <div class="hl-lbl">от старта до запуска в работу</div>
+            </div>
+            <div class="hl-card spotlight-box">
+              <div class="hl-num mono">40&nbsp;мин · 0&nbsp;₽</div>
+              <div class="hl-lbl">первый разбор лично со мной</div>
+            </div>
+          </div>
         </div>
-        <div class="hero-note">Первый разговор бесплатно&nbsp;· отвечает основатель</div>
+
+        <figure class="hero-figure" data-reveal style="--d:2">
+          <div class="portrait-card spotlight-box on-dark" data-tilt>
+            <div class="portrait-media">
+              <img src="assets/hero-photo5.jpg" alt="Сергей Воробьев, основатель Sparrow" />
+            </div>
+            <div class="portrait-bar">
+              <div class="portrait-bar-top">
+                <div class="pm-name">Сергей Воробьев</div>
+                <span class="pm-tag mono">отвечаю сам</span>
+              </div>
+              <div class="pm-role">Основатель · 10 лет в обучении · 5 лет на МП</div>
+            </div>
+          </div>
+        </figure>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><div class="n" data-target="50" data-suffix="+">50+</div><div class="l">систем собрал руками с&nbsp;2023</div></div>
-        <div class="stat"><div class="n">от 100к</div><div class="l">под ключ, за 1&#8288;–&#8288;3&nbsp;месяца</div></div>
-        <div class="stat"><div class="n ba"><span class="ba-from">9%</span><span class="ba-arr">→</span><span class="ba-to">1%</span></div><div class="l">возвраты из-за пересорта&nbsp;· North West Parts</div></div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ============ PROOF / VALUES ============ -->
-<section class="container section" data-screen-label="02 Proof">
-  <div class="sec-head">
-    <span class="tag">Что уже починил</span>
-    <h2 class="s-title">Деньги утекают там, куда никто не смотрит.</h2>
-  </div>
-  <div class="proof-grid">
-    <a class="val" href="cases/north-west-parts.html">
-      <div class="vh">Склад перестал терять на пересорте</div>
-      <div><div class="vnum"><span class="from">9%</span><span class="arr">→</span><span class="to">1%</span></div>
-      <div class="src">возвраты из-за пересортицы на 19&nbsp;000&nbsp;SKU&nbsp;· North West Parts</div></div>
-    </a>
-    <a class="val" href="cases/wowmebel.html">
-      <div class="vh">Прибыль выросла вдвое за квартал</div>
-      <div><div class="vnum"><span class="from">850к</span><span class="arr">→</span><span class="to">1,7&nbsp;млн</span></div>
-      <div class="src">в месяц&nbsp;· с одного замерщика до пяти&nbsp;· WowМебель</div></div>
-    </a>
-    <a class="val" href="cases/werman.html">
-      <div class="vh">Средний чек вырос в полтора раза</div>
-      <div><div class="vnum"><span class="from">890к</span><span class="arr">→</span><span class="to">1,34&nbsp;млн</span></div>
-      <div class="src">цикл сделки сократился с 14&nbsp;дней до 4&nbsp;· Werman</div></div>
-    </a>
-    <a class="val" href="cases/bank-broker.html">
-      <div class="vh">Анализ заёмщика вместо трёх часов</div>
-      <div><div class="vnum"><span class="from">3&nbsp;ч</span><span class="arr">→</span><span class="to">2&nbsp;мин</span></div>
-      <div class="src">в девяносто раз быстрее&nbsp;· банковский брокер</div></div>
-    </a>
-    <a class="val" href="cases/help-me.html">
-      <div class="vh">Тот же поток лидов, вчетверо больше встреч</div>
-      <div><div class="vnum"><span class="from">3,2%</span><span class="arr">→</span><span class="to">14%</span></div>
-      <div class="src">конверсия входящих во встречу&nbsp;· Help Me</div></div>
-    </a>
-    <a class="val" href="cases/mpshine.html">
-      <div class="vh">Склад ушёл из Excel в систему</div>
-      <div><div class="vnum"><span class="to">20&nbsp;листов</span></div>
-      <div class="src">Excel-макросов заменила одна система на пять ролей&nbsp;· MPShine</div></div>
-    </a>
-  </div>
-  <div class="proof-more">
-    <p>Здесь шесть, а в публичной подборке двенадцать: с выручкой, конверсией, сроками и тем, что по дороге пошло не так. Плюс сорок с лишним проектов под NDA.</p>
-    <a class="btn-dark" href="cases.html">Открыть все двенадцать кейсов</a>
-  </div>
-</section>
+      <!-- 4 elevated scope cards -->
+      <div class="scope-strip" aria-label="Направления работы" data-reveal style="--d:4">
+        <button type="button" class="scope-item spotlight-box" data-jump="ops">
+          <div class="scope-top">
+            <span class="scope-name">Склады и внутренний софт</span>
+            <span class="scope-proof mono">iOS · Android · Web</span>
+          </div>
+          <span class="scope-sub">Свои ERP/WMS вместо Excel-макросов и пересорта</span>
+        </button>
 
-<!-- ============ PARTNERS ============ -->
-<section class="container section" id="partners" data-screen-label="02a Partners">
-  <div class="sec-head">
-    <span class="tag">Кому уже строил</span>
-    <h2 class="s-title">Эти компании пустили меня в свои процессы.</h2>
-  </div>
-  <div class="pgrid">
-    <a class="pc" href="cases/mpshine.html"><div class="pc-n">MPShine</div><div class="pc-i">фулфилмент&nbsp;· складская операционная система</div></a>
-    <a class="pc" href="cases/north-west-parts.html"><div class="pc-n">North West Parts</div><div class="pc-i">автозапчасти&nbsp;· 19&nbsp;000&nbsp;SKU без пересорта</div></a>
-    <div class="pc"><div class="pc-n">Skillbox</div><div class="pc-i">образование&nbsp;· методология курса по ИИ</div></div>
-    <a class="pc" href="cases/help-me.html"><div class="pc-n">Help Me</div><div class="pc-i">списание долгов&nbsp;· захват лидов голосом и текстом</div></a>
-    <a class="pc" href="cases/werman.html"><div class="pc-n">Werman</div><div class="pc-i">станки&nbsp;· продажи без техконсультаций</div></a>
-    <a class="pc" href="cases/investments.html"><div class="pc-n">Инвестиции России</div><div class="pc-i">финтех&nbsp;· квалификация инвесторов</div></a>
-  </div>
-  <div class="pnda">И ещё сорок с лишним проектов, о которых я не могу рассказать. Финтех, телеком, крупный B2B — там NDA, и я его не нарушаю даже когда очень хочется.</div>
-</section>
+        <button type="button" class="scope-item spotlight-box" data-jump="sales">
+          <div class="scope-top">
+            <span class="scope-name">Продажи и запись 24/7</span>
+            <span class="scope-proof mono">12% → 41%</span>
+          </div>
+          <span class="scope-sub">Ответ за 30 секунд, оплата и слот в календаре</span>
+        </button>
 
-<!-- ============ LADDER ============ -->
-<section class="container section" id="products" data-screen-label="02b Ladder">
-  <div class="sec-head">
-    <span class="tag">Чем занимаюсь</span>
-    <h2 class="s-title">Главное — собрать систему под ваш процесс.</h2>
-    <p class="lead">Плюс три своих продукта. Каждым пользуюсь сам, поэтому они стоят здесь рядом с основной работой.</p>
-  </div>
+        <button type="button" class="scope-item spotlight-box" data-jump="docs">
+          <div class="scope-top">
+            <span class="scope-name">Анализ документов и баз</span>
+            <span class="scope-proof mono">3 ч → 2 мин</span>
+          </div>
+          <span class="scope-sub">Разбор PDF, реестров и каталогов на сотни тысяч строк</span>
+        </button>
 
-  <div class="ladder">
-
-    <a class="lad main" href="#price">
-      <div class="lad-top">
-        <span class="tag on-dark">Основная работа</span>
-        <span class="lad-p mono">100&#8288;–&#8288;350&nbsp;тыс ₽</span>
-      </div>
-      <div class="lad-n">Разработка под вас</div>
-      <p class="lad-d">Смотрю, где именно в вашем процессе теряются деньги, считаю окупаемость до первой строки кода и собираю систему под это. Боты и интеграции, веб-интерфейсы, складской учёт, аналитика документов. 1&#8288;–&#8288;3&nbsp;месяца от старта до продакшена. Пятьдесят таких за спиной, двенадцать разобраны публично с цифрами.</p>
-      <div class="lad-f"><span class="go-link">Сколько это стоит</span></div>
-    </a>
-
-    <a class="lad" href="https://ozon-calculator.ru" target="_blank" rel="noopener">
-      <div class="lad-top"><span class="tag">Свой продукт</span><span class="lad-p mono">от 1&nbsp;690&nbsp;₽/мес</span></div>
-      <div class="lad-n sm">Ozon-юнит</div>
-      <p class="lad-d">Реальная маржа селлера с учётом 15+&nbsp;статей расходов. Считает за тридцать секунд, подключается за минуту через Ozon Seller API. Первые три дня бесплатно.</p>
-      <div class="lad-nums">
-        <div><div class="n mono">15&nbsp;111</div><div class="l">расчётов сделано</div></div>
-        <div><div class="n mono">186</div><div class="l">селлеров считают маржу</div></div>
-        <div><div class="n mono">9&nbsp;507</div><div class="l">категорий Ozon с живыми комиссиями</div></div>
-        <div><div class="n mono">18</div><div class="l">статей расходов в расчёте</div></div>
-      </div>
-      <div class="lad-f"><span class="go-link">ozon-calculator.ru <span class="ar mono">↗</span></span></div>
-    </a>
-
-    <div class="lad-col">
-      <a class="lad" href="https://opencowork.ru" target="_blank" rel="noopener">
-        <div class="lad-top"><span class="tag">Флагман</span><span class="lad-p mono">от 0&nbsp;₽</span></div>
-        <div class="lad-n sm">OpenCowork</div>
-        <p class="lad-d">AI-сотрудник для многошаговых задач: ставите задачу — агент собирает контекст, делает работу и возвращает результат на проверку. Делаю как сооснователь.</p>
-        <div class="lad-f"><span class="go-link">opencowork.ru <span class="ar mono">↗</span></span></div>
-      </a>
-      <a class="lad" href="https://micmiky.ru" target="_blank" rel="noopener">
-        <div class="lad-top"><span class="tag">Свой продукт</span><span class="lad-p mono">от 0&nbsp;₽</span></div>
-        <div class="lad-n sm">Micmiky</div>
-        <p class="lad-d">Пишет встречу без бота в звонке. После — задачи, резюме и черновик КП.</p>
-        <div class="lad-f"><span class="go-link">micmiky.ru <span class="ar mono">↗</span></span></div>
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ LEARNED ============ -->
-<section class="container section" data-screen-label="02c Learned">
-  <div class="sec-head">
-    <span class="tag">Что понял по ходу</span>
-    <h2 class="s-title">Что оказалось совсем не&nbsp;так, как выглядело снаружи.</h2>
-  </div>
-  <div class="learned">
-
-    <a class="lr" href="cases/wowmebel.html">
-      <div class="lq">Ночной трафик мы списывали в «низкокачественный». А его <em>просто никто не обрабатывал</em>.</div>
-      <div class="lf"><span class="lc">WowМебель&nbsp;· продажи 24/7</span></div>
-    </a>
-
-    <a class="lr" href="cases/federal-provider.html">
-      <div class="lq">«Нет покрытия» мы считали отказом. А это <em>просто другой сегмент</em>: перестали их выбрасывать, и за неделю появилась новая статья дохода.</div>
-      <div class="lf"><span class="lc">Федеральный провайдер&nbsp;· телеком</span></div>
-    </a>
-
-    <a class="lr" href="cases/help-me.html">
-      <div class="lq">Юридический клиент трубку берёт, но <em>не у незнакомого номера</em>. Уговорить его нельзя, можно только попасть в тот короткий момент, когда он сам готов говорить.</div>
-      <div class="lf"><span class="lc">Help Me&nbsp;· списание долгов</span></div>
-    </a>
-
-    <a class="lr" href="cases/north-west-parts.html">
-      <div class="lq">Никакая нейросеть не спасёт, если данные о складе неактуальны. Половина работы здесь — <em>не ИИ, а инженерия данных</em>.</div>
-      <div class="lf"><span class="lc">North West Parts&nbsp;· 19&nbsp;000&nbsp;SKU</span></div>
-    </a>
-
-  </div>
-</section>
-
-<!-- ============ PRICE ============ -->
-<section class="container section" id="price" data-screen-label="02d Price">
-  <div class="sec-head">
-    <span class="tag">Цены</span>
-    <h2 class="s-title">Сколько это стоит.</h2>
-  </div>
-
-  <div class="price-grid">
-
-    <div class="price-card">
-      <span class="tag">01&nbsp;· Бот или интеграция</span>
-      <div class="pc-sum">100&#8288;–&#8288;200&nbsp;<span class="unit">тыс&nbsp;₽</span></div>
-      <p class="pc-what">ИИ-ассистент принимает заявку за 30&nbsp;секунд, квалифицирует, консультирует, бронирует встречу. Менеджеру достаются только горячие.</p>
-      <div class="pc-drivers">
-        <div class="dl">От чего зависит цена</div>
-        <ul>
-          <li>сколько каналов: сайт, мессенджеры, звонки, почта</li>
-          <li>объём входящего потока</li>
-          <li>сколько документации агент держит в голове</li>
-        </ul>
-      </div>
-      <div class="pc-ref">
-        <a href="cases/wowmebel.html">WowМебель</a>
-        <a href="cases/werman.html">Werman</a>
-        <a href="cases/help-me.html">Help&nbsp;Me</a>
-        <a href="cases/bank-broker.html">Банковский брокер</a>
+        <button type="button" class="scope-item spotlight-box" data-jump="ads">
+          <div class="scope-top">
+            <span class="scope-name">Сайты и ИИ-реклама</span>
+            <span class="scope-proof mono">от 50&nbsp;000&nbsp;₽</span>
+          </div>
+          <span class="scope-sub">Упаковка и управление Директом через движок Ритм</span>
+        </button>
       </div>
     </div>
+  </section>
 
-    <div class="price-card">
-      <span class="tag">02&nbsp;· Система с интерфейсами</span>
-      <div class="pc-sum">от 200&nbsp;<span class="unit">тыс&nbsp;₽</span></div>
-      <p class="pc-what">Процесс оцифровывается целиком: свой интерфейс под каждую роль, учёт, логика, отчёты. Excel после этого можно закрыть.</p>
-      <div class="pc-drivers">
-        <div class="dl">От чего зависит цена</div>
-        <ul>
-          <li>сколько ролей у системы</li>
-          <li>сколько складов, точек, номенклатуры</li>
-          <li>нужен ли биллинг сторонним клиентам</li>
-        </ul>
+  <!-- 2. FEATURED WORK SHOWCASES (Container Scroll 3D Un-tilt + Full-frame Contain + Lightbox) -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <h2 class="sec-title">Системы в работе и цифры «было → стало».</h2>
+        <p class="sec-desc">В открытой подборке 15&nbsp;разборов с живыми экранами и фактами. Любой скриншот можно открыть целиком по клику. Ещё 40+&nbsp;проектов под&nbsp;NDA.</p>
       </div>
-      <div class="pc-ref">
-        <a href="cases/mpshine.html">MPShine</a>
-        <a href="cases/north-west-parts.html">North West Parts</a>
-      </div>
-    </div>
 
-    <div class="price-card top">
-      <span class="tag">03&nbsp;· Потолок на сегодня</span>
-      <div class="pc-sum">350&nbsp;<span class="unit">тыс&nbsp;₽</span></div>
-      <p class="pc-what">Самый крупный проект за три года. Складская операционная система с нуля: интерфейсы, логика, учёт, биллинг, пять ролей пользователей. Аналог «Мой склад» плюс CRM, собранный под один конкретный бизнес.</p>
-      <div class="pc-drivers">
-        <div class="dl">Что вошло</div>
-        <ul>
-          <li>расчёт зарплаты упаковщика в реальном времени</li>
-          <li>контроль аномалий и пересорта</li>
-          <li>личный кабинет и счета для фулфилмент-клиентов</li>
-        </ul>
-      </div>
-      <div class="pc-ref">
-        <a class="go-link" href="cases/mpshine.html">Открыть разбор</a>
-      </div>
-    </div>
+      <div class="showcase-stack">
 
-  </div>
+        <!-- Разворот 01: MPShine -->
+        <article class="showcase">
+          <div class="showcase-stage is-dark-podium spotlight-box on-dark" data-podium data-scroll-untilt>
+            <div class="podium-viewport" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть скриншот MPShine в полном размере">
+              <img src="assets/mp-hero.jpg" alt="Кабинет менеджера и мобильное приложение MPShine" data-slide="0" />
+              <img src="assets/mp-queue.jpg" alt="Очередь упаковки и смены в MPShine" data-slide="1" hidden />
+              <img src="assets/mp-anom.jpg" alt="Контроль аномалий и списаний в MPShine" data-slide="2" hidden />
+              <span class="zoom-pill mono">Открыть 100%</span>
+            </div>
+            <div class="podium-bar">
+              <div class="animated-tabs" role="tablist" aria-label="Экраны системы MPShine" data-sliding-tabs>
+                <span class="tab-pill-bg" aria-hidden="true"></span>
+                <button type="button" role="tab" aria-selected="true" data-target="0">Менеджер и мобилка</button>
+                <button type="button" role="tab" aria-selected="false" data-target="1">Очередь</button>
+                <button type="button" role="tab" aria-selected="false" data-target="2">Аномалии</button>
+              </div>
+              <span class="podium-caption mono">Демо-данные клиента</span>
+            </div>
+          </div>
 
-  <!-- окупаемость -->
-  <div class="payback">
-    <div>
-      <h3>Платите один раз. Работает каждый день.</h3>
-      <p>У North West Parts 9% заказов уезжало обратно из-за пересорта. После системы&nbsp;— 1% на 19&nbsp;000&nbsp;SKU. Система осталась у клиента целиком, без абонплаты.</p>
-    </div>
-    <div>
-      <div class="pb-n ba"><span class="ba-from">9%</span><span class="ba-arr">→</span><span class="ba-to">1%</span></div>
-      <div class="pb-l">возвраты из-за пересорта</div>
-    </div>
-  </div>
+          <div class="showcase-info" data-reveal>
+            <div class="sc-meta mono">Флагман · Промышленная ERP / WMS-платформа · 1&nbsp;277&nbsp;коммитов</div>
+            <h3>MPShine: операционная платформа склада и трёх маркетплейсов.</h3>
+            <p class="sc-text">Начиналось с замены двадцати листов Excel, а выросло в полноценную ERP-систему: веб-кабинеты, нативные приложения под iOS и Android, адресное хранение по полкам, печать через BarTender, МПС-прогноз поставок и отдельный ЛК биллинга для сторонних заказчиков.</p>
+            <div class="sc-tags">
+              <span class="sc-tag">iOS и Android приложения</span>
+              <span class="sc-tag">Ozon · WB · Яндекс Маркет</span>
+              <span class="sc-tag">МПС-прогноз v2</span>
+              <span class="sc-tag">ЛК заказчиков и биллинг</span>
+            </div>
+            <div class="sc-metrics">
+              <div class="scm-box">
+                <div class="scm-val mono is-accent">Web + App</div>
+                <div class="scm-lbl">свои iOS и Android склада</div>
+              </div>
+              <div class="scm-box">
+                <div class="scm-val mono" data-ticker="424" data-suffix="+">424+</div>
+                <div class="scm-lbl">автоконтролей CI и баланса</div>
+              </div>
+              <div class="scm-box">
+                <div class="scm-val mono">Real-time</div>
+                <div class="scm-lbl">зарплата, кураторство и акты</div>
+              </div>
+            </div>
+            <a class="text-link" href="cases/mpshine.html">Открыть полный разбор MPShine</a>
+          </div>
+        </article>
 
-  <!-- условия -->
-  <div class="terms">
-    <div class="term"><div class="tn">Оплата</div><div class="td">50% предоплата, 50% после сдачи.</div></div>
-    <div class="term"><div class="tn">Рассрочка</div><div class="td">Например, четыре недели по 25%. Или под ваш кэшфлоу — обсуждаемо.</div></div>
-    <div class="term"><div class="tn">Срок</div><div class="td">1&#8288;–&#8288;3&nbsp;месяца от старта до продакшена, без «квартала на обследование».</div></div>
-    <div class="term"><div class="tn">Документы</div><div class="td">Договор, счёт, закрывающие. Реквизиты пришлю по запросу.</div></div>
-    <div class="term"><div class="tn">ТЗ</div><div class="td">Пишу сам и включаю в цену. Отдельного счёта за него не будет.</div></div>
-    <div class="term"><div class="tn">Кому подходит</div><div class="td">Ограничений по обороту, штату и нише нет. Смотрю на процесс.</div></div>
-  </div>
+        <!-- Разворот 02: VAG MOTOR + Ритм -->
+        <article class="showcase is-reverse">
+          <div class="showcase-stage spotlight-box" data-podium data-scroll-untilt>
+            <div class="podium-viewport" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть кадр VAG MOTOR и Ритм в полном размере">
+              <img src="assets/vag-engine.webp" alt="Визуальная сцена нового сайта VAG MOTOR с двигателем Audi TFSI" data-slide="0" />
+              <img src="assets/rhythm-ui.jpg" alt="Кабинет ИИ-менеджера рекламы Ритм" data-slide="1" hidden />
+              <span class="zoom-pill mono">Открыть 100%</span>
+            </div>
+            <div class="podium-bar">
+              <div class="animated-tabs" role="tablist" aria-label="Экраны кейса VAG MOTOR и Ритм" data-sliding-tabs>
+                <span class="tab-pill-bg" aria-hidden="true"></span>
+                <button type="button" role="tab" aria-selected="true" data-target="0">Новый сайт VAG MOTOR</button>
+                <button type="button" role="tab" aria-selected="false" data-target="1">ИИ-кабинет Ритм</button>
+              </div>
+              <span class="podium-caption mono">vag-motor.ru + Ритм</span>
+            </div>
+          </div>
 
-  <!-- как всё пойдёт -->
-  <div class="steps">
-    <span class="tag">Что будет происходить</span>
-    <h3>Как это пойдёт, по дням.</h3>
-    <div class="steps-list">
-      <div class="st">
-        <div class="st-w">Сегодня</div>
-        <div class="st-t"><b>Вы пишете в Telegram.</b> Отвечаю я, не менеджер. Договариваемся, когда созвонимся.</div>
+          <div class="showcase-info" data-reveal>
+            <div class="sc-meta mono">Свежий кейс · Моторная мастерская VAG + движок Ритм</div>
+            <h3>VAG MOTOR: с сарафана и Авито на управляемый поток заявок.</h3>
+            <p class="sc-text">Мастерская жила на рекомендациях и Картах, а первый тест на старом сайте дал 0&nbsp;заявок со 102&nbsp;мобильных визитов. Пересобрали сайт с визуалом через нейросети, открыли вилки цен и подключили мой ИИ-движок Ритм к Директу и Метрике.</p>
+            <div class="sc-tags">
+              <span class="sc-tag">Новый сайт на Nuxt 4</span>
+              <span class="sc-tag">ИИ-управление Директом</span>
+              <span class="sc-tag">Радар ЕПК + 70 минус-слов</span>
+            </div>
+            <div class="sc-metrics">
+              <div class="scm-box">
+                <div class="scm-val mono is-accent">19 заявок</div>
+                <div class="scm-lbl">за первые 3-4&nbsp;дня запуска</div>
+              </div>
+              <div class="scm-box">
+                <div class="scm-val mono">86% → 27%</div>
+                <div class="scm-lbl">доля мусорного трафика</div>
+              </div>
+              <div class="scm-box">
+                <div class="scm-val mono">20 целей</div>
+                <div class="scm-lbl">Метрики и сбор лидов в Ритм</div>
+              </div>
+            </div>
+            <div class="sc-links">
+              <a class="text-link" href="cases/vag-motor.html">Открыть полный разбор VAG MOTOR</a>
+              <a class="text-link" href="#products" data-open-product="rhythm">Как устроен движок Ритм</a>
+            </div>
+          </div>
+        </article>
+
       </div>
-      <div class="st">
-        <div class="st-w">Через день-два</div>
-        <div class="st-t"><b>Сорок минут разговора.</b> Вы рассказываете, где болит, я считаю вслух, во что это обходится в месяц. Бесплатно.</div>
-      </div>
-      <div class="st">
-        <div class="st-w">Ещё пара дней</div>
-        <div class="st-t"><b>Присылаю смету.</b> Что делаю, сколько стоит, когда сдам. Если по моим же расчётам не окупится — напишу и это, такое уже было дважды.</div>
-      </div>
-      <div class="st">
-        <div class="st-w">Договорились</div>
-        <div class="st-t"><b>Половину вперёд, и я начал.</b> Показываю по ходу, а не пропадаю на месяц. Спрашиваю, когда упираюсь.</div>
-      </div>
-      <div class="st">
-        <div class="st-w">Через месяц</div>
-        <div class="st-t"><b>Работает.</b> Ваши люди пользуются, вы платите вторую половину. Ключи у вас уже давно.</div>
-      </div>
-    </div>
-  </div>
 
-  <!-- что получает клиент -->
-  <div class="hand-head">
-    <span class="tag">Что останется у вас</span>
-  </div>
-  <div class="handover">
-
-    <div class="hv">
-      <div class="hv-top">
-        <h3>Забираете всё себе</h3>
-        <span class="hv-p muted">без абонплаты</span>
-      </div>
-      <ul>
-        <li>Система, которую сразу включают в работу</li>
-        <li>Все доступы и ключи</li>
-        <li>Вся инфраструктура переходит к вам</li>
-      </ul>
-      <div class="hv-note">Дальше система ваша целиком. Серверы и токены оплачиваете напрямую, дорабатывать можете кем угодно. Я больше не нужен, и это нормально.</div>
-    </div>
-
-    <div class="hv">
-      <div class="hv-top">
-        <h3>Оставляете на нас</h3>
-        <span class="hv-p">от 25&nbsp;000&nbsp;₽ / мес</span>
-      </div>
-      <ul>
-        <li>Токены, серверы и хостинг оплачиваю я</li>
-        <li>Техническое обслуживание системы</li>
-        <li>Если что-то упало, это моя забота</li>
-      </ul>
-      <div class="hv-note">Одна строка расхода в месяц вместо десяти счетов от разных сервисов. Вы про инфраструктуру не думаете вообще.</div>
-    </div>
-
-  </div>
-
-  <!-- что сверху -->
-  <div class="bonus">
-    <span class="tag">Что сверху, без доплаты</span>
-    <h3>Три вещи, без которых система остаётся просто установленной.</h3>
-    <div class="bonus-list">
-      <div class="bn">
-        <div class="bn-top">
-          <div class="bn-t">Первый месяц сопровождения</div>
-          <div class="bn-v">25&nbsp;000&nbsp;₽ → 0</div>
+      <!-- Реестр ещё 7 ключевых внедрений -->
+      <div class="ledger-block" id="more-cases" data-reveal>
+        <div class="ledger-head">
+          <h3>Ещё семь показательных внедрений</h3>
+          <div class="animated-tabs" role="group" aria-label="Фильтр по задачам" data-sliding-tabs data-ledger-filter>
+            <span class="tab-pill-bg" aria-hidden="true"></span>
+            <button type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button type="button" data-filter="ops" aria-pressed="false">Склад и учёт</button>
+            <button type="button" data-filter="sales" aria-pressed="false">Продажи и запись</button>
+            <button type="button" data-filter="docs" aria-pressed="false">Документы</button>
+          </div>
         </div>
-        <div class="bn-d">Первый месяц токены, серверы, хостинг и обслуживание за мой счёт. За этот месяц вы сами поймёте, нужно ли вам сопровождение дальше. Не нужно — забираете ключи и уходите, я не обижусь.</div>
-      </div>
-      <div class="bn">
-        <div class="bn-top">
-          <div class="bn-t">Обучение ваших людей</div>
-          <div class="bn-v">входит</div>
+
+        <div class="case-ledger spotlight-box">
+          <a class="cl-row" href="cases/warehouse-returns.html" data-cat="ops">
+            <span class="cl-name">Склад возвратов Ozon и Авито</span>
+            <span class="cl-niche">E-commerce · NDA</span>
+            <span class="cl-what">10&nbsp;модулей за месяц: приёмка по сканеру, споры Ozon, FBO и ИИ-продавец на Авито с листом ожидания</span>
+            <span class="cl-metric mono"><span class="cl-to">1&nbsp;мес · 517+ тестов</span></span>
+          </a>
+
+          <a class="cl-row" href="cases/cosmetology.html" data-cat="sales">
+            <span class="cl-name">Сеть клиник косметологии</span>
+            <span class="cl-niche">3&nbsp;города · NDA</span>
+            <span class="cl-what">ИИ-консультация, оплата и запись в календарь в мессенджерах, соцсетях и на 10+&nbsp;аккаунтах Авито</span>
+            <span class="cl-metric mono"><span class="cl-to">24/7 · 0 потерь</span></span>
+          </a>
+
+          <a class="cl-row" href="cases/north-west-parts.html" data-cat="ops">
+            <span class="cl-name">North West Parts</span>
+            <span class="cl-niche">Автозапчасти · 19&nbsp;000&nbsp;SKU</span>
+            <span class="cl-what">Синхронизация остатков каждые 10&nbsp;минут и подбор деталей по VIN</span>
+            <span class="cl-metric mono"><span class="cl-from">9%</span><span class="cl-to">1% возвратов</span></span>
+          </a>
+
+          <a class="cl-row" href="cases/wowmebel.html" data-cat="sales">
+            <span class="cl-name">WowМебель</span>
+            <span class="cl-niche">Кухни на заказ</span>
+            <span class="cl-what">ИИ-продавец на Авито отвечает за 30&nbsp;секунд и доводит до замера</span>
+            <span class="cl-metric mono"><span class="cl-from">12%</span><span class="cl-to">41% в замер</span></span>
+          </a>
+
+          <a class="cl-row" href="cases/werman.html" data-cat="sales">
+            <span class="cl-name">Werman</span>
+            <span class="cl-niche">B2B · Станки</span>
+            <span class="cl-what">Квалификация и подбор оборудования до живого менеджера</span>
+            <span class="cl-metric mono"><span class="cl-from">14&nbsp;дн</span><span class="cl-to">4&nbsp;дня цикл</span></span>
+          </a>
+
+          <a class="cl-row" href="cases/bank-broker.html" data-cat="docs">
+            <span class="cl-name">Банковский брокер</span>
+            <span class="cl-niche">Финтех · NDA</span>
+            <span class="cl-what">Разбор PDF-отчётов заёмщика по каталогу из 43&nbsp;банков</span>
+            <span class="cl-metric mono"><span class="cl-from">3&nbsp;ч</span><span class="cl-to">2&nbsp;мин анализ</span></span>
+          </a>
+
+          <a class="cl-row" href="cases/help-me.html" data-cat="sales">
+            <span class="cl-name">Help Me</span>
+            <span class="cl-niche">Юридическая сеть · 6&nbsp;каналов</span>
+            <span class="cl-what">Голосовой и текстовый захват лидов с записью в Битрикс24</span>
+            <span class="cl-metric mono"><span class="cl-from">3,2%</span><span class="cl-to">14% во встречу</span></span>
+          </a>
         </div>
-        <div class="bn-d">Самая частая смерть автоматизации выглядит так: систему поставили, а работать продолжают по-старому. Поэтому сажусь с вашими людьми и объясняю, пока не начнут пользоваться сами.</div>
-      </div>
-      <div class="bn">
-        <div class="bn-top">
-          <div class="bn-t">Замер через 30&nbsp;дней</div>
-          <div class="bn-v">входит</div>
+
+        <div class="ledger-foot">
+          <p>В каталоге 15&nbsp;публичных разборов и 2&nbsp;проекта, которые я закрыл до продакшена, когда цифры не сошлись.</p>
+          <a class="btn-fx btn-fx-dark" href="cases.html">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Открыть все 15 кейсов</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>В каталог кейсов</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
         </div>
-        <div class="bn-d">Через месяц работы считаю ту же цифру, которую мы считали на разборе: сколько было до системы и сколько стало. Присылаю расчёт как есть. Если стало хуже, это тоже будет в расчёте.</div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- а если не сработает -->
-  <div class="guar">
-    <span class="tag">А если не сработает</span>
-    <h3>Шесть причин, по которым вы рискуете меньше, чем кажется.</h3>
-    <div class="guar-list">
-      <div class="gu">
-        <div class="gu-t">Половину платите после сдачи</div>
-        <div class="gu-d">Предоплата 50%, остальное — когда система сдана. Пока не сдал, из ваших денег у меня только первый платёж.</div>
+  <!-- 3. FIVE OWN PRODUCTS (Graphite Monolith + Spotlight + Zero-crop Screens) -->
+  <section class="band-dark on-dark" id="products">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <h2 class="sec-title">Пять своих продуктов в живой работе.</h2>
+        <p class="sec-desc">Проверяю технологии на собственных коммерческих сервисах, а не на деньгах клиентов. Эти пять продуктов работают в продакшене каждый день.</p>
       </div>
-      <div class="gu">
-        <div class="gu-t">Правки по ТЗ — бесплатно</div>
-        <div class="gu-d">Что записали в задании на старте, то и довожу, сколько бы заходов ни понадобилось. Захотите сверх того, о чём не договаривались, — посчитаю и назову цену до того, как начну.</div>
+
+      <div class="prod-tabs-bar" role="tablist" aria-label="Свои продукты Sparrow" data-reveal>
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="true" aria-controls="prod-ozon" data-prod="ozon">
+          <div class="ptb-name">Ozon-юнит</div>
+          <div class="ptb-meta mono">15&nbsp;111 расчётов</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-llm" data-prod="llm">
+          <div class="ptb-name">LLMTOKENAPI</div>
+          <div class="ptb-meta mono">47,2&nbsp;млрд токенов</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-rhythm" data-prod="rhythm">
+          <div class="ptb-name">Ритм</div>
+          <div class="ptb-meta mono">от 50&nbsp;000&nbsp;₽ · Директ</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-oc" data-prod="oc">
+          <div class="ptb-name">OpenCowork</div>
+          <div class="ptb-meta mono">Юристы и документы</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-mic" data-prod="mic">
+          <div class="ptb-name">Micmiky</div>
+          <div class="ptb-meta mono">Встречи без бота</div>
+        </button>
       </div>
-      <div class="gu">
-        <div class="gu-t">Скажу «нет», если не окупится</div>
-        <div class="gu-d">Считаю до старта. Не сходится — так и напишу. Дважды я отказался от проектов, которые уже был готов делать, и оба раза остался без денег. Не жалею. <a class="gu-l" href="lessons.html">Оба разбора здесь</a></div>
+
+      <!-- Ozon-юнит -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-ozon">
+        <div class="psp-copy">
+          <h3>Ozon-юнит</h3>
+          <p>Считает реальную маржу селлера после 18&nbsp;статей расходов, логистики по складам, ДРР и списания закупок по FIFO. Сразу видно, куда и сколько товара отгружать.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Расчётов сделано</span><strong class="mono" data-ticker="15111">15&nbsp;111</strong></div>
+            <div class="psp-stat-row"><span>Селлеров считают маржу</span><strong class="mono" data-ticker="186">186</strong></div>
+            <div class="psp-stat-row"><span>Медианный разрыв маржи</span><strong class="mono">38% → 11%</strong></div>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://ozon-calculator.ru" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Перейти на ozon-calculator.ru</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Открыть сервис</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран Ozon-юнит целиком">
+            <img src="assets/ozon-analytics.png" alt="Аналитика маржи по SKU в Ozon-юнит" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
       </div>
-      <div class="gu">
-        <div class="gu-t">Ключи у вас с первого дня</div>
-        <div class="gu-d">Не понравится, как я работаю — забираете доступы и уходите к другим. У меня на стороне ничего не заперто.</div>
+
+      <!-- LLMTOKENAPI -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-llm" hidden>
+        <div class="psp-copy">
+          <h3>LLMTOKENAPI</h3>
+          <p>Собственный контур API для AI-агентов и приложений: DeepSeek, GLM, MiniMax и Kimi по подписке через один эндпоинт. Подключается к OpenCode, Codex, Cline и Claude Code, для юрлиц оплата по счёту.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Проведено через контур</span><strong class="mono">47,2&nbsp;млрд токенов</strong></div>
+            <div class="psp-stat-row"><span>Доступность за месяц</span><strong class="mono">99,44%</strong></div>
+            <div class="psp-stat-row"><span>Тарифы на 30&nbsp;дней</span><strong class="mono">2&nbsp;990 / 6&nbsp;000 / 19&nbsp;900&nbsp;₽</strong></div>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://llmtokenapi.ru" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Перейти на llmtokenapi.ru</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Открыть сервис</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран LLMTOKENAPI целиком">
+            <img src="assets/llmtokenapi.png" alt="Главная страница сервиса LLMTOKENAPI" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
       </div>
-      <div class="gu">
-        <div class="gu-t">Да, у вас своя специфика</div>
-        <div class="gu-d">Первая неделя всегда уходит на ваш процесс: кто что делает, где работа передаётся из рук в руки, где её потом переделывают. ТЗ пишу уже после этого, и оно попадает в договор.</div>
+
+      <!-- Ритм -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-rhythm" hidden>
+        <div class="psp-copy">
+          <h3>Ритм</h3>
+          <p>Автономный ИИ-менеджер Яндекс Директа, который можно подключить к вашему бизнесу. Сам читает сайт, режет слив бюджета на мусорных запросах через Радар ЕПК, собирает заявки без хранения ПДн и снижает цену привлечения.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Подключение к бизнесу</span><strong class="mono">от 50&nbsp;000&nbsp;₽ + бюджет</strong></div>
+            <div class="psp-stat-row"><span>Интеграции</span><strong class="mono">Директ API · Метрика · Wordstat</strong></div>
+            <div class="psp-stat-row"><span>Контроль сайта</span><strong class="mono">SEO и ЭПОС под Алису AI</strong></div>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Подключить Ритм к проекту</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Написать в Telegram</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран Ритм целиком">
+            <img src="assets/rhythm-ui.jpg" alt="Рабочий экран ИИ-менеджера рекламы Ритм" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
       </div>
-      <div class="gu">
-        <div class="gu-t">Ваши данные никуда не уезжают</div>
-        <div class="gu-d">Документы, переписка и база лежат там, где решите вы, доступы ваши. Храню приватно, третьим лицам не передаю. Какие данные куда ходят, распишу в ТЗ до старта.</div>
+
+      <!-- OpenCowork -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-oc" hidden>
+        <div class="psp-copy">
+          <h3>OpenCowork</h3>
+          <p>Рабочее пространство с ИИ-сотрудником для многошаговых задач, который развиваю как сооснователь. В фокусе юридическая работа: разбор договоров, претензии, хронология дел и поиск по правовым базам РФ.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Сценариев применения</span><strong class="mono">8&nbsp;областей</strong></div>
+            <div class="psp-stat-row"><span>Подключённых сервисов</span><strong class="mono">7&nbsp;интеграций</strong></div>
+            <div class="psp-stat-row"><span>Тарифы в месяц</span><strong class="mono">от 0&nbsp;₽ до 14&nbsp;990&nbsp;₽</strong></div>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://opencowork.ru" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Перейти на opencowork.ru</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Открыть сервис</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран OpenCowork целиком">
+            <img src="assets/oc-desktop.png" alt="Интерфейс OpenCowork с подготовкой документа" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Micmiky -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-mic" hidden>
+        <div class="psp-copy">
+          <h3>Micmiky</h3>
+          <p>Десктоп-блокнот для встреч под Windows и macOS. Пишет звонок без подсадки бота, собирает решения, ставит задачи в трекер и готовит черновик коммерческого предложения.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Платформы</span><strong class="mono">Windows и macOS</strong></div>
+            <div class="psp-stat-row"><span>Интеграция с агентами</span><strong class="mono">MCP для Claude и Codex</strong></div>
+            <div class="psp-stat-row"><span>Тарифы</span><strong class="mono">0&nbsp;₽ / 990&nbsp;₽ / 2&nbsp;990&nbsp;₽</strong></div>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://micmiky.ru" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Перейти на micmiky.ru</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Открыть сервис</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран Micmiky целиком">
+            <img src="assets/mic-notes.png" alt="Заметки и расшифровки встреч в Micmiky" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- первый шаг -->
-  <div class="first-step">
-    <div class="fs-in">
-      <h3>Первый разговор — бесплатно.</h3>
-      <p>Сорок минут разговора. Считаем вслух: сколько часов уходит на операцию, сколько заявок теряется за ночь, во что обходится одна ошибка. В конце у вас на руках расчёт. Он ваш, даже если дальше мы не работаем.<br><br>Не сойдётся — скажу прямо и не возьмусь.</p>
-      <div class="fs-limit">Разговариваете сразу со мной, без менеджеров</div>
-    </div>
-    <a class="btn-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">Забрать разбор</a>
-  </div>
-</section>
-
-
-<!-- ============ WHY US ============ -->
-<section class="container section" id="why" data-screen-label="04 Why us">
-  <div class="sec-head">
-    <span class="tag">Почему я</span>
-    <h2 class="s-title">Почему я, а не студия на двадцать человек.</h2>
-  </div>
-  <div class="method-grid">
-    <div class="method"><h3>Агента надо учить, как нового сотрудника</h3><p>Десять лет я писал учебные программы. Агенту нужно ровно то же: объяснить роль, правила и что делать, когда всё пошло не по плану. Поэтому мои агенты не начинают выдумывать на третьем вопросе.</p></div>
-    <div class="method"><h3>Коробочных решений у меня нет</h3><p>Сначала смотрю, что теряет именно ваш бизнес. Потом строю под это. Чужой шаблон, натянутый на ваш процесс, разваливается на второй неделе.</p></div>
-    <div class="method"><h3>Сначала считаю, потом пишу код</h3><p>Если система будет стоить дороже, чем сэкономит, я скажу вам об этом до того, как вы заплатите. Два проекта я так и закрыл.</p></div>
-    <div class="method"><h3>Довожу до конца</h3><p>Проект закрыт тогда, когда ваши люди работают в системе каждый день. Презентацией с рекомендациями это не закрывается.</p></div>
-    <div class="method"><h3>Беру задачи, где ошибка дорого стоит</h3><p>Финтех, телеком, брокеридж. Там ответ «примерно» не принимается.</p></div>
-    <div class="method"><h3>Объясняю по-человечески</h3><p>Не гружу аббревиатурами и не продаю «цифровую трансформацию». Говорю, что будет делать система и сколько вы на ней заработаете.</p></div>
-  </div>
-
-  <!-- founder -->
-  <div class="founder" data-screen-label="04b Founder">
-    <div>
-      <span class="tag">За Sparrow — Сергей Воробьев</span>
-      <h3 style="margin-top:16px;">Десять лет я объяснял людям, как делать работу. Агенту объясняешь то&nbsp;же самое.</h3>
-    </div>
-    <div>
-      <p>Десять лет в обучении: методист, преподаватель, проектировщик учебных программ. В&nbsp;2023&nbsp;году пришёл в ИИ через педагогику и остался, потому что <span class="hl">работа оказалась той же: контекст, роли, проверяемый результат</span>. Только ученик теперь не человек.</p>
-      <a class="go-link" href="about.html" style="margin-top:22px;">Полная история</a>
-    </div>
-  </div>
-
-  <!-- team -->
-  <div class="team" data-screen-label="04c Team">
-    <span class="tag">Кто делает</span>
-    <h3>Нас трое. Это вся команда.</h3>
-    <div class="team-rows">
-      <div class="tm">
-        <div class="tm-n">Сергей Воробьев — это я</div>
-        <div class="tm-r">Придумываю систему целиком: где в вашем процессе теряются деньги, как это собрать и что человек увидит на экране. Понимаю с полуслова, а дальше докапываюсь до сути, пока не станет ясно, что строим на самом деле. Мини&#8209;MBA и десять лет в обучении для этого и нужны. В Telegram отвечаю тоже я.</div>
+  <!-- 4. SERVICES, PRICING + ANIMATED BEAM STEPS -->
+  <section class="sec" id="formats">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <h2 class="sec-title">Что можно заказать и сколько это стоит.</h2>
+        <p class="sec-desc">Разбираю ваш процесс до старта. Если вижу, что система не даст ощутимого сдвига, скажу об этом прямо и не возьмусь.</p>
       </div>
-      <div class="tm">
-        <div class="tm-n">Ведущий разработчик</div>
-        <div class="tm-r">Финтех, до этого Т&#8209;Банк. Подключается там, где задача технически тяжёлая: высокая нагрузка, сложные интеграции, нестандартная математика.</div>
+
+      <div class="formats-grid">
+        <div class="fmt-col spotlight-box" data-reveal style="--d:0">
+          <span class="fmt-label mono">01 · Бот или интеграция · 1&nbsp;месяц</span>
+          <div class="fmt-price mono">100&#8288;-&#8288;200&nbsp;тыс.&nbsp;₽</div>
+          <p class="fmt-desc">ИИ-ассистент принимает обращения 24/7, консультирует по услугам или каталогу, принимает оплату и передаёт готовые записи в CRM.</p>
+          <div class="fmt-cases">Примеры: Косметология (3 города), WowМебель, Werman, Help Me</div>
+        </div>
+
+        <div class="fmt-col spotlight-box" data-reveal style="--d:1">
+          <span class="fmt-label mono">02 · Система с интерфейсами · 1&nbsp;месяц</span>
+          <div class="fmt-price mono">от 200&nbsp;тыс.&nbsp;₽</div>
+          <p class="fmt-desc">Собственный софт под ваш процесс: рабочие экраны по ролям, учёт остатков и возвратов, разбор документов, контроль аномалий.</p>
+          <div class="fmt-cases">Примеры: Склад возвратов Ozon + Авито, North West Parts, Брокер</div>
+        </div>
+
+        <div class="fmt-col is-flagship spotlight-box on-dark" data-reveal style="--d:2">
+          <span class="fmt-label mono">03 · Платформа с нуля · 1&nbsp;месяц</span>
+          <div class="fmt-price mono">350&nbsp;тыс.&nbsp;₽</div>
+          <p class="fmt-desc">Крупная внутренняя операционная система под роли, расчёт зарплат в реальном времени, биллинг сторонних клиентов и интеграции с площадками.</p>
+          <div class="fmt-cases">Флагман: MPShine (веб + iOS/Android, 3 маркетплейса, прогноз поставок)</div>
+        </div>
       </div>
-      <div class="tm">
-        <div class="tm-n">Второй разработчик</div>
-        <div class="tm-r">Держит то, что уже работает. Упало в субботу ночью — это к нему.</div>
+
+      <!-- Отдельная строка про готовый продукт-услугу Ритм -->
+      <div class="rhythm-service-bar spotlight-box" data-reveal>
+        <div class="rsb-left">
+          <div class="rsb-title">Подключение ИИ-системы «Ритм» к вашему Яндекс Директу</div>
+          <p class="rsb-sub">Отдельная услуга, которую можно поставить почти в любой бизнес: ИИ сам режет мусорный трафик, следит за заявками и снижает цену привлечения.</p>
+        </div>
+        <div class="rsb-right">
+          <span class="rsb-price mono">от 50&nbsp;000&nbsp;₽ + бюджет</span>
+          <a class="btn-fx btn-fx-dark" href="https://t.me/SergChina" target="_blank" rel="noopener">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Обсудить запуск</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Написать в Telegram</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="terms-shell spotlight-box" data-reveal>
+        <div class="animated-tabs" role="tablist" aria-label="Условия и шаги" data-sliding-tabs data-terms-tabs>
+          <span class="tab-pill-bg" aria-hidden="true"></span>
+          <button type="button" role="tab" aria-selected="true" aria-controls="tp-steps">Как идём за 1 месяц</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tp-terms">Оплата, ключи и бонусы</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tp-risks">Как снимаю риски</button>
+        </div>
+
+        <div class="terms-panel" role="tabpanel" id="tp-steps">
+          <div class="steps-beam-wrap">
+            <div class="beam-track" aria-hidden="true"><div class="beam-pulse"></div></div>
+            <div class="steps-5">
+              <div>
+                <div class="st-when mono">День 1</div>
+                <div class="st-title">Пишете в Telegram</div>
+                <div class="st-body">Отвечаю лично, без менеджеров. Выбираем время на разговор.</div>
+              </div>
+              <div>
+                <div class="st-when mono">Через 1-2 дня</div>
+                <div class="st-title">Разбор 40&nbsp;мин · 0&nbsp;₽</div>
+                <div class="st-body">Смотрим на ваш процесс и честно оцениваем потенциал сдвига.</div>
+              </div>
+              <div>
+                <div class="st-when mono">Ещё пара дней</div>
+                <div class="st-title">Смета и ТЗ</div>
+                <div class="st-body">Пишу ТЗ сам, оно уже входит в стоимость. Фиксируем объём и цену.</div>
+              </div>
+              <div>
+                <div class="st-when mono">Старт</div>
+                <div class="st-title">50% предоплата</div>
+                <div class="st-body">Показываю живые экраны каждую неделю. Ключи у вас с первого дня.</div>
+              </div>
+              <div>
+                <div class="st-when mono">Через 1&nbsp;месяц</div>
+                <div class="st-title">Запуск и замер</div>
+                <div class="st-body">Обучаю вашу команду, сдаю работу, через 30&nbsp;дней сверяем «было → стало».</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="terms-panel" role="tabpanel" id="tp-terms" hidden>
+          <div class="terms-3">
+            <div class="t3-item">
+              <h4>Оплата 50/50 и документы</h4>
+              <p>Половину вносите до старта, вторую часть только после сдачи рабочей системы. Возможна рассрочка по этапам. Договор, счёт и закрывающие от юрлица.</p>
+            </div>
+            <div class="t3-item">
+              <h4>Ключи ваши с первого дня</h4>
+              <p>После сдачи можете забрать код и инфраструктуру без абонплаты либо оставить стабильность и плановое развитие на мне (от 25&nbsp;000&nbsp;₽/мес).</p>
+            </div>
+            <div class="t3-item">
+              <h4>Сверху без доплаты</h4>
+              <p>Первый месяц поддержки и токенов за мой счёт (0&nbsp;₽ вместо 25&nbsp;000&nbsp;₽), живое обучение вашей команды и контрольный замер цифр через 30&nbsp;дней.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="terms-panel" role="tabpanel" id="tp-risks" hidden>
+          <div class="terms-3">
+            <div class="t3-item">
+              <h4>Честный отказ на входе</h4>
+              <p>Если на разборе вижу, что задача проще решается без разработки, скажу об этом прямо. Два проекта я уже закрыл сам до старта: оба разбора есть на сайте.</p>
+            </div>
+            <div class="t3-item">
+              <h4>Правки по ТЗ бесплатно</h4>
+              <p>Всё, что записали в ТЗ на старте, довожу до рабочего результата без доплат. Новые функции сверх объёма оцениваю и согласую заранее.</p>
+            </div>
+            <div class="t3-item">
+              <h4>Данные храним приватно</h4>
+              <p>Документы, переписки и базы остаются в вашем контуре. Какие данные куда передаются, фиксирую в ТЗ до начала работ.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    <p class="team-note">Трое — это мало, и я из этого не делаю достоинство.<br><br>
-    Просто не беру всё подряд: одновременно в работе несколько проектов, и каждый я помню наизусть. А <span class="hl">ключи с доступами уходят вам в первый же день</span>, чтобы случись что со мной, система работала без меня.<br><br>
-    Так спокойнее обоим.</p>
-  </div>
-</section>
+  </section>
 
+  <!-- 5. FOUNDER & TEAM (Full vertical Photo11, zero crop) -->
+  <section class="sec" id="about" style="padding-top:0;">
+    <div class="wrap">
+      <div class="team-spread" data-reveal>
+        <div class="team-portrait-card spotlight-box on-dark">
+          <div class="team-portrait-media">
+            <img src="assets/about-photo11.jpg" alt="Сергей Воробьев, живой портрет для раздела О себе" />
+          </div>
+        </div>
 
-<!-- ============ FLAGSHIP ============ -->
-<section class="container" data-screen-label="06 MPShine">
-  <div class="flag">
-    <div class="flag-top">
+        <div class="team-content-card spotlight-box">
+          <div class="team-story">
+            <h2>Десять лет в обучении и пять лет в своём бизнесе научили меня строить понятные системы.</h2>
+            <p>Я пришёл в ИИ через методологию в Орлёнке, Сириусе и Skillbox и через собственный бизнес на маркетплейсах. Агенту нужно объяснить роль, ограничения и проверяемый результат так же чётко, как новому сотруднику. Поэтому я сначала разбираю процесс целиком, и только потом мы пишем код.</p>
+          </div>
+
+          <div class="team-facts">
+            <div>
+              <div class="tf-val mono">10&nbsp;лет</div>
+              <div class="tf-lbl">в методологии и обучении</div>
+            </div>
+            <div>
+              <div class="tf-val mono">5&nbsp;лет</div>
+              <div class="tf-lbl">своего бизнеса на МП</div>
+            </div>
+            <div>
+              <div class="tf-val mono">5&nbsp;продуктов</div>
+              <div class="tf-lbl">работают в продакшене</div>
+            </div>
+          </div>
+
+          <div class="roster-list">
+            <div class="roster-item">
+              <div class="ri-name">Сергей Воробьев · архитектор</div>
+              <div class="ri-desc">Лично вовлечён в каждый проект: процесс, экраны, запуск и связь в Telegram.</div>
+            </div>
+            <div class="roster-item">
+              <div class="ri-name">Ведущий инженер · финтех</div>
+              <div class="ri-desc">Опыт Т-Банка: сложные интеграции, нагрузка и нестандартная математика.</div>
+            </div>
+            <div class="roster-item">
+              <div class="ri-name">Инженер · продакшен</div>
+              <div class="ri-desc">Собирает рабочие контуры, держит стабильность в бою и ведёт развитие.</div>
+            </div>
+          </div>
+
+          <a class="text-link" href="about.html">Полная история и четыре принципа работы</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FINAL CTA -->
+  <section class="final-section" data-reveal>
+    <div class="wrap">
+      <div class="final-card spotlight-box on-dark">
+        <div>
+          <h2>Расскажите, где бизнес упирается в ручную работу или теряет заявки.</h2>
+          <p>Сорок минут живого разговора со мной, без менеджеров. Посмотрим на процесс и честно решим, даст ли система ощутимый сдвиг. Если проще обойтись без разработки, скажу сразу.</p>
+        </div>
+        <div class="final-action">
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Написать в Telegram (@SergChina)</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Забрать разбор · 0 ₽</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+          <span class="final-note mono">До 5 бесплатных разборов в месяц · отвечаю лично</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
       <div>
-        <span class="tag on-dark">Флагман&nbsp;· складская автоматизация</span>
-        <h2>MPShine</h2>
-        <p class="flag-line">Операционная система для селлера на месте связки Excel-макросов. Упаковщик видит свой заработок в реальном времени, менеджер — что происходит на складе, владелец выставляет счета фулфилмент-клиентам.</p>
+        <div class="f-brand">
+          <img src="assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
       </div>
-      <a class="btn-lime" href="cases/mpshine.html">Открыть разбор</a>
-    </div>
-    <div class="flag-stats">
-      <div class="fs"><div class="fs-n">20&nbsp;листов</div><div class="fs-l">Excel-макросов заменила система</div></div>
-      <div class="fs"><div class="fs-n">real-time</div><div class="fs-l">заработок упаковщика</div></div>
-      <div class="fs"><div class="fs-n">5&nbsp;ролей</div><div class="fs-l">интерфейса в одной системе</div></div>
-    </div>
-  </div>
-</section>
 
-<!-- ============ FINAL / PROMISE ============ -->
-<section class="container" data-screen-label="07 Promise">
-  <div class="final">
-    <div class="in">
-      <span class="tag on-dark" style="justify-content:center;">Что дальше</span>
-      <h2>Расскажите, где у вас утекает. Посчитаем вместе. Если не окупится — так и <span class="lime">скажу.</span></h2>
-      <p>У North West Parts каждый одиннадцатый заказ уезжал обратно из-за пересорта. У WowМебель ночные заявки ждали утра, и до замера доходила одна из восьми. Ваша цифра другая. Но она не ноль, и вы её не видите&nbsp;— как не видели они.</p>
-      <div class="wait">
-        <div class="wt"><div class="wt-n ba"><span class="ba-from">9%</span><span class="ba-arr">→</span><span class="ba-to">1%</span></div><div class="wt-l">возвраты из-за пересорта, North West Parts</div></div>
-        <div class="wt"><div class="wt-n ba"><span class="ba-from">12%</span><span class="ba-arr">→</span><span class="ba-to">41%</span></div><div class="wt-l">конверсия в замер, когда заявки перестали ждать утра, WowМебель</div></div>
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="cases.html">Кейсы (15)</a></li>
+          <li><a href="products.html">Продукты (5)</a></li>
+          <li><a href="about.html">О себе</a></li>
+          <li><a href="lessons.html">Разборы неудач</a></li>
+        </ul>
       </div>
-      <p style="margin-top:26px;">Сорок минут, расчёт на бумаге, ноль рублей. Если ИИ вашу задачу не решает, я скажу это сразу.</p>
-      <a class="btn-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">Забрать бесплатный разбор</a>
-      <div class="signoff">Пишите в Telegram&nbsp;· отвечает основатель, не менеджер</div>
-    </div>
-  </div>
-</section>
 
-<!-- ============ FOOTER ============ -->
-<footer class="container footer" data-screen-label="08 Footer">
-  <div class="foot-grid">
-    <div>
-      <div class="foot-brand">
-        <img class="foot-logo" src="assets/sparrow-mark-dark.svg" alt="" />
-        <span class="foot-name">Sparrow</span>
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="#products" data-open-product="rhythm">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
+        </ul>
       </div>
-      <p class="foot-tag">ИИ-системы и продукты для российского бизнеса. Два продукта в проде и внедрения под ключ.</p>
-      <div class="foot-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· основатель Сергей Воробьев</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
+      </div>
     </div>
-    <div class="foot-col">
-      <h4>Навигация</h4>
-      <ul>
-        <li><a href="products.html">Продукты</a></li>
-        <li><a href="cases.html">Кейсы</a></li>
-        <li><a href="#why">Почему я</a></li>
-        <li><a href="about.html">О себе</a></li>
-      </ul>
+
+    <div class="footer-bottom">
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
-    <div class="foot-col">
-      <h4>Продукты и связь</h4>
-      <ul>
-        <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork <span class="ext mono">↗</span></a></li>
-        <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky <span class="ext mono">↗</span></a></li>
-        <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит <span class="ext mono">↗</span></a></li>
-        <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram лично</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="foot-bottom">
-    <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-    <span class="mono">Чем глубже смотришь, тем больше видишь</span>
   </div>
 </footer>
 
-<template id="__bundler_thumbnail">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#0E0E10"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="7"/><circle cx="50" cy="50" r="8" fill="#C9F24E"/></svg>
-</template>
+<!-- LIGHTBOX FOR 100% FULL SCREENSHOTS -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр скриншота в полном размере">
+  <div class="lightbox-inner">
+    <img id="lb-img" src="" alt="" />
+    <div class="lightbox-bar">
+      <span id="lb-cap"></span>
+      <button type="button" class="lightbox-close" id="lb-close">Закрыть (Esc)</button>
+    </div>
+  </div>
+</div>
 
-<script>
-  // мобильное меню главной
-  (function(){var b=document.querySelector('.hamb'),m=document.querySelector('.nav-menu');if(!b||!m)return;
-    b.setAttribute('aria-expanded','false');
-    b.addEventListener('click',function(){var o=m.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));});
-    m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');b.classList.remove('open');b.setAttribute('aria-expanded','false');}});
-  })();
-</script>
-<script src="motion.js?v=11" defer></script>
 </body>
 </html>

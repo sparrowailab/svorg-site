@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>OpenCowork · Sparrow</title>
 <meta name="description" content="Общее рабочее пространство с ИИ для команды: агент собирает контекст проекта, делает многошаговую работу и возвращает готовый артефакт на проверку. Восемь отраслевых сценариев, семь сервисов на подключении, четыре тарифа от 0 ₽ и Desktop для Windows в закрытой бете." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
@@ -23,242 +23,373 @@
 <meta name="twitter:description" content="Общее рабочее пространство с ИИ для команды: агент собирает контекст проекта, делает многошаговую работу и возвращает готовый артефакт на проверку. Восемь отраслевых сценариев, семь сервисов на подключении, четыре тарифа от 0 ₽ и Desktop для Windows в закрытой бете." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/cases/opencowork.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="../assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../motion.css?v=11" />
-<link rel="stylesheet" href="../motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20" />
+<script src="../motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="../index.html">
       <img class="brand-mark" src="../assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="../products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="../cases.html" class="active"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="../about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="../about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="../cases.html" class="is-active">Кейсы</a>
+      <a href="../products.html">Продукты</a>
+      <a href="../index.html#formats">Услуги и цены</a>
+      <a href="../about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<div class="container">
-  <nav class="breadcrumbs">
-    <a href="../cases.html">Кейсы</a><span class="sep"><span class="arr">→</span></span><span>СВОЙ ПРОДУКТ&nbsp;· AI-СОТРУДНИК ДЛЯ КОМАНДЫ</span>
-  </nav>
-</div>
+<main id="top">
 
-<section class="container case-hero" data-screen-label="Case · OpenCowork">
-  <div class="cat"><span>СВОЙ ПРОДУКТ</span><span class="dot">·</span><span>AI-СОТРУДНИК ДЛЯ КОМАНДЫ</span></div>
-  <h1 style="view-transition-name:case-opencowork">OpenCowork</h1>
-  <div class="sub">Общее рабочее пространство с ИИ. Команда ставит задачу, агент собирает контекст проекта, делает работу и возвращает результат на проверку.</div>
-  <div class="case-meta">
-    <span>2026</span><span class="dot">·</span><span>В продакшене</span><span class="dot">·</span><span>Сооснователь</span>
-  </div>
-</section>
-
-<section class="container">
-  <div class="metrics-grid">
-    <div class="metric-card ochre"><div class="num mono">8</div><div class="lbl">Области применения&nbsp;· от продаж до логистики</div></div>
-    <div class="metric-card"><div class="num mono">В проде</div><div class="lbl">Веб-приложение и платные тарифы</div></div>
-    <div class="metric-card"><div class="num mono">7</div><div class="lbl">Сервисов на подключении&nbsp;· от Google Drive до Telegram</div></div>
-    <div class="metric-card"><div class="num mono">4</div><div class="lbl">Тарифа&nbsp;· от 0&nbsp;₽ до 14&nbsp;990&nbsp;₽ в месяц</div></div>
-  </div>
-</section>
-
-<section class="container essay">
-  <div class="label">Проблема рынка</div>
-  <h3>Чат отвечает на вопрос. Работа состоит из шагов.</h3>
-  <p>Рабочая задача редко помещается в одну реплику. Чтобы выдать результат, нужно собрать документы, сверить таблицы, учесть переписку и правила команды, пройти несколько шагов подряд и вернуть понятный файл, который коллега откроет и проверит.</p>
-  <p>Рынок предлагает два полюса. Чат-бот отвечает на вопрос и забывает контекст. Конструктор автоматизаций требует заранее описать каждый сценарий жёсткой схемой. Ни то, ни другое не доводит задачу до готового результата.</p>
-</section>
-
-<section class="container section">
-  <div class="label">Как устроен OpenCowork</div>
-  <h2>Задача, контекст, работа, результат на проверку.</h2>
-  <div class="solution-grid">
-    <div class="sol-card"><div class="t">Задача ставится от результата</div><div class="d">Пользователь описывает, что должно получиться, а не какие кнопки нажать. Шаги агент планирует сам.</div></div>
-    <div class="sol-card"><div class="t">Контекст живёт в проекте</div><div class="d">Файлы, история работы, навыки и правила команды остаются рядом с задачей. Память переносит решения в следующую задачу.</div></div>
-    <div class="sol-card"><div class="t">На выходе артефакт</div><div class="d">Excel со сводными и диаграммами, Word с оформлением, сверка, меморандум: файл, который открывают и продолжают редактировать.</div></div>
-    <div class="sol-card"><div class="t">Ответственный шаг&nbsp;· за человеком</div><div class="d">Письма наружу, правки в записях, подписание и коммерческие действия уходят на явное подтверждение.</div></div>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Что получается на выходе</div>
-  <h2>Три задачи, которые обычный чат не закрывает.</h2>
-  <div class="solution-grid">
-    <div class="sol-card"><div class="t">Сверка трёх источников</div><div class="d">Реестр счетов, банковская выписка и управленческий cashflow. Агент находит дубли оплат, платежи без счетов и ошибки учёта, считает сумму под риском и собирает Word-отчёт для финансового директора.</div></div>
-    <div class="sol-card"><div class="t">Обзор рынка из папки сырых файлов</div><div class="d">Прошлогодний отчёт, выгрузка по конкурентам, анкеты опроса. Агент добирает свежие цифры из интернета и отдаёт Excel со сводной и диаграммой плюс клиентский меморандум.</div></div>
-    <div class="sol-card"><div class="t">Аналитика маркетплейса</div><div class="d">Данные Ozon: продажи FBS и FBO сводятся в выручку, средний чек, топ SKU и юнит-экономику. На выходе Excel для команды.</div></div>
-  </div>
-</section>
-
-<section class="container section shots-section" data-screen-label="Интерфейс">
-  <div class="label">Интерфейс</div>
-  <h2>Как это выглядит.</h2>
-  <div class="shots-grid full">
-    <figure class="shot-frame">
-      <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url mono">opencowork.ru</span></div>
-      <div class="shot-pic"><a class="shot-zoom" href="../assets/oc-recon.jpg" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/oc-recon.jpg" alt="OpenCowork · сверка платежей: отчёт в чате и готовый docx рядом" loading="lazy" /></a></div>
-      <figcaption>Сверка платежей: расхождения, сумма под риском и готовый отчёт в Word рядом с задачей.<span class="zoom-hint">Нажмите, чтобы открыть снимок целиком</span></figcaption>
-    </figure>
-    <figure class="shot-frame">
-      <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url mono">opencowork.ru</span></div>
-      <div class="shot-pic"><a class="shot-zoom" href="../assets/oc-ozon.png" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/oc-ozon.png" alt="OpenCowork · юнит-экономика Ozon: выводы агента и таблица xlsx" loading="lazy" /></a></div>
-      <figcaption>Юнит-экономика Ozon&nbsp;· выводы по комиссиям и payout, таблица по SKU открыта рядом.<span class="zoom-hint">Нажмите, чтобы открыть снимок целиком</span></figcaption>
-    </figure>
-    <figure class="shot-frame">
-      <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url mono">OpenCowork Desktop</span></div>
-      <div class="shot-pic"><a class="shot-zoom" href="../assets/oc-desktop.png" target="_blank" rel="noopener" aria-label="Открыть снимок в полном размере"><img src="../assets/oc-desktop.png" alt="OpenCowork Desktop · задача из заметок в папке и готовое коммерческое предложение" loading="lazy" /></a></div>
-      <figcaption>Desktop&nbsp;· задача словами по заметкам из рабочей папки, на выходе коммерческое предложение.<span class="zoom-hint">Нажмите, чтобы открыть снимок целиком</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Где применяют</div>
-  <div class="section-sub">Лучше всего продукт прижился там, где работа начинается с документов: у бухгалтеров на сверках и у юристов по госзакупкам. Остальные области — тот же агент с другими навыками и подключениями.</div>
-  <div class="tech-row">
-    <span class="tech">Продажи и CRM</span>
-    <span class="tech">Документы и сверки</span>
-    <span class="tech">Отчёты и аналитика</span>
-    <span class="tech">Закупки</span>
-    <span class="tech">Тендеры</span>
-    <span class="tech">Бухгалтерия</span>
-    <span class="tech">Юрист</span>
-    <span class="tech">Логистика</span>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Из чего собрано</div>
-  <div class="tech-row">
-    <span class="tech">Проекты с общим контекстом</span>
-    <span class="tech">Память</span>
-    <span class="tech">Навыки и правила команды</span>
-    <span class="tech">MCP-плагины</span>
-    <span class="tech">Web search и deep research</span>
-    <span class="tech">Расписание и автоматизации</span>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Данные остаются там, где лежат</div>
-  <div class="tech-row">
-    <span class="tech">Google Drive</span>
-    <span class="tech">Google Таблицы</span>
-    <span class="tech">Gmail</span>
-    <span class="tech">Notion</span>
-    <span class="tech">Bitrix24</span>
-    <span class="tech">Telegram</span>
-    <span class="tech">Яндекс.Диск</span>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Что остаётся за человеком</div>
-  <h2>Агент готовит. Решает команда.</h2>
-  <div class="solution-grid">
-    <div class="sol-card"><div class="t">Доступ по пространствам</div><div class="d">Пользователи, проекты и подключения разделены правами. Агент видит контекст текущего проекта, а не данные соседних команд.</div></div>
-    <div class="sol-card"><div class="t">Пароли не ходят в чат</div><div class="d">Для входа, CAPTCHA и двухфакторной проверки управление передаётся человеку. Пароль и ключ электронной подписи агент не запрашивает.</div></div>
-    <div class="sol-card"><div class="t">Подтверждение перед последствиями</div><div class="d">Письмо, правка записи или коммерческое действие сначала показываются человеку и сохраняют проверяемый контекст.</div></div>
-  </div>
-</section>
-
-<section class="container status-block">
-  <div class="label">Где сейчас</div>
-  <p class="body">Веб-приложение работает в продакшене: четыре тарифа: бесплатный с одним пространством и стартовыми кредитами, Lite 1&nbsp;490&nbsp;₽, Pro 5&nbsp;990&nbsp;₽ без ограничения пространств и автоматизаций, Max 14&nbsp;990&nbsp;₽. Годовая оплата дешевле примерно на шестую часть: <a href="https://opencowork.ru/pricing" target="_blank" rel="noopener">актуальные тарифы</a>.</p>
-  <p class="body" style="margin-top:14px;">Отдельно идёт OpenCowork Desktop под Windows — бесплатная закрытая бета. Это доступ к рабочей папке: открываете папку, ставите задачу, агент правит файлы и сохраняет результат рядом. Нужны аккаунт и интернет, потому что данные для задачи уходят модели. <a href="https://opencowork.ru/desktop" target="_blank" rel="noopener">Страница Desktop</a>.</p>
-</section>
-
-<section class="container lesson">
-  <div class="label">Что я понял на этом проекте</div>
-  <p>Пятьдесят раз мы собирали клиентам одно и то же: контекст, шаги, проверка человеком. На пятьдесят первый стало понятно, что продуктом должен быть сам контур.</p>
-</section>
-
-<section class="container cta-row">
-  <div class="related">
-    <h3>Похожие кейсы</h3>
-    <div class="related-list">
-      <a class="related-card" href="micmiky.html">
-        <div class="rc-cat">Свой продукт&nbsp;· AI для встреч</div>
-        <div class="rc-title">Micmiky</div>
-        <div class="rc-sub">Запись встречи без бота, задачи и резюме после.</div>
-      </a>
-      <a class="related-card" href="ozon-unit.html">
-        <div class="rc-cat">Свой продукт&nbsp;· Для селлеров</div>
-        <div class="rc-title">Ozon-юнит</div>
-        <div class="rc-sub">Юнит-экономика с 15+&nbsp;статьями расходов.</div>
-      </a>
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+      </svg>
     </div>
-  </div>
-  <div class="contact-card">
-    <h3>Посмотреть, как это работает</h3>
-    <p>Бесплатный тариф: одно рабочее пространство, одна автоматизация и стартовые кредиты.</p>
-    <a href="https://opencowork.ru" target="_blank" rel="noopener" class="btn-primary">Открыть opencowork.ru</a>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="../assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <a href="../cases.html">Кейсы</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">OpenCowork</span>
+      </nav>
+      <div class="page-eyebrow">Свой продукт · AI-сотрудник для команды</div>
+      <h1 class="page-title" style="view-transition-name:case-opencowork">OpenCowork</h1>
+      <p class="page-sub">Общее рабочее пространство с ИИ. Команда ставит задачу, агент собирает контекст проекта, делает работу и возвращает результат на проверку.</p>
+      <div class="case-meta-row">
+        <span class="sc-tag mono">2026</span>
+        <span class="sc-tag">В продакшене</span>
+        <span class="sc-tag">Сооснователь</span>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="../products.html">Продукты</a></li>
-          <li><a href="../cases.html">Кейсы</a></li>
+    </div>
+  </section>
+
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="case-metrics-grid cols-4">
+        <div class="cm-card is-accent spotlight-box" data-reveal style="--d:0">
+          <div class="cm-val mono">8</div>
+          <div class="cm-lbl">Области применения · от продаж до логистики</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:1">
+          <div class="cm-val mono">В проде</div>
+          <div class="cm-lbl">Веб-приложение и платные тарифы</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:2">
+          <div class="cm-val mono">7</div>
+          <div class="cm-lbl">Сервисов на подключении · от Google Drive до Telegram</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:3">
+          <div class="cm-val mono">4</div>
+          <div class="cm-lbl">Тарифа · от 0&nbsp;₽ до 14&nbsp;990&nbsp;₽ в месяц</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Проблема рынка</div>
+      <h2 class="cs-title">Чат отвечает на вопрос. Работа состоит из шагов.</h2>
+      <div class="prose">
+        <p>Рабочая задача редко помещается в одну реплику. Чтобы выдать результат, нужно собрать документы, сверить таблицы, учесть переписку и правила команды, пройти несколько шагов подряд и вернуть понятный файл, который коллега откроет и проверит.</p>
+        <p>Рынок предлагает два полюса. Чат-бот отвечает на вопрос и забывает контекст. Конструктор автоматизаций требует заранее описать каждый сценарий жёсткой схемой. Ни то, ни другое не доводит задачу до готового результата.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Как устроен OpenCowork</div>
+      <h2 class="cs-title">Задача, контекст, работа, результат на проверку.</h2>
+      <div class="sol-grid cols-2">
+        <div class="sol-card spotlight-box" data-reveal style="--d:0">
+          <div class="sc-num">01</div>
+          <h3>Задача ставится от результата</h3>
+          <p>Пользователь описывает, что должно получиться, а не какие кнопки нажать. Шаги агент планирует сам.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:1">
+          <div class="sc-num">02</div>
+          <h3>Контекст живёт в проекте</h3>
+          <p>Файлы, история работы, навыки и правила команды остаются рядом с задачей. Память переносит решения в следующую задачу.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:2">
+          <div class="sc-num">03</div>
+          <h3>На выходе артефакт</h3>
+          <p>Excel со сводными и диаграммами, Word с оформлением, сверка, меморандум: файл, который открывают и продолжают редактировать.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:3">
+          <div class="sc-num">04</div>
+          <h3>Ответственный шаг · за человеком</h3>
+          <p>Письма наружу, правки в записях, подписание и коммерческие действия уходят на явное подтверждение.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Что получается на выходе</div>
+      <h2 class="cs-title">Три задачи, которые обычный чат не закрывает.</h2>
+      <div class="sol-grid">
+        <div class="sol-card spotlight-box" data-reveal style="--d:0">
+          <div class="sc-num">01</div>
+          <h3>Сверка трёх источников</h3>
+          <p>Реестр счетов, банковская выписка и управленческий cashflow. Агент находит дубли оплат, платежи без счетов и ошибки учёта, считает сумму под риском и собирает Word-отчёт для финансового директора.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:1">
+          <div class="sc-num">02</div>
+          <h3>Обзор рынка из папки сырых файлов</h3>
+          <p>Прошлогодний отчёт, выгрузка по конкурентам, анкеты опроса. Агент добирает свежие цифры из интернета и отдаёт Excel со сводной и диаграммой плюс клиентский меморандум.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:2">
+          <div class="sc-num">03</div>
+          <h3>Аналитика маркетплейса</h3>
+          <p>Данные Ozon: продажи FBS и FBO сводятся в выручку, средний чек, топ SKU и юнит-экономику. На выходе Excel для команды.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Интерфейс</div>
+      <h2 class="cs-title">Как это выглядит.</h2>
+      <div class="shots-gallery cols-3">
+        <figure class="shot-card spotlight-box" data-reveal style="margin:0;--d:0">
+          <div class="shot-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть скриншот сверки платежей OpenCowork в полном размере">
+            <img src="../assets/oc-recon.jpg" alt="OpenCowork · сверка платежей: отчёт в чате и готовый docx рядом" loading="lazy" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+          <figcaption class="shot-caption">Сверка платежей: расхождения, сумма под риском и готовый отчёт в Word рядом с задачей.</figcaption>
+        </figure>
+
+        <figure class="shot-card spotlight-box" data-reveal style="margin:0;--d:1">
+          <div class="shot-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть скриншот юнит-экономики Ozon в OpenCowork в полном размере">
+            <img src="../assets/oc-ozon.png" alt="OpenCowork · юнит-экономика Ozon: выводы агента и таблица xlsx" loading="lazy" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+          <figcaption class="shot-caption">Юнит-экономика Ozon · выводы по комиссиям и payout, таблица по SKU открыта рядом.</figcaption>
+        </figure>
+
+        <figure class="shot-card spotlight-box" data-reveal style="margin:0;--d:2">
+          <div class="shot-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть скриншот OpenCowork Desktop в полном размере">
+            <img src="../assets/oc-desktop.png" alt="OpenCowork Desktop · задача из заметок в папке и готовое коммерческое предложение" loading="lazy" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+          <figcaption class="shot-caption">Desktop · задача словами по заметкам из рабочей папки, на выходе коммерческое предложение.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap" style="display:flex;flex-direction:column;gap:28px;">
+      <div>
+        <div class="cs-label">Где применяют</div>
+        <p class="cs-sub" style="margin-bottom:14px;">Лучше всего продукт прижился там, где работа начинается с документов: у бухгалтеров на сверках и у юристов по госзакупкам. Остальные области: тот же агент с другими навыками и подключениями.</p>
+        <div class="tech-row" style="margin-top:0;">
+          <span class="tech-pill">Продажи и CRM</span>
+          <span class="tech-pill">Документы и сверки</span>
+          <span class="tech-pill">Отчёты и аналитика</span>
+          <span class="tech-pill">Закупки</span>
+          <span class="tech-pill">Тендеры</span>
+          <span class="tech-pill">Бухгалтерия</span>
+          <span class="tech-pill">Юрист</span>
+          <span class="tech-pill">Логистика</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="cs-label">Из чего собрано</div>
+        <div class="tech-row" style="margin-top:8px;">
+          <span class="tech-pill">Проекты с общим контекстом</span>
+          <span class="tech-pill">Память</span>
+          <span class="tech-pill">Навыки и правила команды</span>
+          <span class="tech-pill">MCP-плагины</span>
+          <span class="tech-pill">Web search и deep research</span>
+          <span class="tech-pill">Расписание и автоматизации</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="cs-label">Данные остаются там, где лежат</div>
+        <div class="tech-row" style="margin-top:8px;">
+          <span class="tech-pill">Google Drive</span>
+          <span class="tech-pill">Google Таблицы</span>
+          <span class="tech-pill">Gmail</span>
+          <span class="tech-pill">Notion</span>
+          <span class="tech-pill">Bitrix24</span>
+          <span class="tech-pill">Telegram</span>
+          <span class="tech-pill">Яндекс.Диск</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Что остаётся за человеком</div>
+      <h2 class="cs-title">Агент готовит. Решает команда.</h2>
+      <div class="sol-grid">
+        <div class="sol-card spotlight-box" data-reveal style="--d:0">
+          <div class="sc-num">01</div>
+          <h3>Доступ по пространствам</h3>
+          <p>Пользователи, проекты и подключения разделены правами. Агент видит контекст текущего проекта, а не данные соседних команд.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:1">
+          <div class="sc-num">02</div>
+          <h3>Пароли не ходят в чат</h3>
+          <p>Для входа, CAPTCHA и двухфакторной проверки управление передаётся человеку. Пароль и ключ электронной подписи агент не запрашивает.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:2">
+          <div class="sc-num">03</div>
+          <h3>Подтверждение перед последствиями</h3>
+          <p>Письмо, правка записи или коммерческое действие сначала показываются человеку и сохраняют проверяемый контекст.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap" style="display:flex;flex-direction:column;gap:18px;">
+      <div class="info-panel spotlight-box" data-reveal>
+        <div class="cs-label" style="margin-bottom:0;">Где сейчас</div>
+        <div class="prose">
+          <p>Веб-приложение работает в продакшене: четыре тарифа: бесплатный с одним пространством и стартовыми кредитами, Lite 1&nbsp;490&nbsp;₽, Pro 5&nbsp;990&nbsp;₽ без ограничения пространств и автоматизаций, Max 14&nbsp;990&nbsp;₽. Годовая оплата дешевле примерно на шестую часть: <a href="https://opencowork.ru/pricing" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:4px;">актуальные тарифы</a>.</p>
+          <p>Отдельно идёт OpenCowork Desktop под Windows (бесплатная закрытая бета). Это доступ к рабочей папке: открываете папку, ставите задачу, агент правит файлы и сохраняет результат рядом. Нужны аккаунт и интернет, потому что данные для задачи уходят модели. <a href="https://opencowork.ru/desktop" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:4px;">Страница Desktop</a>.</p>
+        </div>
+      </div>
+
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <div class="cs-label" style="color:var(--lime);">Что я понял на этом проекте</div>
+        <p>Пятьдесят раз мы собирали клиентам одно и то же: контекст, шаги, проверка человеком. На пятьдесят первый стало понятно, что продуктом должен быть сам контур.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="related-cta-grid">
+        <div>
+          <div class="cs-label">Похожие кейсы</div>
+          <div class="related-list">
+            <a class="related-item spotlight-box" href="micmiky.html">
+              <div>
+                <div class="ri-title">Micmiky</div>
+                <div class="ri-meta">Свой продукт · AI для встреч · Запись встречи без бота, задачи и резюме после</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+            <a class="related-item spotlight-box" href="ozon-unit.html">
+              <div>
+                <div class="ri-title">Ozon-юнит</div>
+                <div class="ri-meta">Свой продукт · Для селлеров · Юнит-экономика с 15+&nbsp;статьями расходов</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <h3>Посмотреть, как это работает</h3>
+            <p>Бесплатный тариф: одно рабочее пространство, одна автоматизация и стартовые кредиты.</p>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://opencowork.ru" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Открыть opencowork.ru</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Перейти к продукту</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="../assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="../cases.html">Кейсы (15)</a></li>
+          <li><a href="../products.html">Продукты (5)</a></li>
           <li><a href="../about.html">О себе</a></li>
-          <li><a href="../about.html#contacts">Контакты</a></li>
+          <li><a href="../lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="../products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">/&nbsp;рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="../motion.js?v=11" defer></script>
 </body>
 </html>

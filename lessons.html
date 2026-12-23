@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>Разборы · Два проекта, которые не вышли в продакшен · Sparrow</title>
-<meta name="description" content="Два внедрения, которые технически работали, но остановились на MVP. Причины в экономике и инфраструктуре, не в коде." />
+<meta name="description" content="Два внедрения, которые технически работали, но остановились на MVP. Причины в стоимости сопровождения и инфраструктуре, а не в коде." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
 <meta property="og:site_name" content="Sparrow" />
 <meta property="og:title" content="Разборы · Два проекта, которые не вышли в продакшен · Sparrow" />
-<meta property="og:description" content="Два внедрения, которые технически работали, но остановились на MVP. Причины в экономике и инфраструктуре, не в коде." />
+<meta property="og:description" content="Два внедрения, которые технически работали, но остановились на MVP. Причины в затратах на сопровождение и инфраструктуре." />
 <meta property="og:url" content="https://sparrow-ai.tech/lessons.html" />
 <meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 <meta property="og:image:alt" content="Воробей · знак Sparrow" />
@@ -20,229 +20,281 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Разборы · Два проекта, которые не вышли в продакшен · Sparrow" />
-<meta name="twitter:description" content="Два внедрения, которые технически работали, но остановились на MVP. Причины в экономике и инфраструктуре, не в коде." />
+<meta name="twitter:description" content="Два внедрения, которые технически работали, но остановились на MVP." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/lessons.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="motion.css?v=11" />
-<link rel="stylesheet" href="motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=20" />
+<script src="motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<!-- ====== NAVBAR ====== -->
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="index.html">
       <img class="brand-mark" src="assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="cases.html"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="cases.html">Кейсы</a>
+      <a href="products.html">Продукты</a>
+      <a href="index.html#formats">Услуги и цены</a>
+      <a href="about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<!-- ====== BREADCRUMBS ====== -->
-<div class="container">
-  <nav class="breadcrumbs">
-    <a href="cases.html">Кейсы</a><span class="sep"><span class="arr">→</span></span><span>Разборы</span>
-  </nav>
-</div>
+<main id="top">
 
-<!-- ====== HERO ====== -->
-<section class="container lessons-hero" data-screen-label="01 Hero">
-  <div class="eyebrow">Не только успехи</div>
-  <h1 class="display" style="margin-top: 24px;">Два проекта,<br>которые остановились на&nbsp;MVP.</h1>
-  <p class="sub">Обе системы технически работали, и ни одна не вышла в продакшен. Дело было не в коде: один проект не сошёлся по деньгам, второму не нашлось железа. Рассказываю, что я из этого вынес и как теперь считаю на старте.</p>
-</section>
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid-lessons" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid-lessons)" />
+      </svg>
+    </div>
 
-<!-- ====== PROJECT 1 ====== -->
-<section class="container project-block" data-screen-label="02 Project · Экология">
-  <div class="project-head">
-    <div class="period-mono">2025</div>
-    <div class="cat"><span>ЭКОЛОГИЯ</span><span class="dot">·</span><span>РЕГУЛЯТОРИКА</span></div>
-    <h2>Автоматическая проверка отчётов о&nbsp;выбросах.</h2>
-    <div class="nda-line">Экологическая компания. Внедрение под&nbsp;NDA.</div>
-  </div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <a href="cases.html">Кейсы</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">Разборы неудач</span>
+      </nav>
+      <div class="page-eyebrow">Не только успехи</div>
+      <h1 class="page-title" data-reveal style="--d:0">Два проекта, которые остановились на&nbsp;MVP.</h1>
+      <p class="page-sub" data-reveal style="--d:1">Обе системы технически работали, и ни одна не вышла в продакшен. Дело было не в коде: первый проект оказался дороже живых сотрудников из-за постоянных обновлений, второму не нашлось нужного железа. Рассказываю, что я из этого вынес.</p>
+    </div>
+  </section>
 
-  <div class="subblock">
-    <div class="label">Что было решено технически</div>
-    <h3>MVP полностью работал.</h3>
-    <div class="solution-grid lessons-cards">
-      <div class="sol-card">
-        <div class="t">Интеграция с кадастром</div>
-        <div class="d">Робот сверял адрес объекта с официальным реестром и ловил расхождения: в документах «корпус 5, строение 3», а в реестре «корпус 4, строение 2».</div>
+  <!-- PROJECT 1 -->
+  <section class="case-section is-first">
+    <div class="wrap" style="display:grid; gap:24px;">
+      <div>
+        <div class="cs-label">2025 · Экология · Регуляторика · NDA</div>
+        <h2 class="cs-title">Автоматическая проверка отчётов о&nbsp;выбросах.</h2>
+        <p class="cs-sub" style="margin-bottom:0;">Экологическая компания. MVP полностью работал и прошёл проверку на реальных делах.</p>
       </div>
-      <div class="sol-card">
-        <div class="t">Связь с реестром ГОСТ и СанПиН</div>
-        <div class="d">Система сама подтягивала действующие нормативы выбросов, которые меняются по нескольку раз в год, и сверяла с ними замеры клиента.</div>
+
+      <div>
+        <div class="cs-label">Что было решено технически</div>
+        <div class="sol-grid cols-2">
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">01</div>
+            <div class="sol-title">Интеграция с кадастром</div>
+            <div class="sol-desc">Робот сверял адрес объекта с официальным реестром и ловил расхождения: в документах «корпус 5, строение 3», а в реестре «корпус 4, строение 2».</div>
+          </div>
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">02</div>
+            <div class="sol-title">Связь с реестром ГОСТ и СанПиН</div>
+            <div class="sol-desc">Система сама подтягивала действующие нормативы выбросов, которые меняются по нескольку раз в год, и сверяла с ними замеры клиента.</div>
+          </div>
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">03</div>
+            <div class="sol-title">Автогенерация отчётов</div>
+            <div class="sol-desc">Итоговый документ собирался сам: водяные знаки, печати, подписи компании. Оставалось отправить заказчику.</div>
+          </div>
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">04</div>
+            <div class="sol-title">Прошёл техническое тестирование</div>
+            <div class="sol-desc">MVP развернули, прогнали на реальных делах клиента и получили заявленную точность.</div>
+          </div>
+        </div>
       </div>
-      <div class="sol-card">
-        <div class="t">Автогенерация отчётов</div>
-        <div class="d">Итоговый документ собирался сам: водяные знаки, печати, подписи компании. Оставалось отправить заказчику.</div>
+
+      <div class="callout-panel spotlight-box" data-reveal>
+        <div class="cs-label">Почему не вышел в продакшен</div>
+        <h3>Затраты на ведение оказались выше зарплат двух специалистов.</h3>
+        <p>Когда мы сложили разработку, поддержку и постоянную подгонку под новые нормативы, оказалось, что содержать двух специалистов, делающих ту же работу руками, в моменте выходит дешевле. ГОСТ и СанПиН обновляются регулярно, систему пришлось бы дорабатывать всё время, и в сумме за год она выходила дороже зарплат двух человек на этой функции.</p>
+        <p>Клиент отказался. На его месте я поступил бы так же.</p>
       </div>
-      <div class="sol-card">
-        <div class="t">Прошёл техническое тестирование</div>
-        <div class="d">MVP развернули, прогнали на реальных делах клиента и получили заявленную точность.</div>
+
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <div class="cs-label" style="color:var(--lime); margin-bottom:0;">Что я понял</div>
+        <h3>Красивая технически система бывает бессмысленной, если поддержка съедает эффект.</h3>
+        <p>Задача всплывала редко, нормативы менялись постоянно, и регулярное сопровождение перекрывало всю пользу. С этого проекта я начинаю разбор с реального состава работы: сколько ручного труда снимаем, какие данные меняются каждый месяц и сколько будет стоить поддержка. Если проще оставить процесс людям, говорю прямо, даже если задача технически интересная.</p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="subblock large">
-    <div class="label">Почему не вышел в продакшен</div>
-    <h3>Экономика не сошлась.</h3>
-    <div class="reason-body">
-      <p>Когда мы сложили разработку, поддержку и постоянную подгонку под новые нормативы, оказалось, что <span class="ochre-mark">содержать двух специалистов, делающих ту же работу руками, в моменте выходит дешевле</span>. ГОСТ и СанПиН обновляются регулярно, систему пришлось бы вести всё время, и в сумме за год она выходила дороже зарплат двух человек на этой функции.</p>
-      <p>Клиент отказался. На его месте я поступил бы так же.</p>
-    </div>
-  </div>
-
-  <div class="subblock large">
-    <div class="label">Что я понял</div>
-    <p class="reflection">Красивая технически система может оказаться бессмысленной по деньгам: задача всплывает редко, нормативы меняются постоянно, и сопровождение съедает всю экономию. С этого проекта я начинаю разговор со счёта: сколько человеко-часов экономим, сколько стоит разработка, сколько стоит поддержка. Не сходится&nbsp;— не берусь, даже если умею.</p>
-  </div>
-</section>
-
-<!-- ====== DIVIDER ====== -->
-<div class="container project-divider">
-  <div class="line"></div>
-</div>
-
-<!-- ====== PROJECT 2 ====== -->
-<section class="container project-block" data-screen-label="03 Project · Общепит">
-  <div class="project-head">
-    <div class="period-mono">2026</div>
-    <div class="cat"><span>ОБЩЕПИТ</span><span class="dot">·</span><span>ФРАНШИЗА</span><span class="dot">·</span><span>ГОЛОСОВЫЕ СИСТЕМЫ</span></div>
-    <h2>Голосовой ассистент для контроля операций торговой сети.</h2>
-    <div class="nda-line">Торговая сеть с франшизой. Внедрение под&nbsp;NDA.</div>
-  </div>
-
-  <div class="subblock">
-    <div class="label">Что было спроектировано</div>
-    <h3>Архитектура голосового ассистента для франшизной сети.</h3>
-    <div class="solution-grid lessons-cards">
-      <div class="sol-card">
-        <div class="t">Контроль товарного соседства</div>
-        <div class="d">Система слушает смену и следит за санитарными нормами: что с чем можно держать рядом, а где нарушены условия хранения.</div>
+  <!-- PROJECT 2 -->
+  <section class="case-section">
+    <div class="wrap" style="display:grid; gap:24px;">
+      <div>
+        <div class="cs-label">2026 · Общепит · Франшиза · Голосовые системы · NDA</div>
+        <h2 class="cs-title">Голосовой ассистент для контроля операций торговой сети.</h2>
+        <p class="cs-sub" style="margin-bottom:0;">Торговая сеть с франшизой. Архитектура, интеграции и команда были готовы к запуску.</p>
       </div>
-      <div class="sol-card">
-        <div class="t">Учёт расхода продуктов</div>
-        <div class="d">Сравнивает фактический расход с нормативным и показывает, где списали больше, чем продали, и на какой точке утекает.</div>
+
+      <div>
+        <div class="cs-label">Что было спроектировано</div>
+        <div class="sol-grid cols-2">
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">01</div>
+            <div class="sol-title">Контроль товарного соседства</div>
+            <div class="sol-desc">Система слушает смену и следит за санитарными нормами: что с чем можно держать рядом, а где нарушены условия хранения.</div>
+          </div>
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">02</div>
+            <div class="sol-title">Учёт расхода продуктов</div>
+            <div class="sol-desc">Сравнивает фактический расход с нормативным и показывает, где списали больше, чем продали, и на какой точке утекает.</div>
+          </div>
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">03</div>
+            <div class="sol-title">Интеграция с iiko и r-keeper</div>
+            <div class="sol-desc">Двусторонняя синхронизация с учётными системами общепита: ассистент работал поверх того, к чему франчайзи уже привыкли, и менять ничего не требовал.</div>
+          </div>
+          <div class="sol-card spotlight-box" data-reveal>
+            <div class="sc-num">04</div>
+            <div class="sol-title">Готовый продукт для франшизной модели</div>
+            <div class="sol-desc">Систему проектировали как тиражируемый продукт: единый стандарт для всей сети, который франчайзи получает в пакете.</div>
+          </div>
+        </div>
       </div>
-      <div class="sol-card">
-        <div class="t">Интеграция с iiko и r-keeper</div>
-        <div class="d">Двусторонняя синхронизация с учётными системами общепита: ассистент работал поверх того, к чему франчайзи уже привыкли, и менять ничего не требовал.</div>
+
+      <div class="callout-panel spotlight-box" data-reveal>
+        <div class="cs-label">Почему не вышел в продакшен</div>
+        <h3>Инфраструктуры не оказалось.</h3>
+        <p>Проект был реализуем, бюджет у заказчика был, команда готова, архитектура продумана. Но мы не смогли найти специализированное аппаратное обеспечение, необходимое для развёртывания системы в нужном масштабе.</p>
+        <p>Железо, на которое мы рассчитывали при проектировании, на российском рынке в нужном объёме и характеристиках не нашлось. Импорт не подходил сразу по нескольким причинам, отечественные аналоги не вытягивали требования. Проект стоит на паузе. Появится нужное железо: продолжим работу.</p>
       </div>
-      <div class="sol-card">
-        <div class="t">Готовый продукт для франшизной модели</div>
-        <div class="d">Систему проектировали как тиражируемый продукт: единый стандарт для всей сети, который франчайзи получает в пакете.</div>
+
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <div class="cs-label" style="color:var(--lime); margin-bottom:0;">Что я понял</div>
+        <h3>Технология держится не только на коде.</h3>
+        <p>За ней стоит железо, которое должно оказаться в нужном месте в нужный момент. Теперь на оценке я проверяю всю цепочку внедрения: поставки, сроки, альтернативы. С этого проекта на старте появилась отдельная строка: «риск инфраструктуры».</p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="subblock large">
-    <div class="label">Почему не вышел в продакшен</div>
-    <h3>Инфраструктуры не оказалось.</h3>
-    <div class="reason-body">
-      <p>Проект был реализуем, деньги у заказчика были, команда готова, архитектура продумана.</p>
-      <p><span class="ochre-mark">Но мы не смогли найти специализированное аппаратное обеспечение, необходимое для развёртывания системы в нужном масштабе.</span> Железо, на которое мы рассчитывали при проектировании, на российском рынке в нужном объёме и нужных характеристиках не нашлось. Импорт не подходил сразу по нескольким причинам, отечественные аналоги не вытягивали требования.</p>
-      <p>Проект стоит на паузе. Появится железо&nbsp;— вернёмся.</p>
-    </div>
-  </div>
-
-  <div class="subblock large">
-    <div class="label">Что я понял</div>
-    <p class="reflection">Технология держится не только на коде. За ней стоит железо, которое должно оказаться в нужном месте в нужный момент. Теперь на оценке я проверяю всю цепочку внедрения: поставки, сроки, альтернативы. С этого проекта в смете появилась отдельная строка&nbsp;— «риск инфраструктуры».</p>
-  </div>
-</section>
-
-<!-- ====== FINALE ====== -->
-<section class="container finale" data-screen-label="04 Finale">
-  <div class="center">
-    <div class="eyebrow">Зачем я об этом рассказываю</div>
-    <h2>Считать раньше, чем кодить.</h2>
-    <div class="body">
-      <p>Я мог бы о них не писать: оба под NDA, никто их не увидит, если я сам не покажу. Но тогда подборка кейсов врала бы.</p>
-      <p>Из обоих я вышел с одним и тем же: экономику считаем и инфраструктуру проверяем до первой строки кода. Поэтому на оценке я спрашиваю не «сможем ли мы», а «стоит ли это делать сейчас и в этих условиях».</p>
-      <p>Иногда это заканчивается отказом от проекта, который я уже готов был делать. Дважды так и было: оба раза я остался без денег и ни о чём не жалею, потому что видел, чем кончается «да» не тому проекту.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ====== DUAL CTA ====== -->
-<section class="container dual-cta" data-screen-label="05 CTA">
-  <div class="cta-cell accent">
-    <h3>Хотите обсудить ваш проект?</h3>
-    <p>Начнём со счёта: сколько человеко-часов экономим, сколько стоит разработка и поддержка. Не сойдётся&nbsp;— скажу прямо.</p>
-    <a href="about.html#contacts" class="btn-primary">Связаться</a>
-  </div>
-  <div class="cta-cell">
-    <h3>Посмотреть успешные кейсы</h3>
-    <p>Двенадцать историй, где счёт сошёлся и система вышла в продакшен. С цифрами по выручке, конверсии и срокам.</p>
-    <a href="cases.html" class="btn-outline">Открыть кейсы</a>
-  </div>
-</section>
-
-<!-- ====== FOOTER ====== -->
-<footer class="footer" data-screen-label="06 Footer">
-  <div class="container">
-    <img class="footer-mark" src="assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
+  <!-- FINALE + DUAL CTA -->
+  <section class="case-section">
+    <div class="wrap" style="display:grid; gap:32px;">
+      <div>
+        <div class="cs-label">Зачем я об этом рассказываю</div>
+        <h2 class="cs-title">Проверять процесс и ограничения раньше, чем кодить.</h2>
+        <div class="prose" data-reveal>
+          <p>Я мог бы о них не писать: оба под NDA, никто их не увидит, если я сам не покажу. Но тогда подборка кейсов врала бы.</p>
+          <p>Из обоих я вышел с одним правилом: ограничения по поддержке, стоимости и инфраструктуре проверяем до первой строки кода. Поэтому на разборе я спрашиваю не «сможем ли мы это написать», а «будет ли это работать в ваших реальных условиях и с реальными затратами».</p>
+          <p>Иногда это заканчивается отказом от проекта, который я уже готов был делать. Дважды так и было: оба раза я остался без денег и ни о чём не жалею, потому что видел, чем кончается «да» не тому проекту.</p>
+        </div>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="products.html">Продукты</a></li>
-          <li><a href="cases.html">Кейсы</a></li>
+
+      <div class="related-cta-grid" data-reveal>
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <div class="cs-label" style="color:var(--lime);">Разбор 40 минут · 0 ₽</div>
+            <h3>Хотите обсудить ваш проект?</h3>
+            <p style="margin-top:10px;">Начнём с живого разбора процесса: посмотрим объём ручной работы, поддержку и технические ограничения. Если вижу, что проще обойтись без разработки, скажу прямо.</p>
+          </div>
+          <div>
+            <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Написать в Telegram (@SergChina)</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Обсудить задачу</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="info-panel spotlight-box" style="justify-content:space-between;">
+          <div>
+            <div class="cs-label">Каталог работ</div>
+            <h3>Посмотреть успешные кейсы</h3>
+            <p style="margin-top:10px;">Пятнадцать историй, где система вышла в продакшен и даёт результат: в заявках, скорости, снижении ошибок и деньгах.</p>
+          </div>
+          <div style="margin-top:12px;">
+            <a class="btn-fx btn-fx-outline" href="cases.html">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Открыть 15 кейсов</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>В каталог кейсов</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="cases.html">Кейсы (15)</a></li>
+          <li><a href="products.html">Продукты (5)</a></li>
           <li><a href="about.html">О себе</a></li>
-          <li><a href="about.html#contacts">Контакты</a></li>
+          <li><a href="lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="motion.js?v=11" defer></script>
 </body>
 </html>

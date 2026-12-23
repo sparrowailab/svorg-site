@@ -1,5 +1,7 @@
 .DS_Store
 .claude/
+.codex/
+AGENTS.md
 
 # Локальное сравнение «было / стало», наружу не отдаём
 .compare/

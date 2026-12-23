@@ -3,383 +3,528 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
-<title>Кейсы · Двенадцать компаний, которые перестали терять · Sparrow</title>
-<meta name="description" content="Двенадцать кейсов внедрения ИИ в российский бизнес из 50+ за три года. С реальными цифрами выручки, конверсии и сроков. E-commerce, производство, финтех, юридические услуги." />
+<title>Кейсы · Пятнадцать систем, которые приносят результат · Sparrow</title>
+<meta name="description" content="Пятнадцать публичных кейсов внедрения ИИ и собственного софта из 50+ за три года. С живыми экранами, цифрами, сроками и двумя честными разборами отказов." />
+<meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
 <meta property="og:site_name" content="Sparrow" />
-<meta property="og:title" content="Кейсы · Двенадцать компаний, которые перестали терять · Sparrow" />
-<meta property="og:description" content="Двенадцать кейсов внедрения ИИ в российский бизнес из 50+ за три года. С реальными цифрами выручки, конверсии и сроков. E-commerce, производство, финтех, юридические услуги." />
+<meta property="og:title" content="Кейсы · Пятнадцать систем, которые приносят результат · Sparrow" />
+<meta property="og:description" content="Пятнадцать публичных кейсов внедрения ИИ и собственного софта из 50+ за три года. С живыми экранами, цифрами и сроками." />
 <meta property="og:url" content="https://sparrow-ai.tech/cases.html" />
 <meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 <meta property="og:image:alt" content="Воробей · знак Sparrow" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Кейсы · Двенадцать компаний, которые перестали терять · Sparrow" />
-<meta name="twitter:description" content="Двенадцать кейсов внедрения ИИ в российский бизнес из 50+ за три года. С реальными цифрами выручки, конверсии и сроков. E-commerce, производство, финтех, юридические услуги." />
+<meta name="twitter:title" content="Кейсы · Пятнадцать систем, которые приносят результат · Sparrow" />
+<meta name="twitter:description" content="Пятнадцать публичных кейсов внедрения ИИ и собственного софта из 50+ за три года." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/cases.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="motion.css?v=11" />
-<link rel="stylesheet" href="motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=20" />
+<script src="motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<!-- ====== NAVBAR ====== -->
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html" data-screen-label="Cases · Home">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
       <img class="brand-mark" src="assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="cases.html" class="active"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="cases.html" class="is-active" aria-current="page">Кейсы</a>
+      <a href="products.html">Продукты</a>
+      <a href="index.html#formats">Услуги и цены</a>
+      <a href="about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu">
-      <span></span><span></span><span></span>
-    </button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<!-- ====== HERO ====== -->
-<section class="hero" data-screen-label="01 Hero">
-  <div class="container">
-    <div class="hero-inner">
-      <div class="eyebrow">Кейсы</div>
-      <h1 class="display">Двенадцать компаний,<br>которые перестали терять.</h1>
-      <p class="hero-sub">За три года я собрал больше пятидесяти ИИ-систем для российского бизнеса. Здесь двенадцать самых показательных, с цифрами выручки, конверсии и сроков. Делал сам и с командой из трёх человек.</p>
+<main id="top">
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid-cases" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid-cases)" />
+      </svg>
     </div>
-    <img class="hero-mark" src="assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-  </div>
-</section>
 
-<!-- ====== SUMMARY STATS ====== -->
-<section class="container cases-stats" data-screen-label="01b Stats">
-  <div class="cs-row">
-    <div class="cs-item"><div class="cs-n mono" data-target="50" data-suffix="+">50+</div><div class="cs-l">внедрений за три года</div></div>
-    <div class="cs-item"><div class="cs-n mono" data-target="12">12</div><div class="cs-l">в публичной подборке</div></div>
-    <div class="cs-item"><div class="cs-n mono" data-target="2">2</div><div class="cs-l">из&nbsp;12 под NDA, название скрыто</div></div>
-    <div class="cs-item"><div class="cs-n mono" data-target="2">2</div><div class="cs-l">остановились на&nbsp;MVP</div></div>
-    <div class="cs-item"><div class="cs-n mono">2023&#8288;–&#8288;26</div><div class="cs-l">период</div></div>
-  </div>
-</section>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">Кейсы</span>
+      </nav>
+      <div class="page-eyebrow">Публичная подборка · 2023-2026</div>
+      <h1 class="page-title" data-reveal style="--d:0">Пятнадцать систем, которые работают в бою.</h1>
+      <p class="page-sub" data-reveal style="--d:1">За три года я собрал больше пятидесяти ИИ-систем и внутреннего софта для бизнеса. Здесь пятнадцать показательных разборов с живыми экранами и цифрами. Ещё 40+ проектов под NDA.</p>
 
-<div class="ornament">* * *</div>
-
-<!-- ====== FLAGSHIP ====== -->
-<section class="container flagship" data-screen-label="02b Flagship">
-  <a class="flagship-card accent" href="cases/mpshine.html">
-    <div class="flagship-left">
-      <p class="f-cat"><span class="f-num mono">00 / 12</span> Флагман&nbsp;· Складская автоматизация&nbsp;· <span class="mono">2024&#8288;–&#8288;26</span></p>
-      <h2 class="f-title" style="view-transition-name:case-mpshine">MPShine</h2>
-      <div class="f-sub">Складская система для селлера маркетплейсов с собственным фулфилмент-направлением. От Excel-макросов к единой операционной системе.</div>
-    </div>
-    <div class="flagship-right">
-      <div class="f-cta">Открыть кейс</div>
-      <div class="f-note">Подробный разбор по&nbsp;ролям</div>
-    </div>
-    <div class="flagship-metrics">
-      <div class="fm"><div class="fm-n mono">20&nbsp;листов</div><div class="fm-l">Excel-макросов заменила одна система</div></div>
-      <div class="fm"><div class="fm-n mono">Real-time</div><div class="fm-l">Заработок упаковщика виден сразу</div></div>
-      <div class="fm"><div class="fm-n mono">5&nbsp;ролей</div><div class="fm-l">От приёмщика до кабинета заказчика</div></div>
-    </div>
-  </a>
-</section>
-
-<div class="ornament">* * *</div>
-
-<!-- ====== FILTERS ====== -->
-<section class="container" data-screen-label="02 Filters">
-  <div class="filters">
-    <span class="filters-label">Показать:</span>
-    <div class="filter-chips" id="chips">
-      <button class="chip active" data-filter="all">Все <span class="chip-count mono"></span></button>
-      <button class="chip" data-filter="ecom">E-commerce <span class="chip-count mono"></span></button>
-      <button class="chip" data-filter="b2b">Производство и B2B <span class="chip-count mono"></span></button>
-      <button class="chip" data-filter="legal">Юридические услуги <span class="chip-count mono"></span></button>
-      <button class="chip" data-filter="info">Инфобизнес <span class="chip-count mono"></span></button>
-      <button class="chip" data-filter="fin">ФинТех <span class="chip-count mono"></span></button>
-      <button class="chip" data-filter="own">Свои продукты <span class="chip-count mono"></span></button>
-    </div>
-  </div>
-</section>
-
-<!-- ====== CASE GRID ====== -->
-<section class="container" data-screen-label="03 Cases">
-  <div class="case-grid" id="grid">
-
-    <!-- 1. WowМебель -->
-    <a class="case-card" href="cases/wowmebel.html" data-tags="ecom,b2b">
-      <div class="cc-top"><span class="cc-num mono">01 / 12</span><span class="cc-date mono">2024</span></div>
-      <p class="cc-cat">E-commerce&nbsp;· Производство</p>
-      <h3 class="cc-title" style="view-transition-name:case-wowmebel">WowМебель</h3>
-      <div class="cc-sub">От одного замерщика до пяти за три месяца.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">+100%</div>
-      <p class="cc-metric-label">Прибыль за квартал</p>
-      <div class="cc-metric-base mono">было 1&nbsp;замерщик → стало 5</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
-
-    <!-- 2. North West Parts -->
-    <a class="case-card" href="cases/north-west-parts.html" data-tags="ecom">
-      <div class="cc-top"><span class="cc-num mono">02 / 12</span><span class="cc-date mono">2024</span></div>
-      <p class="cc-cat">E-commerce&nbsp;· Автозапчасти</p>
-      <h3 class="cc-title" style="view-transition-name:case-north-west-parts">North West Parts</h3>
-      <div class="cc-sub">Идеальный склад без пересортицы на 19&nbsp;000&nbsp;SKU.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">−89%</div>
-      <p class="cc-metric-label">Возвратов из-за пересортицы</p>
-      <div class="cc-metric-base mono">9% → 1% на 19&nbsp;тыс SKU</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
-
-    <!-- 3. Werman -->
-    <a class="case-card" href="cases/werman.html" data-tags="b2b">
-      <div class="cc-top"><span class="cc-num mono">03 / 12</span><span class="cc-date mono">2025</span></div>
-      <p class="cc-cat">Производство&nbsp;· B2B</p>
-      <h3 class="cc-title" style="view-transition-name:case-werman">Werman</h3>
-      <div class="cc-sub">Продажа станков без бесконечных технических консультаций.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">−70%</div>
-      <p class="cc-metric-label">Цикл сделки</p>
-      <div class="cc-metric-base mono">14 → 4&nbsp;дня в среднем</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
-
-    <!-- 4. Federal Internet Provider (NDA) -->
-    <a class="case-card" href="cases/federal-provider.html" data-tags="b2b">
-      <div class="cc-top"><span class="cc-num mono">04 / 12</span><span class="cc-date mono">2024&nbsp;· NDA</span></div>
-      <p class="cc-cat">Телеком&nbsp;· B2B</p>
-      <h3 class="cc-title" style="view-transition-name:case-federal-provider">Федеральный интернет-провайдер</h3>
-      <div class="cc-sub">Обработка 300&nbsp;000&nbsp;адресов через ИИ-менеджера.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">+35%</div>
-      <p class="cc-metric-label">Конверсия в заявку</p>
-      <div class="cc-metric-base mono">рост к базе&nbsp;· 300&nbsp;тыс адресов</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
-
-    <!-- 5. Help Me (featured) -->
-    <a class="case-card featured" href="cases/help-me.html" data-tags="legal">
-      <div class="cc-featured-left">
-        <div class="cc-top"><span class="cc-num mono">05 / 12</span><span class="cc-date mono">2024</span></div>
-        <p class="cc-cat">Юридические услуги</p>
-        <div class="cc-metric mono">+340%</div>
-        <p class="cc-metric-label">Конверсия во встречу</p>
-        <div class="cc-metric-base mono">3,2% → 14% на входящем потоке</div>
+      <div class="stats-bar" data-reveal style="--d:2">
+        <div class="hl-card spotlight-box">
+          <div class="hl-num mono" data-ticker="50" data-suffix="+">50+</div>
+          <div class="hl-lbl">внедрений за три года</div>
+        </div>
+        <div class="hl-card spotlight-box">
+          <div class="hl-num mono" data-ticker="15">15</div>
+          <div class="hl-lbl">в публичной подборке</div>
+        </div>
+        <div class="hl-card spotlight-box">
+          <div class="hl-num mono">4 из 15</div>
+          <div class="hl-lbl">под NDA, название скрыто</div>
+        </div>
+        <div class="hl-card spotlight-box">
+          <div class="hl-num mono">2</div>
+          <div class="hl-lbl">остановились на MVP</div>
+        </div>
+        <div class="hl-card spotlight-box">
+          <div class="hl-num mono">1 месяц</div>
+          <div class="hl-lbl">от старта до запуска</div>
+        </div>
       </div>
-      <div class="cc-featured-right">
-        <h3 class="cc-title" style="view-transition-name:case-help-me">Help Me</h3>
-        <div class="cc-sub">Захват лидов текстом и голосом для сети по списанию долгов. Голосовой бот квалифицирует, текстовый помощник прогревает, человек закрывает.</div>
-        <div class="cc-foot"><span></span><span class="cc-arrow arr"><span class="arr">→</span></span></div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="sec">
+    <div class="wrap">
+
+      <!-- FLAGSHIP BANNER -->
+      <a class="flagship-banner spotlight-box on-dark" href="cases/mpshine.html" data-tags="ecom,ops" data-count-in-filter data-reveal>
+        <div class="flagship-top">
+          <div class="flagship-copy">
+            <span class="flagship-badge">00 / 15 · Флагман · ERP / WMS · 1&nbsp;277 коммитов</span>
+            <h2 style="view-transition-name:case-mpshine">MPShine</h2>
+            <p>Операционная платформа склада и трёх маркетплейсов (Ozon, WB, Яндекс Маркет): веб-кабинеты, нативные приложения под iOS и Android, адресное хранение, BarTender, МПС-прогноз v2 и биллинг для сторонних заказчиков.</p>
+          </div>
+          <div class="flagship-cta">
+            <span class="btn-fx btn-fx-lime">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Открыть разбор</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Кейс MPShine</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </span>
+          </div>
+        </div>
+        <div class="flagship-metrics">
+          <div class="flagship-metric">
+            <div class="fm-val">Web + App</div>
+            <div class="fm-lbl">свои iOS и Android склада</div>
+          </div>
+          <div class="flagship-metric">
+            <div class="fm-val">424+</div>
+            <div class="fm-lbl">автоконтролей CI и баланса</div>
+          </div>
+          <div class="flagship-metric">
+            <div class="fm-val">Real-time</div>
+            <div class="fm-lbl">зарплата, кураторство и акты</div>
+          </div>
+        </div>
+      </a>
+
+      <!-- TOOLBAR -->
+      <div class="catalog-toolbar" data-reveal>
+        <div class="animated-tabs" role="group" aria-label="Фильтр кейсов по направлениям" data-sliding-tabs data-catalog-filter>
+          <span class="tab-pill-bg" aria-hidden="true"></span>
+          <button type="button" data-filter="all" aria-pressed="true">Все <span class="chip-count mono"></span></button>
+          <button type="button" data-filter="ecom" aria-pressed="false">E-commerce и склад <span class="chip-count mono"></span></button>
+          <button type="button" data-filter="sales" aria-pressed="false">Продажи и реклама <span class="chip-count mono"></span></button>
+          <button type="button" data-filter="b2b" aria-pressed="false">B2B и процессы <span class="chip-count mono"></span></button>
+          <button type="button" data-filter="fin" aria-pressed="false">ФинТех и право <span class="chip-count mono"></span></button>
+          <button type="button" data-filter="own" aria-pressed="false">Свои продукты <span class="chip-count mono"></span></button>
+        </div>
+        <a class="text-link" href="lessons.html">2 проекта, которые остановились на MVP</a>
       </div>
-    </a>
 
-    <!-- 6. Инвестиции России -->
-    <a class="case-card" href="cases/investments.html" data-tags="fin">
-      <div class="cc-top"><span class="cc-num mono">06 / 12</span><span class="cc-date mono">2025</span></div>
-      <p class="cc-cat">ФинТех&nbsp;· Инвестиции</p>
-      <h3 class="cc-title" style="view-transition-name:case-investments">Инвестиции России</h3>
-      <div class="cc-sub">Инвестора узнают на входе, активы оценивает ИИ, оповещения уходят в три мессенджера.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">+280%</div>
-      <p class="cc-metric-label">Обработка заявок</p>
-      <div class="cc-metric-base mono">50 → 190&nbsp;заявок в месяц</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
+      <!-- 14 CASE CARDS (01 / 15 .. 14 / 15) -->
+      <div class="case-cards-grid">
 
-    <!-- 7. Онлайн-школа коучинга -->
-    <a class="case-card" href="cases/coaching.html" data-tags="info">
-      <div class="cc-top"><span class="cc-num mono">07 / 12</span><span class="cc-date mono">2024</span></div>
-      <p class="cc-cat">Инфобизнес&nbsp;· Услуги</p>
-      <h3 class="cc-title" style="view-transition-name:case-coaching">Онлайн-школа коучинга</h3>
-      <div class="cc-sub">Три входа вместо одного курса: от медитаций до личного наставничества.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">480 к ₽</div>
-      <p class="cc-metric-label">Пассивный доход в месяц</p>
-      <div class="cc-metric-base mono">8&nbsp;месяцев подряд, без участия эксперта</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
+        <!-- 01 / 15: VAG MOTOR + Ритм -->
+        <a class="case-card is-featured spotlight-box" href="cases/vag-motor.html" data-tags="sales,b2b" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">01 / 15</span>
+            <span class="cc-badge is-lime">2026 · Новый</span>
+          </div>
+          <div class="cc-cat">Продажи и реклама · Nuxt 4 + движок Ритм</div>
+          <h3 class="cc-title" style="view-transition-name:case-vag-motor">VAG MOTOR + Ритм</h3>
+          <p class="cc-sub">Мастерская жила на сарафане и Картах, а тест на старом сайте дал 0&nbsp;заявок со 102&nbsp;визитов. Пересобрали сайт с визуалом двигателей, открыли вилки цен и подключили автономный ИИ-движок Ритм к Директу и Метрике.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">19 заявок</span>
+              <span class="cc-metric-lbl">за первые 3-4&nbsp;дня запуска</span>
+            </div>
+            <span class="cc-metric-lbl mono">86% → 27% мусорного трафика · Nuxt 4 + Ритм</span>
+          </div>
+        </a>
 
-    <!-- 8. Банковский брокер (NDA) -->
-    <a class="case-card" href="cases/bank-broker.html" data-tags="fin">
-      <div class="cc-top"><span class="cc-num mono">08 / 12</span><span class="cc-date mono">2025&nbsp;· NDA</span></div>
-      <p class="cc-cat">ФинТех&nbsp;· Брокеридж</p>
-      <h3 class="cc-title" style="view-transition-name:case-bank-broker">Банковский брокер</h3>
-      <div class="cc-sub">Анализ заёмщика за 2&nbsp;минуты вместо 3&nbsp;часов.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">90×</div>
-      <p class="cc-metric-label">Быстрее анализ</p>
-      <div class="cc-metric-base mono">3&nbsp;часа → 2&nbsp;минуты</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
+        <!-- 02 / 15: Склад возвратов Ozon и Авито -->
+        <a class="case-card spotlight-box" href="cases/warehouse-returns.html" data-tags="ecom" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">02 / 15</span>
+            <span class="cc-badge is-lime">2026 · NDA</span>
+          </div>
+          <div class="cc-cat">E-commerce и склад · FBO + Vision</div>
+          <h3 class="cc-title" style="view-transition-name:case-warehouse-returns">Склад возвратов Ozon и Авито</h3>
+          <p class="cc-sub">Полный контур приёмки возвратов по сканеру, ведение споров Ozon, отгрузки FBO и ИИ-продавец уценки на Авито с листом ожидания.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">1 месяц</span>
+              <span class="cc-metric-lbl">10&nbsp;модулей с нуля до прода</span>
+            </div>
+            <span class="cc-metric-lbl mono">517+ автотестов · FBO + Vision ИИ-продавец</span>
+          </div>
+        </a>
 
-    <!-- 9. OpenCowork -->
-    <a class="case-card" href="cases/opencowork.html" data-tags="own">
-      <div class="cc-top"><span class="cc-num mono">09 / 12</span><span class="cc-date mono">2026</span></div>
-      <p class="cc-cat">Свой продукт&nbsp;· AI-сотрудник для команды</p>
-      <h3 class="cc-title" style="view-transition-name:case-opencowork">OpenCowork</h3>
-      <div class="cc-sub">Команда ставит задачу, агент собирает контекст проекта и возвращает готовый артефакт на проверку.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">8&nbsp;сценариев</div>
-      <p class="cc-metric-label">От продаж и сверок до тендеров и логистики</p>
-      <div class="cc-metric-base mono">в проде&nbsp;· 4&nbsp;тарифа от 0&nbsp;₽&nbsp;· 7&nbsp;подключений</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
+        <!-- 03 / 15: Сеть клиник косметологии -->
+        <a class="case-card spotlight-box" href="cases/cosmetology.html" data-tags="sales" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">03 / 15</span>
+            <span class="cc-badge is-lime">2026 · NDA</span>
+          </div>
+          <div class="cc-cat">Продажи и запись · 3&nbsp;города</div>
+          <h3 class="cc-title" style="view-transition-name:case-cosmetology">Сеть клиник косметологии</h3>
+          <p class="cc-sub">ИИ-консультация по процедурам, приём оплаты и запись прямо в свободный слот календаря в мессенджерах, соцсетях и на 10+&nbsp;аккаунтах Авито.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">0 потерь</span>
+              <span class="cc-metric-lbl">запись и оплата 24/7</span>
+            </div>
+            <span class="cc-metric-lbl mono">3 города · 10+ аккаунтов Авито и мессенджеры</span>
+          </div>
+        </a>
 
-    <!-- 10. Micmiky -->
-    <a class="case-card" href="cases/micmiky.html" data-tags="own">
-      <div class="cc-top"><span class="cc-num mono">10 / 12</span><span class="cc-date mono">2025&#8288;–&#8288;26</span></div>
-      <p class="cc-cat">Свой продукт&nbsp;· AI-OS для встреч</p>
-      <h3 class="cc-title" style="view-transition-name:case-micmiky">Micmiky</h3>
-      <div class="cc-sub">Пишет встречу без бота в звонке, а после отдаёт задачи в трекер и черновик КП.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">В проде</div>
-      <p class="cc-metric-label">Текущий статус</p>
-      <div class="cc-metric-base mono">платные тарифы&nbsp;· десктоп Windows и macOS</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
+        <!-- 04 / 15: WowМебель -->
+        <a class="case-card spotlight-box" href="cases/wowmebel.html" data-tags="ecom,sales" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">04 / 15</span>
+            <span class="cc-badge">2024</span>
+          </div>
+          <div class="cc-cat">E-commerce · Кухни на заказ</div>
+          <h3 class="cc-title" style="view-transition-name:case-wowmebel">WowМебель</h3>
+          <p class="cc-sub">ИИ-продавец на Авито отвечает на входящие за 30&nbsp;секунд, квалифицирует запрос по размерам и доводит до выезда замерщика.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">+100%</span>
+              <span class="cc-metric-lbl">Прибыль за квартал</span>
+            </div>
+            <span class="cc-metric-lbl mono">12% → 41% в замер · ответ за 30 сек</span>
+          </div>
+        </a>
 
-    <!-- 11. Ozon-юнит -->
-    <a class="case-card" href="cases/ozon-unit.html" data-tags="own">
-      <div class="cc-top"><span class="cc-num mono">11 / 12</span><span class="cc-date mono">2024&#8288;–&#8288;26</span></div>
-      <p class="cc-cat">Свой продукт&nbsp;· Для селлеров</p>
-      <h3 class="cc-title" style="view-transition-name:case-ozon-unit">Ozon-юнит</h3>
-      <div class="cc-sub">Показывает, сколько селлер заработал на самом деле: 15+&nbsp;статей расходов.</div>
-      <div class="cc-divider"></div>
-      <div class="cc-metric mono">15&nbsp;111</div>
-      <p class="cc-metric-label">Расчётов сделано</p>
-      <div class="cc-metric-base mono">в продакшене с июня 2024</div>
-      <div class="cc-foot"><span></span><span class="cc-arrow"><span class="arr">→</span></span></div>
-    </a>
+        <!-- 05 / 15: North West Parts -->
+        <a class="case-card spotlight-box" href="cases/north-west-parts.html" data-tags="ecom" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">05 / 15</span>
+            <span class="cc-badge">2024</span>
+          </div>
+          <div class="cc-cat">E-commerce · Автозапчасти</div>
+          <h3 class="cc-title" style="view-transition-name:case-north-west-parts">North West Parts</h3>
+          <p class="cc-sub">Синхронизация остатков каждые 10&nbsp;минут и автоматическая сверка деталей по VIN на каталоге в 19&nbsp;000&nbsp;SKU.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">−89%</span>
+              <span class="cc-metric-lbl">Возвратов из-за пересортицы</span>
+            </div>
+            <span class="cc-metric-lbl mono">9% → 1% на 19 000 SKU</span>
+          </div>
+        </a>
 
-  </div>
-</section>
+        <!-- 06 / 15: Werman -->
+        <a class="case-card spotlight-box" href="cases/werman.html" data-tags="b2b,sales" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">06 / 15</span>
+            <span class="cc-badge">2025</span>
+          </div>
+          <div class="cc-cat">Производство · Станки B2B</div>
+          <h3 class="cc-title" style="view-transition-name:case-werman">Werman</h3>
+          <p class="cc-sub">Первичная квалификация, расчёт параметров и подбор промышленного оборудования до подключения живого инженера.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">−70%</span>
+              <span class="cc-metric-lbl">Цикл сделки</span>
+            </div>
+            <span class="cc-metric-lbl mono">14 → 4 дня · средний чек +50%</span>
+          </div>
+        </a>
 
-<div class="ornament">* * *</div>
+        <!-- 07 / 15: Федеральный интернет-провайдер -->
+        <a class="case-card spotlight-box" href="cases/federal-provider.html" data-tags="b2b" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">07 / 15</span>
+            <span class="cc-badge">2024 · NDA</span>
+          </div>
+          <div class="cc-cat">Телеком · B2B</div>
+          <h3 class="cc-title" style="view-transition-name:case-federal-provider">Федеральный интернет-провайдер</h3>
+          <p class="cc-sub">Мгновенная проверка технической возможности по базе в 300&nbsp;000&nbsp;адресов и оформление заявок через ИИ-менеджера.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">+35%</span>
+              <span class="cc-metric-lbl">Конверсия в заявку</span>
+            </div>
+            <span class="cc-metric-lbl mono">рост к базе · 300 000 адресов</span>
+          </div>
+        </a>
 
-<!-- ====== FAILURES SECTION ====== -->
-<section class="container fail-section" data-screen-label="04 Failures">
-  <div class="center">
-    <div class="eyebrow">Не только успехи</div>
-    <h2>Два проекта, которые технически работали, но так и не вышли в продакшен&nbsp;— и дело было не в&nbsp;коде.</h2>
-    <p>Я мог бы о них не рассказывать, но эти два научили меня больше, чем половина удачных.</p>
-    <ul class="fail-list">
-      <li><strong>Автопроверка отчётов о&nbsp;выбросах</strong> — экология, регуляторика, 2025&nbsp;год. Экономика не сошлась: исходные данные стоили дороже, чем сама проверка.</li>
-      <li><strong>Голосовой ассистент для торговой сети</strong> — общепит, франшиза, 2026&nbsp;год. Инфраструктура франшизы не сошлась с единым голосовым контуром.</li>
-    </ul>
-    <div class="fail-foot">Оба под NDA, поэтому без названий. Что пошло не так и что я из этого вынес&nbsp;— <a href="lessons.html">разобрал подробно</a></div>
-  </div>
-</section>
+        <!-- 08 / 15: Help Me -->
+        <a class="case-card spotlight-box" href="cases/help-me.html" data-tags="fin,sales" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">08 / 15</span>
+            <span class="cc-badge">2024</span>
+          </div>
+          <div class="cc-cat">Юридические услуги · 6&nbsp;каналов</div>
+          <h3 class="cc-title" style="view-transition-name:case-help-me">Help Me</h3>
+          <p class="cc-sub">Голосовой и текстовый захват входящих лидов из шести каналов с дожимом в Битрикс24 для федеральной сети по списанию долгов.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">+340%</span>
+              <span class="cc-metric-lbl">Конверсия во встречу</span>
+            </div>
+            <span class="cc-metric-lbl mono">3,2% → 14% · 6 каналов</span>
+          </div>
+        </a>
 
-<div class="ornament">* * *</div>
+        <!-- 09 / 15: Инвестиции России -->
+        <a class="case-card spotlight-box" href="cases/investments.html" data-tags="fin" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">09 / 15</span>
+            <span class="cc-badge">2025</span>
+          </div>
+          <div class="cc-cat">ФинТех · Инвестиции</div>
+          <h3 class="cc-title" style="view-transition-name:case-investments">Инвестиции России</h3>
+          <p class="cc-sub">Квалификация инвестора на входе, автоматическая оценка активов и распределение уведомлений по трём мессенджерам.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">+280%</span>
+              <span class="cc-metric-lbl">Обработка заявок</span>
+            </div>
+            <span class="cc-metric-lbl mono">50 → 190 заявок в месяц</span>
+          </div>
+        </a>
 
-<!-- ====== NDA EXPLAINER ====== -->
-<section class="container" data-screen-label="05 NDA">
-  <div class="nda-block">
-    <h3>Почему не все кейсы с именами компаний?</h3>
-    <p>Часть клиентов работает под NDA, особенно в финтехе, телекоме и крупном B2B. Я держу эти соглашения и не называю компанию, даже когда разрешили на словах. Метрики и технические детали в таких кейсах выкладываю только после согласования.</p>
-    <aside class="sidenote">В двух кейсах из двенадцати компания не названа. Данные там есть, просто публиковать их нельзя. Если задача похожая, расскажу в разговоре.</aside>
-  </div>
-</section>
+        <!-- 10 / 15: Онлайн-школа коучинга -->
+        <a class="case-card spotlight-box" href="cases/coaching.html" data-tags="sales" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">10 / 15</span>
+            <span class="cc-badge">2024</span>
+          </div>
+          <div class="cc-cat">Образование · Автоворонка</div>
+          <h3 class="cc-title" style="view-transition-name:case-coaching">Онлайн-школа коучинга</h3>
+          <p class="cc-sub">Три ветки воронки в Telegram вместо одного флагманского продукта: от недорогих материалов и клуба до VIP-наставничества.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">480к ₽</span>
+              <span class="cc-metric-lbl">Пассивный доход в месяц</span>
+            </div>
+            <span class="cc-metric-lbl mono">8 месяцев подряд · 3 ветки воронки</span>
+          </div>
+        </a>
 
-<!-- ====== FOOTER ====== -->
-<footer class="footer" data-screen-label="06 Footer">
-  <div class="container">
-    <img class="footer-mark" src="assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
+        <!-- 11 / 15: Банковский брокер -->
+        <a class="case-card spotlight-box" href="cases/bank-broker.html" data-tags="fin,b2b" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">11 / 15</span>
+            <span class="cc-badge">2025 · NDA</span>
+          </div>
+          <div class="cc-cat">ФинТех · Брокеридж</div>
+          <h3 class="cc-title" style="view-transition-name:case-bank-broker">Банковский брокер</h3>
+          <p class="cc-sub">Автоматический разбор многостраничных PDF-отчётов заёмщика и скоринг по каталогу из 43&nbsp;банков и 280+ продуктов.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">90×</span>
+              <span class="cc-metric-lbl">Быстрее анализ заёмщика</span>
+            </div>
+            <span class="cc-metric-lbl mono">3 часа → 2 минуты · 43 банка</span>
+          </div>
+        </a>
+
+        <!-- 12 / 15: OpenCowork -->
+        <a class="case-card spotlight-box" href="cases/opencowork.html" data-tags="own" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">12 / 15</span>
+            <span class="cc-badge">2026</span>
+          </div>
+          <div class="cc-cat">Свой продукт · AI-сотрудник</div>
+          <h3 class="cc-title" style="view-transition-name:case-opencowork">OpenCowork</h3>
+          <p class="cc-sub">Рабочее пространство для команды и юристов: агент собирает контекст из 7&nbsp;сервисов, делает документ и отдаёт на проверку.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">8 сценариев</span>
+              <span class="cc-metric-lbl">AI-сотрудник для команды</span>
+            </div>
+            <span class="cc-metric-lbl mono">в проде · 4 тарифа от 0 ₽ · 7 подключений</span>
+          </div>
+        </a>
+
+        <!-- 13 / 15: Micmiky -->
+        <a class="case-card spotlight-box" href="cases/micmiky.html" data-tags="own" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">13 / 15</span>
+            <span class="cc-badge">2025-26</span>
+          </div>
+          <div class="cc-cat">Свой продукт · Встречи и MCP</div>
+          <h3 class="cc-title" style="view-transition-name:case-micmiky">Micmiky</h3>
+          <p class="cc-sub">Десктоп-приложение пишет звонок без подсадки бота, фиксирует решения, ставит задачи в трекер и собирает черновик КП.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">Win + Mac</span>
+              <span class="cc-metric-lbl">Встречи без бота в звонке</span>
+            </div>
+            <span class="cc-metric-lbl mono">в проде · MCP для Claude и Codex</span>
+          </div>
+        </a>
+
+        <!-- 14 / 15: Ozon-юнит -->
+        <a class="case-card spotlight-box" href="cases/ozon-unit.html" data-tags="own,ecom" data-reveal>
+          <div class="cc-top">
+            <span class="cc-num">14 / 15</span>
+            <span class="cc-badge">2024-26</span>
+          </div>
+          <div class="cc-cat">Свой продукт · Селлерам Ozon</div>
+          <h3 class="cc-title" style="view-transition-name:case-ozon-unit">Ozon-юнит</h3>
+          <p class="cc-sub">Считает реальную маржу селлера с учётом 18&nbsp;статей расходов, логистики по кластерам, ДРР и списания закупок по FIFO.</p>
+          <div class="cc-metric-row">
+            <div>
+              <span class="cc-metric">15 111</span>
+              <span class="cc-metric-lbl">Расчётов сделано</span>
+            </div>
+            <span class="cc-metric-lbl mono">186 селлеров · 18 статей расходов</span>
+          </div>
+        </a>
+
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="products.html">Продукты</a></li>
-          <li><a href="cases.html">Кейсы</a></li>
+    </div>
+  </section>
+
+  <!-- FAILURES + NDA PANELS -->
+  <section class="sec" style="padding-top:0;">
+    <div class="wrap" style="display:grid; gap:18px;">
+
+      <div class="fail-panel spotlight-box" data-reveal>
+        <div class="cs-label">Не только успехи</div>
+        <h2>Два проекта, которые технически работали, но так и не вышли в продакшен.</h2>
+        <p>Я мог бы о них не рассказывать, но эти два научили меня больше, чем половина удачных: дело было не в коде, а в стоимости постоянного сопровождения и отсутствии нужного железа.</p>
+        <ul style="margin:4px 0 8px; padding-left:20px; display:flex; flex-direction:column; gap:8px; color:var(--ink-soft);">
+          <li><strong>Автопроверка отчётов о выбросах</strong> (экология, регуляторика, 2025&nbsp;год): постоянная подгонка под меняющиеся ГОСТ и СанПиН в год выходила дороже зарплат двух специалистов.</li>
+          <li><strong>Голосовой ассистент для торговой сети</strong> (общепит, франшиза, 2026&nbsp;год): специализированное железо для нужного масштаба в стране не нашлось.</li>
+        </ul>
+        <div>
+          <a class="text-link" href="lessons.html">Открыть подробный разбор обоих проектов</a>
+        </div>
+      </div>
+
+      <div class="nda-panel spotlight-box" data-reveal>
+        <div class="cs-label">Конфиденциальность</div>
+        <h3>Почему не все кейсы с именами компаний?</h3>
+        <p>Часть клиентов работает под NDA, особенно в финтехе, телекоме, медицине и крупном e-commerce. Я держу эти соглашения и не называю компанию, даже когда разрешили на словах. Метрики и технические детали в таких кейсах выкладываю только после согласования.</p>
+        <p style="font-weight:500; color:var(--ink);">В четырёх кейсах из пятнадцати компания не названа. Данные там есть, просто публиковать их нельзя. Если задача похожая, расскажу в разговоре.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-section" data-reveal>
+    <div class="wrap">
+      <div class="final-card spotlight-box on-dark">
+        <div>
+          <h2>Хотите такой же ощутимый сдвиг в своём процессе?</h2>
+          <p>Сорок минут живого разговора со мной, без менеджеров. Посмотрим, где бизнес теряет время, заявки или деньги, и честно решим, какую систему стоит собрать.</p>
+        </div>
+        <div class="final-action">
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Написать в Telegram (@SergChina)</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Забрать разбор · 0 ₽</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+          <span class="final-note mono">До 5 бесплатных разборов в месяц · отвечаю лично</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="cases.html">Кейсы (15)</a></li>
+          <li><a href="products.html">Продукты (5)</a></li>
           <li><a href="about.html">О себе</a></li>
-          <li><a href="about.html#contacts">Контакты</a></li>
+          <li><a href="lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  // Mobile hamburger toggle
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-
-  // Filter chips + counts
-  const chips = document.querySelectorAll('#chips .chip');
-  const cards = document.querySelectorAll('#grid .case-card');
-
-  // Compute counts
-  const flagship = document.querySelectorAll('.flagship-card').length;
-  const counts = { all: cards.length + flagship };
-  cards.forEach(card => {
-    const tags = (card.dataset.tags || '').split(',');
-    tags.forEach(t => { if (t) counts[t] = (counts[t] || 0) + 1; });
-  });
-  chips.forEach(chip => {
-    const f = chip.dataset.filter;
-    const slot = chip.querySelector('.chip-count');
-    if (slot) slot.textContent = counts[f] || 0;
-  });
-
-  chips.forEach(chip => {
-    chip.addEventListener('click', () => {
-      chips.forEach(c => c.classList.remove('active'));
-      chip.classList.add('active');
-      const f = chip.dataset.filter;
-      cards.forEach(card => {
-        const tags = (card.dataset.tags || '').split(',');
-        const show = f === 'all' || tags.includes(f);
-        card.hidden = !show;
-      });
-    });
-  });
-</script>
-
-
-<script src="motion.js?v=11" defer></script>
 </body>
 </html>

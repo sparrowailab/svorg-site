@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Склад возвратов Ozon и ИИ-продажа на Авито · Sparrow</title>
+<meta name="description" content="С нуля до продакшена ровно за один месяц: десять модулей учёта возвратов Ozon, приёмка на ПВЗ по сканеру, FFmpeg-видеофиксация для споров, FBO-отгрузки и Vision ИИ-продавец неликвида на Авито." />
+<meta name="author" content="Сергей Воробьев" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:site_name" content="Sparrow" />
+<meta property="og:title" content="Склад возвратов Ozon и ИИ-продажа на Авито · Sparrow" />
+<meta property="og:description" content="Десять связанных модулей учёта возвратов Ozon, видеофиксации для споров, отгрузок FBO и автономного ИИ-продавца на Авито. Запущено с нуля за 1 месяц." />
+<meta property="og:url" content="https://sparrow-ai.tech/cases/warehouse-returns.html" />
+<meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
+<meta property="og:image:alt" content="Воробей · знак Sparrow" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Склад возвратов Ozon и ИИ-продажа на Авито · Sparrow" />
+<meta name="twitter:description" content="Десять связанных модулей учёта возвратов Ozon, видеофиксации для споров, отгрузок FBO и автономного ИИ-продавца на Авито. Запущено с нуля за 1 месяц." />
+<meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
+
+<link rel="canonical" href="https://sparrow-ai.tech/cases/warehouse-returns.html" />
+<link rel="apple-touch-icon" href="../assets/sparrow-icon.png" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20" />
+<script src="../motion.js?v=20" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <img class="brand-mark" src="../assets/sparrow-mark-dark.svg" alt="" />
+      <span class="brand-name">Sparrow</span>
+    </a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="../cases.html" class="is-active">Кейсы</a>
+      <a href="../products.html">Продукты</a>
+      <a href="../index.html#formats">Услуги и цены</a>
+      <a href="../about.html">О себе</a>
+    </nav>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.065)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+      </svg>
+    </div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a>
+        <span class="bc-sep" aria-hidden="true">/</span>
+        <a href="../cases.html">Кейсы</a>
+        <span class="bc-sep" aria-hidden="true">/</span>
+        <span class="bc-curr">Склад возвратов Ozon и ИИ-продажа на Авито</span>
+      </nav>
+      <div class="page-eyebrow">E-commerce · Склад и ИИ-продажи · 2026 · NDA</div>
+      <h1 class="page-title" style="view-transition-name:case-warehouse-returns">Склад возвратов Ozon и ИИ-продажа на Авито</h1>
+      <p class="page-sub">С нуля до продакшена ровно за один месяц: десять связанных модулей учёта возвратов, приёмки на ПВЗ по сканеру, автоматических споров с Ozon, отгрузок FBO и автономного ИИ-продавца неликвида на Авито с Vision-распознаванием состояния товара.</p>
+    </div>
+  </section>
+
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="case-metrics-grid cols-4">
+        <div class="cm-card is-accent spotlight-box" data-reveal style="--d:0">
+          <div class="cm-val mono">1 месяц</div>
+          <div class="cm-lbl">От первой строчки кода до боевой эксплуатации</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:1">
+          <div class="cm-val mono">10 модулей</div>
+          <div class="cm-lbl">Единая система на Django 5.2 + PostgreSQL 16</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:2">
+          <div class="cm-val mono">517+</div>
+          <div class="cm-lbl">Автотестов на PostgreSQL под бизнес-инварианты</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:3">
+          <div class="cm-val mono">15 мин</div>
+          <div class="cm-lbl">Интервал синхронизации возвратов через Ozon API</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Проблема</div>
+      <h2 class="cs-title">Возвраты терялись без видео, а продажа уценки съедала часы вручную.</h2>
+      <div class="pain-list">
+        <div class="pain-item spotlight-box" data-reveal style="--d:0">
+          <span class="pi-num">01</span>
+          <div class="pi-title">Потеря позиций и сгоревшие споры</div>
+          <div class="pi-desc">Возвраты с Ozon скапливались на складе и в ПВЗ: без доказательной видеофиксации часть товара терялась, а сроки на открытие споров с площадкой проходили.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:1">
+          <span class="pi-num">02</span>
+          <div class="pi-title">Мульти-ИП в разрозненных таблицах</div>
+          <div class="pi-desc">Работа шла сразу от нескольких юрлиц, при этом учёт возвратов, годных остатков под FBO и уценки для Авито жил в отдельных файлах.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:2">
+          <span class="pi-num">03</span>
+          <div class="pi-title">Ручная выкладка и переписка на Авито</div>
+          <div class="pi-desc">Публикация возвращённых товаров на Авито, оценка дефектов и ответы покупателям отнимали часы ручной работы каждый день.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Решение</div>
+      <h2 class="cs-title">10 модулей за один месяц в едином контуре.</h2>
+      <div class="sol-grid">
+        <article class="sol-card spotlight-box" data-reveal style="--d:0">
+          <span class="sc-num">01</span>
+          <h3>Синхронизация Ozon каждые 15 мин</h3>
+          <p>Автоматическая подгрузка возвратов, статусов и разделение контуров по разным ИП (4 роли с изоляцией прав).</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:1">
+          <span class="sc-num">02</span>
+          <h3>Приёмка на ПВЗ по сканеру</h3>
+          <p>Быстрое сканирование штрихкодов, фиксация комплектности и автоматическая сортировка по сценариям: на возврат в FBO, в спор или в уценку.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:2">
+          <span class="sc-num">03</span>
+          <h3>Видеофиксация FFmpeg и споры Ozon</h3>
+          <p>Автоматическая нарезка и хранение видео распаковки, подготовка доказательств для оспаривания повреждённых и подменённых возвратов.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:3">
+          <span class="sc-num">04</span>
+          <h3>Автоматизация отгрузок FBO</h3>
+          <p>Сборка годного товара обратно в поставки на маркетплейс без ручных таблиц и повторного ввода позиций.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:4">
+          <span class="sc-num">05</span>
+          <h3>Avito Autoload v3</h3>
+          <p>Автоматическая генерация и обновление фида объявлений из базы склада: как только товар продан или зарезервирован, карточка обновляется сама.</p>
+        </article>
+        <article class="sol-card spotlight-box" data-reveal style="--d:5">
+          <span class="sc-num">06</span>
+          <h3>Vision ИИ-продавец и FIFO-лист ожидания</h3>
+          <p>Нейросеть оценивает фото дефектов, отвечает покупателям на Авито, ведёт очередь ожидания по принципу FIFO и уведомляет клиентов при появлении нужной позиции.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Архитектура и качество</div>
+      <h2 class="cs-title">Как устроена надёжность системы.</h2>
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Параметр</th>
+              <th>Факт проекта</th>
+              <th>Значение для эксплуатации</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Срок от старта до продакшена</td>
+              <td>24 ноября 2026 → 22 декабря 2026</td>
+              <td class="is-after">Ровно 1 месяц, 119 коммитов</td>
+            </tr>
+            <tr>
+              <td>Стек и надёжность</td>
+              <td>Django 5.2 + PostgreSQL 16</td>
+              <td class="is-after">517+ автотестов на реальной БД</td>
+            </tr>
+            <tr>
+              <td>Изоляция доступа</td>
+              <td>Мульти-ИП контур</td>
+              <td class="is-after">4 роли и строгое разделение юрлиц</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Технологии</div>
+      <div class="tech-row">
+        <span class="tech-pill">Django 5.2</span>
+        <span class="tech-pill">PostgreSQL 16</span>
+        <span class="tech-pill">Ozon Seller API</span>
+        <span class="tech-pill">Avito Autoload v3</span>
+        <span class="tech-pill">Vision LLM</span>
+        <span class="tech-pill">FFmpeg</span>
+        <span class="tech-pill">Сканер ШК</span>
+        <span class="tech-pill">517+ PG автотестов</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <span class="cs-label" style="color: var(--lime); margin-bottom: 0;">Вывод</span>
+        <h3>Сложную складскую систему реально запустить за месяц без пожаров.</h3>
+        <p>Месяца достаточно, чтобы с нуля запустить складскую платформу на десять модулей, если сначала выстроить доменную модель, роли и инварианты на тестах. После запуска остаётся только спокойная отладка по живому потоку, а не тушение пожаров.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="related-cta-grid">
+        <div>
+          <div class="cs-label">Похожие кейсы</div>
+          <div class="related-list">
+            <a class="related-item spotlight-box" href="mpshine.html">
+              <div>
+                <div class="ri-title">MPShine</div>
+                <div class="ri-meta">Флагман · Промышленная ERP / WMS-платформа</div>
+              </div>
+              <span class="ri-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="related-item spotlight-box" href="north-west-parts.html">
+              <div>
+                <div class="ri-title">North West Parts</div>
+                <div class="ri-meta">E-commerce · Автозапчасти · 19 000 SKU</div>
+              </div>
+              <span class="ri-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <h3>Возвраты и неликвид съедают маржу и время команды?</h3>
+            <p>Покажу, как связать приёмку, видеофиксацию споров, возврат в FBO и автовыкладку уценки в один контур за один месяц.</p>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener" style="align-self: flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Обсудить проект в Telegram</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>@SergChina</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="../assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="../cases.html">Кейсы (15)</a></li>
+          <li><a href="../products.html">Продукты (5)</a></li>
+          <li><a href="../about.html">О себе</a></li>
+          <li><a href="../lessons.html">Разборы неудач</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="../products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

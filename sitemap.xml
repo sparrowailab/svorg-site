@@ -31,6 +31,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://sparrow-ai.tech/cases/vag-motor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sparrow-ai.tech/cases/warehouse-returns.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sparrow-ai.tech/cases/cosmetology.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sparrow-ai.tech/cases/wowmebel.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

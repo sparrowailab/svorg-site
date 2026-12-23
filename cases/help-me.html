@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>Help Me · Sparrow</title>
 <meta name="description" content="Захват лидов текстом и голосом для сети по списанию долгов. ИИ-агент квалификации в юридических услугах. +340% конверсии во встречу." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
@@ -23,164 +23,312 @@
 <meta name="twitter:description" content="Захват лидов текстом и голосом для сети по списанию долгов. ИИ-агент квалификации в юридических услугах. +340% конверсии во встречу." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/cases/help-me.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="../assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../motion.css?v=11" />
-<link rel="stylesheet" href="../motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20" />
+<script src="../motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="../index.html">
       <img class="brand-mark" src="../assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="../products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="../cases.html" class="active"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="../about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="../about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="../cases.html" class="is-active">Кейсы</a>
+      <a href="../products.html">Продукты</a>
+      <a href="../index.html#formats">Услуги и цены</a>
+      <a href="../about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<div class="container">
-  <nav class="breadcrumbs">
-    <a href="../cases.html">Кейсы</a><span class="sep"><span class="arr">→</span></span><span>ЮРИДИЧЕСКИЕ УСЛУГИ</span>
-  </nav>
-</div>
+<main id="top">
 
-<section class="container case-hero" data-screen-label="Case · Help Me">
-  <div class="cat"><span>ЮРИДИЧЕСКИЕ УСЛУГИ</span></div>
-  <h1 style="view-transition-name:case-help-me">Help Me</h1>
-  <div class="sub">Федеральная сеть списания долгов через банкротство физлиц. Шесть каналов свели в одно окно, и до человека стали дозваниваться.</div>
-  <div class="case-meta"><span>2025</span><span class="dot">·</span><span>6&nbsp;месяцев</span><span class="dot">·</span><span>Архитектор и тимлид</span></div>
-  
-</section>
-
-<section class="container">
-  <div class="metrics-grid">
-    <div class="metric-card ochre"><div class="num mono">+340%</div><div class="lbl">Конверсия во встречу</div></div><div class="metric-card"><div class="num mono">100%</div><div class="lbl">Обработка базы</div></div><div class="metric-card"><div class="num mono">87%</div><div class="lbl">Дозвон до клиента</div></div><div class="metric-card"><div class="num mono">6</div><div class="lbl">Каналов в одном окне&nbsp;· от сайта до звонков</div></div>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Проблема</div>
-  <h2>Лиды тонули в хаосе мессенджеров.</h2>
-  <ul class="pain-list"><li>Заявки падали в шесть мест сразу: сайт, два мессенджера, ВК, звонки, почта.</li><li>Дозванивались до 40%: человек с долгами трубку берёт неохотно.</li><li>Менеджеры не успевали обрабатывать чаты, работали до ночи.</li><li>Теряли 60% лидов на сообщениях, которые висели непрочитанными восемь часов.</li></ul>
-</section>
-
-<section class="container section">
-    <div class="label">Решение</div>
-    <h2>Один вход для текста и для голоса.</h2>
-    <div class="solution-grid"><div class="sol-card"><div class="t">Текстовый ИИ</div><div class="d">Опрос о долгах, создание лида в Bitrix24, автозапись к юристу.</div></div><div class="sol-card"><div class="t">Голосовой дозвонщик</div><div class="d">Три звонка в день, голос как у человека.</div></div><div class="sol-card"><div class="t">Мгновенное переключение</div><div class="d">Человек сказал «да» — соединяет с менеджером за две секунды.</div></div><div class="sol-card"><div class="t">Полная CRM</div><div class="d">Лиды двигаются сами, календари синхронизированы.</div></div></div>
-  </section>
-
-<section class="container section">
-  <div class="label">Технологии</div>
-  <div class="tech-row"><span class="tech">Bitrix24 CRM</span><span class="tech">Голосовой синтез</span><span class="tech">Омниканальность</span><span class="tech">Business API мессенджера</span></div>
-</section>
-
-<section class="container section">
-  <div class="label">Результаты</div>
-  <h2>До и после</h2>
-  <table class="compare">
-    <thead><tr><th>Показатель</th><th>До</th><th>После</th><th>Изменение</th></tr></thead>
-    <tbody>
-      <tr><td>Обработка лидов</td><td class="num">40%</td><td class="num">100%</td><td>+150%</td></tr><tr><td>Дозвон до клиента</td><td class="num">40%</td><td class="num">87%</td><td>+117%</td></tr><tr><td>Конверсия во встречу</td><td class="num">3,2%</td><td class="num">14%</td><td>+340%</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section class="container lesson">
-  <div class="label">Что я понял на этом проекте</div>
-  <p>Человек с долгами трубку берёт. Просто не у незнакомого номера и не тогда, когда ему удобно нам. Уговорить его нельзя, можно только попасть в тот короткий момент, когда он сам готов говорить, — этим голосовой дозвонщик и занимается.</p>
-</section>
-
-<section class="container period">
-  <div class="label">Период и формат работы</div>
-  <p>Проект делался в&nbsp;2025&nbsp;году, около шести месяцев. Я был архитектором и тимлидом; со мной работали два разработчика на интеграциях и один специалист по голосовым моделям.</p><p>Со стороны Help Me работал собственник и операционный директор сети.</p>
-</section>
-
-<section class="container cta-row">
-  <div class="related">
-    <h3>Похожие кейсы</h3>
-    <div class="related-list">
-    <a class="related-card" href="wowmebel.html">
-      <div class="rc-cat">E-commerce&nbsp;· Производство</div>
-      <div class="rc-title">WowМебель</div>
-      <div class="rc-sub">ИИ-ассистент продаж 24/7.</div>
-    </a>
-    <a class="related-card" href="coaching.html">
-      <div class="rc-cat">Инфобизнес&nbsp;· Услуги</div>
-      <div class="rc-title">Онлайн-школа коучинга</div>
-      <div class="rc-sub">ИИ-психолог с трёхуровневой воронкой.</div>
-    </a></div>
-  </div>
-  <div class="contact-card">
-    <h3>Заявки приходят из шести мест и теряются в пяти?</h3>
-    <p>Расскажу, как мы сводили каналы в одно окно и что из голосового робота пришлось выкинуть. Обещать вам такой же дозвон не буду, пока не посмотрю на вашу базу.</p>
-    <a href="../about.html#contacts" class="btn-primary">Связаться</a>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="../assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="../products.html">Продукты</a></li>
-          <li><a href="../cases.html">Кейсы</a></li>
-          <li><a href="../about.html">О себе</a></li>
-          <li><a href="../about.html#contacts">Контакты</a></li>
-        </ul>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
-        </ul>
-      </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">/&nbsp;рабочий принцип</div>
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+      </svg>
+    </div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <a href="../cases.html">Кейсы</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">Help Me</span>
+      </nav>
+      <div class="page-eyebrow">Юридические услуги</div>
+      <h1 class="page-title" style="view-transition-name:case-help-me">Help Me</h1>
+      <p class="page-sub">Федеральная сеть списания долгов через банкротство физлиц. Шесть каналов свели в одно окно, и до человека стали дозваниваться.</p>
+      <div class="case-meta-row">
+        <span class="sc-tag mono">2025</span>
+        <span class="sc-tag mono">6&nbsp;месяцев</span>
+        <span class="sc-tag">Архитектор и тимлид</span>
       </div>
     </div>
+  </section>
+
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="case-metrics-grid cols-4">
+        <div class="cm-card is-accent spotlight-box" data-reveal style="--d:0">
+          <div class="cm-val mono">+340%</div>
+          <div class="cm-lbl">Конверсия во встречу</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:1">
+          <div class="cm-val mono">100%</div>
+          <div class="cm-lbl">Обработка базы</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:2">
+          <div class="cm-val mono">87%</div>
+          <div class="cm-lbl">Дозвон до клиента</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:3">
+          <div class="cm-val mono">6</div>
+          <div class="cm-lbl">Каналов в одном окне · от сайта до звонков</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Проблема</div>
+      <h2 class="cs-title">Лиды тонули в хаосе мессенджеров.</h2>
+      <div class="pain-list">
+        <div class="pain-item spotlight-box" data-reveal style="--d:0">
+          <div class="pi-num">01</div>
+          <div class="pi-title">Заявки падали в шесть мест сразу: сайт, два мессенджера, ВК, звонки, почта.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:1">
+          <div class="pi-num">02</div>
+          <div class="pi-title">Дозванивались до 40%: человек с долгами трубку берёт неохотно.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:2">
+          <div class="pi-num">03</div>
+          <div class="pi-title">Менеджеры не успевали обрабатывать чаты, работали до ночи.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:3">
+          <div class="pi-num">04</div>
+          <div class="pi-title">Теряли 60% лидов на сообщениях, которые висели непрочитанными восемь часов.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Решение</div>
+      <h2 class="cs-title">Один вход для текста и для голоса.</h2>
+      <div class="sol-grid cols-2">
+        <div class="sol-card spotlight-box" data-reveal style="--d:0">
+          <div class="sc-num">01</div>
+          <h3>Текстовый ИИ</h3>
+          <p>Опрос о долгах, создание лида в Bitrix24, автозапись к юристу.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:1">
+          <div class="sc-num">02</div>
+          <h3>Голосовой дозвонщик</h3>
+          <p>Три звонка в день, голос как у человека.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:2">
+          <div class="sc-num">03</div>
+          <h3>Мгновенное переключение</h3>
+          <p>Человек сказал «да»: соединяет с менеджером за две секунды.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:3">
+          <div class="sc-num">04</div>
+          <h3>Полная CRM</h3>
+          <p>Лиды двигаются сами, календари синхронизированы.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:34px;">
+        <div class="cs-label">Технологии</div>
+        <div class="tech-row">
+          <span class="tech-pill">Bitrix24 CRM</span>
+          <span class="tech-pill">Голосовой синтез</span>
+          <span class="tech-pill">Омниканальность</span>
+          <span class="tech-pill">Business API мессенджера</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Результаты</div>
+      <h2 class="cs-title">До и после</h2>
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Показатель</th>
+              <th>До</th>
+              <th>После</th>
+              <th>Изменение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Обработка лидов</td>
+              <td class="mono">40%</td>
+              <td class="mono is-after">100%</td>
+              <td class="mono">+150%</td>
+            </tr>
+            <tr>
+              <td>Дозвон до клиента</td>
+              <td class="mono">40%</td>
+              <td class="mono is-after">87%</td>
+              <td class="mono">+117%</td>
+            </tr>
+            <tr>
+              <td>Конверсия во встречу</td>
+              <td class="mono">3,2%</td>
+              <td class="mono is-after">14%</td>
+              <td class="mono">+340%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap" style="display:flex;flex-direction:column;gap:18px;">
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <div class="cs-label" style="color:var(--lime);">Что я понял на этом проекте</div>
+        <p>Человек с долгами трубку берёт. Просто не у незнакомого номера и не тогда, когда ему удобно нам. Уговорить его нельзя, можно только попасть в тот короткий момент, когда он сам готов говорить. Этим голосовой дозвонщик и занимается.</p>
+      </div>
+
+      <div class="period-card spotlight-box" data-reveal>
+        <div class="cs-label">Период и формат работы</div>
+        <div class="prose">
+          <p>Проект делался в&nbsp;2025&nbsp;году, около шести месяцев. Я был архитектором и тимлидом; со мной работали два разработчика на интеграциях и один специалист по голосовым моделям.</p>
+          <p>Со стороны Help Me работал собственник и операционный директор сети.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="related-cta-grid">
+        <div>
+          <div class="cs-label">Похожие кейсы</div>
+          <div class="related-list">
+            <a class="related-item spotlight-box" href="wowmebel.html">
+              <div>
+                <div class="ri-title">WowМебель</div>
+                <div class="ri-meta">E-commerce · Производство · ИИ-ассистент продаж 24/7</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+            <a class="related-item spotlight-box" href="coaching.html">
+              <div>
+                <div class="ri-title">Онлайн-школа коучинга</div>
+                <div class="ri-meta">Инфобизнес · Услуги · ИИ-психолог с трёхуровневой воронкой</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <h3>Заявки приходят из шести мест и теряются в пяти?</h3>
+            <p>Расскажу, как мы сводили каналы в одно окно и что из голосового робота пришлось выкинуть. Обещать вам такой же дозвон не буду, пока не посмотрю на вашу базу.</p>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Связаться</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Написать в Telegram</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="../assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="../cases.html">Кейсы (15)</a></li>
+          <li><a href="../products.html">Продукты (5)</a></li>
+          <li><a href="../about.html">О себе</a></li>
+          <li><a href="../lessons.html">Разборы неудач</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="../products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
+      </div>
+    </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="../motion.js?v=11" defer></script>
 </body>
 </html>

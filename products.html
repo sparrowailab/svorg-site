@@ -3,252 +3,510 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
-<title>Продукты · OpenCowork, Micmiky, Ozon-юнит и внедрение под ключ · Sparrow</title>
-<meta name="description" content="Три собственных продукта: Micmiky (AI для встреч, в продакшене), Ozon-юнит (юнит-экономика для селлеров), OpenCowork (AI-coworker, сооснователь). Плюс 50+ внедрений под ключ. Личный бренд Сергея Воробьева." />
+<title>Продукты · Пять своих сервисов в продакшене и внедрение под ключ · Sparrow</title>
+<meta name="description" content="Пять собственных продуктов в продакшене: Ozon-юнит, LLMTOKENAPI, Ритм, OpenCowork и Micmiky. Плюс разработка софта и ИИ-систем под ваш бизнес за 1 месяц." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
 <meta property="og:site_name" content="Sparrow" />
-<meta property="og:title" content="Продукты · OpenCowork, Micmiky, Ozon-юнит и внедрение под ключ · Sparrow" />
-<meta property="og:description" content="Три собственных продукта: Micmiky (AI для встреч, в продакшене), Ozon-юнит (юнит-экономика для селлеров), OpenCowork (AI-coworker, сооснователь). Плюс 50+ внедрений под ключ. Личный бренд Сергея Воробьева." />
+<meta property="og:title" content="Продукты · Пять своих сервисов в продакшене и внедрение под ключ · Sparrow" />
+<meta property="og:description" content="Пять собственных продуктов в продакшене и разработка софта под ваш бизнес за 1 месяц." />
 <meta property="og:url" content="https://sparrow-ai.tech/products.html" />
 <meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 <meta property="og:image:alt" content="Воробей · знак Sparrow" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Продукты · OpenCowork, Micmiky, Ozon-юнит и внедрение под ключ · Sparrow" />
-<meta name="twitter:description" content="Три собственных продукта: Micmiky (AI для встреч, в продакшене), Ozon-юнит (юнит-экономика для селлеров), OpenCowork (AI-coworker, сооснователь). Плюс 50+ внедрений под ключ. Личный бренд Сергея Воробьева." />
+<meta name="twitter:title" content="Продукты · Пять своих сервисов в продакшене и внедрение под ключ · Sparrow" />
+<meta name="twitter:description" content="Пять собственных продуктов в продакшене и разработка софта под ваш бизнес за 1 месяц." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/products.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="motion.css?v=11" />
-<link rel="stylesheet" href="motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=20" />
+<script src="motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<!-- ====== NAVBAR ====== -->
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="index.html">
       <img class="brand-mark" src="assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="products.html" class="active"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="cases.html"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="cases.html">Кейсы</a>
+      <a href="products.html" class="is-active" aria-current="page">Продукты</a>
+      <a href="#formats">Услуги и цены</a>
+      <a href="about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<!-- ====== HERO ====== -->
-<section class="container products-hero" data-screen-label="01 Hero">
-  <div class="eyebrow">Продукты</div>
-  <h1 class="display">Собираю систему<br>под ваш процесс.</h1>
-  <p class="sub">Основная работа — разработка под задачу конкретного бизнеса. Плюс три своих продукта: на них я проверяю то, что потом ставлю клиентам.</p>
-</section>
+<main id="top">
 
-<!-- ====== ЛЕСТНИЦА ====== -->
-<section class="container" data-screen-label="02 Ladder" style="padding-top:60px;">
-  <div class="ladder">
-
-    <a class="lad main" href="index.html#price">
-      <div class="lad-top"><span class="lad-tag">Основная работа</span><span class="lad-p">100&#8288;–&#8288;350&nbsp;тыс ₽</span></div>
-      <div class="lad-n">Разработка под вас</div>
-      <p class="lad-d">Смотрю, где именно теряются деньги, считаю окупаемость до первой строки кода и собираю систему под это. 1&#8288;–&#8288;3&nbsp;месяца от старта до продакшена. Пятьдесят таких за спиной, двенадцать разобраны публично с цифрами.</p>
-      <div class="lad-f">Сколько это стоит</div>
-    </a>
-
-    <a class="lad" href="https://ozon-calculator.ru" target="_blank" rel="noopener">
-      <div class="lad-top"><span class="lad-tag">Свой продукт</span><span class="lad-p">от 1&nbsp;690&nbsp;₽/мес</span></div>
-      <div class="lad-n sm">Ozon-юнит</div>
-      <p class="lad-d">Показывает, сколько селлер заработал на самом деле, с учётом 15+&nbsp;статей расходов. Считает за тридцать секунд, подключается за минуту через Ozon Seller API. Первые три дня бесплатно.</p>
-      <div class="lad-nums">
-        <div><div class="n">15&nbsp;111</div><div class="l">расчётов сделано</div></div>
-        <div><div class="n">186</div><div class="l">селлеров считают маржу</div></div>
-        <div><div class="n">9&nbsp;507</div><div class="l">категорий Ozon с живыми комиссиями</div></div>
-        <div><div class="n">18</div><div class="l">статей расходов в расчёте</div></div>
-      </div>
-      <div class="lad-f">ozon-calculator.ru <span class="arr">↗</span></div>
-    </a>
-
-    <div class="lad-col">
-      <a class="lad" href="https://opencowork.ru" target="_blank" rel="noopener">
-        <div class="lad-top"><span class="lad-tag">Флагман</span><span class="lad-p">от 0&nbsp;₽</span></div>
-        <div class="lad-n sm">OpenCowork</div>
-        <p class="lad-d">AI-сотрудник для многошаговых задач: ставите задачу — агент собирает контекст, делает работу и возвращает результат на проверку. Делаю как сооснователь.</p>
-        <div class="lad-f">opencowork.ru <span class="arr">↗</span></div>
-      </a>
-      <a class="lad" href="https://micmiky.ru" target="_blank" rel="noopener">
-        <div class="lad-top"><span class="lad-tag">Свой продукт</span><span class="lad-p">от 0&nbsp;₽</span></div>
-        <div class="lad-n sm">Micmiky</div>
-        <p class="lad-d">Пишет встречу без бота в звонке. После — задачи, резюме и черновик КП.</p>
-        <div class="lad-f">micmiky.ru <span class="arr">↗</span></div>
-      </a>
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid-products" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid-products)" />
+      </svg>
     </div>
 
-  </div>
-</section>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">Продукты</span>
+      </nav>
+      <div class="page-eyebrow">Свои сервисы + разработка под заказ</div>
+      <h1 class="page-title" data-reveal style="--d:0">Пять своих продуктов и разработка под ваш бизнес за 1&nbsp;месяц.</h1>
+      <p class="page-sub" data-reveal style="--d:1">Основная работа: собираю софт и ИИ-системы под процесс конкретного бизнеса, от ботов записи до ERP и WMS. Параллельно держу в продакшене пять собственных продуктов: на них проверяю архитектуру, модели и надёжность до того, как ставить их клиентам.</p>
 
-<!-- ====== ЧТО ИМЕННО РУКАМИ ====== -->
-<section class="container format-block" data-screen-label="03 Hands">
-  <div class="label">Основная работа</div>
-  <h2>Что именно я собираю руками.</h2>
-  <div class="body">
-    <p>Коробочные продукты закрывают типовое. Но процесс у вас свой, данные лежат в 1С двенадцатилетней давности, а половина логики живёт в голове у кладовщика Сергеича. Тут коробка не поможет — надо собирать под вас.</p>
-    <p>Вот пять областей, куда я захожу чаще всего; за каждой стоят проекты с цифрами. Если ваша задача не похожа ни на одну из них, это тоже разговор: самое полезное внедрение часто находится там, где его не искали.</p>
-  </div>
-</section>
+      <div class="page-actions" data-reveal style="--d:2">
+        <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+          <span class="btn-dot" aria-hidden="true"></span>
+          <span class="btn-label">Обсудить задачу в Telegram</span>
+          <span class="btn-hover-copy" aria-hidden="true">
+            <span>@SergChina</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+        <a class="btn-fx btn-fx-outline" href="cases.html">
+          <span class="btn-dot" aria-hidden="true"></span>
+          <span class="btn-label">Смотреть 15 кейсов</span>
+          <span class="btn-hover-copy" aria-hidden="true">
+            <span>Открыть каталог</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-<!-- ====== ПЯТЬ НАПРАВЛЕНИЙ ====== -->
-<section class="container" data-screen-label="03 Areas" style="padding-top: 60px;">
-  <div class="products-grid">
+  <!-- 1. FIVE OWN PRODUCTS SHOWCASE -->
+  <section class="band-dark on-dark" id="products">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <h2 class="sec-title">Пять своих продуктов в живой работе.</h2>
+        <p class="sec-desc">Каждый сервис работает в продакшене и приносит деньги. Любой экран можно открыть в полном размере по клику.</p>
+      </div>
 
-    <div class="product-card">
-      <div class="pc-num">01</div>
-      <div class="pc-title">Продажи 24/7</div>
-      <div class="pc-body">Заявка пришла в два ночи&nbsp;— ассистент отвечает за 30&nbsp;секунд, расспрашивает клиента, называет цены и бронирует встречу. Менеджер утром открывает разговор с тем, кто уже готов покупать.</div>
-      <div class="pc-proof">
-        <div class="pc-proof-label">Реализовано в</div>
-        <div class="pc-chips">
-          <a class="pc-chip" href="cases/wowmebel.html">WowМебель</a>
-          <a class="pc-chip" href="cases/help-me.html">Help Me</a>
-          <a class="pc-chip" href="cases/werman.html">Werman</a>
-          <a class="pc-chip" href="cases/coaching.html">Онлайн-школа коучинга</a>
+      <div class="prod-tabs-bar" role="tablist" aria-label="Свои продукты Sparrow" data-reveal>
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="true" aria-controls="prod-ozon" data-prod="ozon">
+          <div class="ptb-name">Ozon-юнит</div>
+          <div class="ptb-meta mono">15&nbsp;111 расчётов</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-llm" data-prod="llm">
+          <div class="ptb-name">LLMTOKENAPI</div>
+          <div class="ptb-meta mono">47,2&nbsp;млрд токенов</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-rhythm" data-prod="rhythm">
+          <div class="ptb-name">Ритм</div>
+          <div class="ptb-meta mono">от 50&nbsp;000&nbsp;₽ · Директ</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-oc" data-prod="oc">
+          <div class="ptb-name">OpenCowork</div>
+          <div class="ptb-meta mono">Юристы и документы</div>
+        </button>
+
+        <button type="button" class="prod-tab-btn" role="tab" aria-selected="false" aria-controls="prod-mic" data-prod="mic">
+          <div class="ptb-name">Micmiky</div>
+          <div class="ptb-meta mono">Встречи без бота</div>
+        </button>
+      </div>
+
+      <!-- Ozon-юнит -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-ozon">
+        <div class="psp-copy">
+          <h3>Ozon-юнит</h3>
+          <p>Считает реальную маржу селлера после 18&nbsp;статей расходов, логистики по складам, ДРР и списания закупок по FIFO. Сразу видно, куда и сколько товара отгружать. Тарифы от 1&nbsp;690&nbsp;₽/мес, первые три дня бесплатно.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Расчётов сделано</span><strong class="mono" data-ticker="15111">15&nbsp;111</strong></div>
+            <div class="psp-stat-row"><span>Селлеров считают маржу</span><strong class="mono" data-ticker="186">186</strong></div>
+            <div class="psp-stat-row"><span>Медианный разрыв маржи</span><strong class="mono">38% → 11%</strong></div>
+            <div class="psp-stat-row"><span>Категорий с комиссиями</span><strong class="mono">9&nbsp;507 · 18&nbsp;статей</strong></div>
+          </div>
+          <div class="sc-links">
+            <a class="btn-fx btn-fx-lime" href="https://ozon-calculator.ru" target="_blank" rel="noopener">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Перейти на ozon-calculator.ru</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Открыть сервис</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+            <a class="text-link" style="color:var(--white); border-color:var(--line-d);" href="cases/ozon-unit.html">Разбор кейса</a>
+          </div>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран Ozon-юнит целиком">
+            <img src="assets/ozon-analytics.png" alt="Аналитика маржи по SKU в Ozon-юнит" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LLMTOKENAPI -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-llm" hidden>
+        <div class="psp-copy">
+          <h3>LLMTOKENAPI</h3>
+          <p>Собственный контур API для AI-агентов и приложений: DeepSeek, GLM, MiniMax и Kimi по подписке через один эндпоинт. Подключается к OpenCode, Codex, Cline и Claude Code, для юрлиц оплата по счёту.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Проведено через контур</span><strong class="mono">47,2&nbsp;млрд токенов</strong></div>
+            <div class="psp-stat-row"><span>Доступность за месяц</span><strong class="mono">99,44%</strong></div>
+            <div class="psp-stat-row"><span>Тарифы на 30&nbsp;дней</span><strong class="mono">2&nbsp;990 / 6&nbsp;000 / 19&nbsp;900&nbsp;₽</strong></div>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://llmtokenapi.ru" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Перейти на llmtokenapi.ru</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Открыть сервис</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран LLMTOKENAPI целиком">
+            <img src="assets/llmtokenapi.png" alt="Главная страница сервиса LLMTOKENAPI" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ритм -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-rhythm" hidden>
+        <div class="psp-copy">
+          <h3>Ритм</h3>
+          <p>Автономный ИИ-менеджер Яндекс Директа, который можно подключить к вашему бизнесу. Сам читает сайт, режет слив бюджета на мусорных запросах через Радар ЕПК, собирает заявки в рабочий контур и снижает цену привлечения.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Подключение к бизнесу</span><strong class="mono">от 50&nbsp;000&nbsp;₽ + бюджет</strong></div>
+            <div class="psp-stat-row"><span>Интеграции</span><strong class="mono">Директ API · Метрика · Wordstat</strong></div>
+            <div class="psp-stat-row"><span>Контроль сайта</span><strong class="mono">SEO и ЭПОС под Алису AI</strong></div>
+          </div>
+          <div class="sc-links">
+            <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Подключить Ритм к проекту</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Написать в Telegram</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+            <a class="text-link" style="color:var(--white); border-color:var(--line-d);" href="cases/vag-motor.html">Кейс VAG MOTOR + Ритм</a>
+          </div>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран Ритм целиком">
+            <img src="assets/rhythm-ui.jpg" alt="Рабочий экран ИИ-менеджера рекламы Ритм" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- OpenCowork -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-oc" hidden>
+        <div class="psp-copy">
+          <h3>OpenCowork</h3>
+          <p>Рабочее пространство с ИИ-сотрудником для многошаговых задач, который развиваю как сооснователь. В фокусе юридическая работа: разбор договоров, претензии, хронология дел и поиск по правовым базам РФ.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Сценариев применения</span><strong class="mono">8&nbsp;областей</strong></div>
+            <div class="psp-stat-row"><span>Подключённых сервисов</span><strong class="mono">7&nbsp;интеграций</strong></div>
+            <div class="psp-stat-row"><span>Тарифы в месяц</span><strong class="mono">от 0&nbsp;₽ до 14&nbsp;990&nbsp;₽</strong></div>
+          </div>
+          <div class="sc-links">
+            <a class="btn-fx btn-fx-lime" href="https://opencowork.ru" target="_blank" rel="noopener">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Перейти на opencowork.ru</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Открыть сервис</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+            <a class="text-link" style="color:var(--white); border-color:var(--line-d);" href="cases/opencowork.html">Разбор продукта</a>
+          </div>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран OpenCowork целиком">
+            <img src="assets/oc-desktop.png" alt="Интерфейс OpenCowork с подготовкой документа" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Micmiky -->
+      <div class="prod-stage-panel" role="tabpanel" id="prod-mic" hidden>
+        <div class="psp-copy">
+          <h3>Micmiky</h3>
+          <p>Десктоп-блокнот для встреч под Windows и macOS. Пишет звонок без подсадки бота, собирает решения, ставит задачи в трекер и готовит черновик коммерческого предложения.</p>
+          <div class="psp-stats">
+            <div class="psp-stat-row"><span>Платформы</span><strong class="mono">Windows и macOS</strong></div>
+            <div class="psp-stat-row"><span>Интеграция с агентами</span><strong class="mono">MCP для Claude и Codex</strong></div>
+            <div class="psp-stat-row"><span>Тарифы</span><strong class="mono">0&nbsp;₽ / 990&nbsp;₽ / 2&nbsp;990&nbsp;₽</strong></div>
+          </div>
+          <div class="sc-links">
+            <a class="btn-fx btn-fx-lime" href="https://micmiky.ru" target="_blank" rel="noopener">
+              <span class="btn-dot" aria-hidden="true"></span>
+              <span class="btn-label">Перейти на micmiky.ru</span>
+              <span class="btn-hover-copy" aria-hidden="true">
+                <span>Открыть сервис</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+            <a class="text-link" style="color:var(--white); border-color:var(--line-d);" href="cases/micmiky.html">Разбор продукта</a>
+          </div>
+        </div>
+        <div class="psp-podium spotlight-box on-dark">
+          <div class="psp-frame" data-zoom-trigger role="button" tabindex="0" aria-label="Открыть экран Micmiky целиком">
+            <img src="assets/mic-notes.png" alt="Заметки и расшифровки встреч в Micmiky" />
+            <span class="zoom-pill mono">Открыть 100%</span>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="product-card">
-      <div class="pc-num">02</div>
-      <div class="pc-title">Аналитика документов</div>
-      <div class="pc-body">Читает сканы и PDF, сверяет их с реестрами и нормативами, сам оценивает актив. Заёмщика разбирает за две минуты вместо трёх часов, адрес ищет в базе на 300&nbsp;000&nbsp;строк за&nbsp;секунду.</div>
-      <div class="pc-proof">
-        <div class="pc-proof-label">Реализовано в</div>
-        <div class="pc-chips">
-          <a class="pc-chip" href="cases/bank-broker.html">Банковский брокер</a>
-          <a class="pc-chip" href="cases/investments.html">Инвестиции России</a>
-          <a class="pc-chip" href="cases/federal-provider.html">Федеральный провайдер</a>
+  <!-- 2. TURNKEY FORMATS & PRICING -->
+  <section class="sec" id="formats">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <h2 class="sec-title">Внедрение под ключ за 1&nbsp;месяц.</h2>
+        <p class="sec-desc">Разбираю ваш процесс до старта. Если вижу, что система не даст ощутимого сдвига в деньгах, скорости или ошибках, скажу об этом прямо и не возьмусь.</p>
+      </div>
+
+      <div class="formats-grid">
+        <div class="fmt-col spotlight-box" data-reveal style="--d:0">
+          <span class="fmt-label mono">01 · Бот или интеграция · 1&nbsp;месяц</span>
+          <div class="fmt-price mono">100&#8288;-&#8288;200&nbsp;тыс.&nbsp;₽</div>
+          <p class="fmt-desc">ИИ-ассистент принимает обращения 24/7, консультирует по услугам или каталогу, принимает оплату и передаёт готовые записи в CRM.</p>
+          <div class="fmt-cases">Примеры: Косметология (3 города), WowМебель, Werman, Help Me</div>
+        </div>
+
+        <div class="fmt-col spotlight-box" data-reveal style="--d:1">
+          <span class="fmt-label mono">02 · Система с интерфейсами · 1&nbsp;месяц</span>
+          <div class="fmt-price mono">от 200&nbsp;тыс.&nbsp;₽</div>
+          <p class="fmt-desc">Собственный софт под ваш процесс: рабочие экраны по ролям, учёт остатков и возвратов, разбор документов, контроль аномалий.</p>
+          <div class="fmt-cases">Примеры: Склад возвратов Ozon + Авито, North West Parts, Брокер</div>
+        </div>
+
+        <div class="fmt-col is-flagship spotlight-box on-dark" data-reveal style="--d:2">
+          <span class="fmt-label mono">03 · Платформа с нуля · 1&nbsp;месяц</span>
+          <div class="fmt-price mono">350&nbsp;тыс.&nbsp;₽</div>
+          <p class="fmt-desc">Крупная внутренняя операционная система под роли, расчёт зарплат в реальном времени, биллинг сторонних клиентов и интеграции с площадками.</p>
+          <div class="fmt-cases">Флагман: MPShine (веб + iOS/Android, 3 маркетплейса, прогноз поставок)</div>
+        </div>
+      </div>
+
+      <div class="rhythm-service-bar spotlight-box" data-reveal>
+        <div class="rsb-left">
+          <div class="rsb-title">Подключение ИИ-системы «Ритм» к вашему Яндекс Директу</div>
+          <p class="rsb-sub">Отдельная услуга, которую можно поставить почти в любой бизнес: ИИ сам режет мусорный трафик, следит за заявками и снижает цену привлечения.</p>
+        </div>
+        <div class="rsb-right">
+          <span class="rsb-price mono">от 50&nbsp;000&nbsp;₽ + бюджет</span>
+          <a class="btn-fx btn-fx-dark" href="https://t.me/SergChina" target="_blank" rel="noopener">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Обсудить запуск</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Написать в Telegram</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ledger-foot">
+        <p>Оплата 50/50 по договору, ключи у вас с первого дня, первый месяц поддержки и токенов за мой счёт.</p>
+        <a class="text-link" href="index.html#formats">Подробные этапы запуска и условия на главной</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FIVE AREAS BUILT BY HAND -->
+  <section class="sec" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <h2 class="sec-title">Что именно я собираю руками.</h2>
+        <p class="sec-desc">Коробочные сервисы закрывают типовое. Когда данные лежат в 1С, а логика завязана на живых сотрудников, систему нужно собирать под ваш процесс.</p>
+      </div>
+
+      <div class="products-areas-grid">
+
+        <article class="pa-card spotlight-box" data-reveal>
+          <div class="pa-num">01 · Продажи и реклама</div>
+          <h3 class="pa-title">Продажи 24/7, сайты и запись</h3>
+          <p class="pa-body">Ассистент отвечает на входящие за 30&nbsp;секунд, консультирует по услугам, принимает предоплату и бронирует слот в календаре. А движок Ритм режет мусорный трафик в Директе и приводит целевые заявки на новый сайт.</p>
+          <div class="pa-chips">
+            <a class="pa-chip" href="cases/vag-motor.html">VAG MOTOR + Ритм</a>
+            <a class="pa-chip" href="cases/cosmetology.html">Сеть клиник косметологии</a>
+            <a class="pa-chip" href="cases/wowmebel.html">WowМебель</a>
+            <a class="pa-chip" href="cases/werman.html">Werman</a>
+            <a class="pa-chip" href="cases/help-me.html">Help Me</a>
+            <a class="pa-chip" href="cases/coaching.html">Школа коучинга</a>
+          </div>
+        </article>
+
+        <article class="pa-card spotlight-box" data-reveal>
+          <div class="pa-num">02 · Операции и учёт</div>
+          <h3 class="pa-title">Склады, возвраты и ERP/WMS</h3>
+          <p class="pa-body">Синхронизация остатков каждые 10&nbsp;минут, адресное хранение, приёмка возвратов по сканеру, споры с маркетплейсами и уценка на Авито через Vision ИИ. Начисление зарплаты в реальном времени и биллинг заказчиков.</p>
+          <div class="pa-chips">
+            <a class="pa-chip" href="cases/mpshine.html">MPShine · флагман</a>
+            <a class="pa-chip" href="cases/warehouse-returns.html">Склад возвратов Ozon и Авито</a>
+            <a class="pa-chip" href="cases/north-west-parts.html">North West Parts</a>
+          </div>
+        </article>
+
+        <article class="pa-card spotlight-box" data-reveal>
+          <div class="pa-num">03 · Документы и базы</div>
+          <h3 class="pa-title">Аналитика PDF и больших реестров</h3>
+          <p class="pa-body">Чтение многостраничных PDF, сверка с каталогами банков и реестрами на сотни тысяч адресов. Разбор заёмщика занимает две минуты вместо трёх часов, без ручного копирования в таблицы.</p>
+          <div class="pa-chips">
+            <a class="pa-chip" href="cases/bank-broker.html">Банковский брокер</a>
+            <a class="pa-chip" href="cases/investments.html">Инвестиции России</a>
+            <a class="pa-chip" href="cases/federal-provider.html">Федеральный провайдер</a>
+          </div>
+        </article>
+
+        <article class="pa-card spotlight-box" data-reveal>
+          <div class="pa-num">04 · Контроль и аномалии</div>
+          <h3 class="pa-title">Детекторы списаний и брака</h3>
+          <p class="pa-body">Вместо жёстких блокировок, которые тормозят смену, система превращается в детектор: приписки, недостачи, расхождения на весах и уход в минус сразу улетают в уведомление менеджеру.</p>
+          <div class="pa-chips">
+            <a class="pa-chip" href="cases/mpshine.html">MPShine · флагман</a>
+            <a class="pa-chip" href="cases/warehouse-returns.html">Склад возвратов Ozon и Авито</a>
+            <a class="pa-chip" href="cases/north-west-parts.html">North West Parts</a>
+          </div>
+        </article>
+
+        <article class="pa-card spotlight-box" data-reveal>
+          <div class="pa-num">05 · Коммуникации</div>
+          <h3 class="pa-title">Единое окно и голосовой захват</h3>
+          <p class="pa-body">Заявки с сайта, из мессенджеров, соцсетей, 10+&nbsp;аккаунтов Авито и телефонных звонков приходят в единый сценарий. Ни одно ночное сообщение не теряется и не ждёт утра.</p>
+          <div class="pa-chips">
+            <a class="pa-chip" href="cases/cosmetology.html">Сеть клиник косметологии</a>
+            <a class="pa-chip" href="cases/help-me.html">Help Me</a>
+            <a class="pa-chip" href="cases/investments.html">Инвестиции России</a>
+            <a class="pa-chip" href="cases/federal-provider.html">Федеральный провайдер</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-section" data-reveal>
+    <div class="wrap">
+      <div class="final-card spotlight-box on-dark">
+        <div>
+          <h2>Не уверены, что вашу задачу стоит автоматизировать?</h2>
+          <p>Сорок минут живого разговора со мной, без менеджеров. Разберём ваш процесс, поймём, где уходит время и теряются заявки, и честно решим, даст ли система ощутимый сдвиг в деньгах, скорости или ошибках. Разговор бесплатный.</p>
+        </div>
+        <div class="final-action">
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Написать в Telegram (@SergChina)</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Забрать разбор · 0 ₽</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+          <span class="final-note mono">До 5 бесплатных разборов в месяц · отвечаю лично</span>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="product-card">
-      <div class="pc-num">03</div>
-      <div class="pc-title">Закупки и складская автоматизация</div>
-      <div class="pc-body">Остатки сходятся на ходу, деталь сверяется с машиной по VIN, 19&nbsp;000&nbsp;SKU живут без пересортицы. Зарплату упаковщика система считает в реальном времени, а счета клиентам фулфилмента выставляет сама.</div>
-      <div class="pc-proof">
-        <div class="pc-proof-label">Реализовано в</div>
-        <div class="pc-chips">
-          <a class="pc-chip" href="cases/mpshine.html">MPShine&nbsp;· флагман</a>
-          <a class="pc-chip" href="cases/north-west-parts.html">North West Parts</a>
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
         </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
       </div>
-    </div>
 
-    <div class="product-card">
-      <div class="pc-num">04</div>
-      <div class="pc-title">ОКК&nbsp;— контроль качества операций</div>
-      <div class="pc-body">Жёсткая стенка превращается в детектор: ушли в минус&nbsp;— менеджер знает об этом в ту же минуту. Приписки, недостачи и нарушение товарного соседства видно сразу, а не на сверке через неделю.</div>
-      <div class="pc-proof">
-        <div class="pc-proof-label">Реализовано в</div>
-        <div class="pc-chips">
-          <a class="pc-chip" href="cases/mpshine.html">MPShine&nbsp;· флагман</a>
-          <a class="pc-chip" href="cases/north-west-parts.html">North West Parts</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="product-card">
-      <div class="pc-num">05</div>
-      <div class="pc-title">Переписки и коммуникации</div>
-      <div class="pc-body">Заявка приходит с сайта, из любого мессенджера, почтой или звонком&nbsp;— отвечает один и тот же бот, сразу и в любое время. Шесть каналов сходятся в одно окно, а голосовой дозвонщик звучит как человек.</div>
-      <div class="pc-proof">
-        <div class="pc-proof-label">Реализовано в</div>
-        <div class="pc-chips">
-          <a class="pc-chip" href="cases/help-me.html">Help Me</a>
-          <a class="pc-chip" href="cases/investments.html">Инвестиции России</a>
-          <a class="pc-chip" href="cases/federal-provider.html">Федеральный провайдер</a>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="products-cta">
-    <div>
-      <h2>Не уверены, что вашу задачу стоит автоматизировать?</h2>
-      <p>Сорок минут разговора, и станет ясно. Посчитаем вслух, сколько вы теряете на этом сейчас и за какой срок система себя отработает. Разговор бесплатный, расчёт остаётся у вас.</p>
-    </div>
-    <div class="cta-right">
-      <a href="about.html#contacts" class="btn-primary">Связаться</a>
-    </div>
-  </div>
-</section>
-
-<!-- ====== FOOTER ====== -->
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="products.html">Продукты</a></li>
-          <li><a href="cases.html">Кейсы</a></li>
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="cases.html">Кейсы (15)</a></li>
+          <li><a href="products.html">Продукты (5)</a></li>
           <li><a href="about.html">О себе</a></li>
-          <li><a href="about.html#contacts">Контакты</a></li>
+          <li><a href="lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="#products" data-open-product="rhythm">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр скриншота в полном размере">
+  <div class="lightbox-inner">
+    <img id="lb-img" src="" alt="" />
+    <div class="lightbox-bar">
+      <span id="lb-cap"></span>
+      <button type="button" class="lightbox-close" id="lb-close">Закрыть (Esc)</button>
+    </div>
+  </div>
+</div>
 
-<script src="motion.js?v=11" defer></script>
 </body>
 </html>

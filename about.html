@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>О себе · Методист, который пришёл в ИИ через педагогику · Sparrow</title>
-<meta name="description" content="Десять лет в обучении: Орлёнок, Сириус, Skillbox. С 2023 в ИИ: 50+ внедрений руками, потом собрал из них продукт — OpenCowork. Принципы, история и контакты." />
+<meta name="description" content="Десять лет в обучении: Орлёнок, Сириус, Skillbox. Пять лет своего бизнеса на маркетплейсах. С 2023 в ИИ: 50+ внедрений, 15 кейсов и пять своих продуктов в продакшене." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
 <meta property="og:site_name" content="Sparrow" />
 <meta property="og:title" content="О себе · Методист, который пришёл в ИИ через педагогику · Sparrow" />
-<meta property="og:description" content="Десять лет в обучении: Орлёнок, Сириус, Skillbox. С 2023 в ИИ: 50+ внедрений руками, потом собрал из них продукт — OpenCowork. Принципы, история и контакты." />
+<meta property="og:description" content="Десять лет в обучении, пять лет своего бизнеса на маркетплейсах, 50+ внедрений и пять своих продуктов в продакшене." />
 <meta property="og:url" content="https://sparrow-ai.tech/about.html" />
 <meta property="og:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 <meta property="og:image:alt" content="Воробей · знак Sparrow" />
@@ -20,231 +20,361 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="О себе · Методист, который пришёл в ИИ через педагогику · Sparrow" />
-<meta name="twitter:description" content="Десять лет в обучении: Орлёнок, Сириус, Skillbox. С 2023 в ИИ: 50+ внедрений руками, потом собрал из них продукт — OpenCowork. Принципы, история и контакты." />
+<meta name="twitter:description" content="Десять лет в обучении, 50+ внедрений и пять своих продуктов в продакшене." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/about.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="motion.css?v=11" />
-<link rel="stylesheet" href="motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=20" />
+<script src="motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<!-- ====== NAVBAR ====== -->
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="index.html">
       <img class="brand-mark" src="assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="cases.html"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="about.html" class="active"><span class="nav-num mono">03</span>О себе</a>
-      <a href="about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="cases.html">Кейсы</a>
+      <a href="products.html">Продукты</a>
+      <a href="index.html#formats">Услуги и цены</a>
+      <a href="about.html" class="is-active" aria-current="page">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<!-- ====== HERO ====== -->
-<section class="container about-hero" data-screen-label="01 Hero">
-  <div class="about-hero-grid">
-    <div class="about-hero-text">
-      <div class="eyebrow">О себе</div>
-      <h1 class="display">ИИ&nbsp;— не магия<br>и не угроза.<br>Это инструмент,<br>который кто-то должен правильно настроить.</h1>
-      <p class="sub">Меня зовут Сергей Воробьев, я делаю ИИ-инструменты для российского бизнеса. Здесь рассказываю, во что я верю, как попал в эту работу и что у&nbsp;меня сейчас на руках.</p>
+<main id="top">
+
+  <!-- HERO SPREAD -->
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid-about" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid-about)" />
+      </svg>
     </div>
-    <figure class="about-portrait">
-      <img src="assets/sergey-portrait.jpg" alt="Сергей Воробьев" />
-      <figcaption class="mono">Сергей Воробьев</figcaption>
-    </figure>
-  </div>
-</section>
 
-<!-- ====== КТО Я ====== -->
-<section class="container about-section" data-screen-label="02 Who">
-  <div class="label">Кто я</div>
-  <h2>Перевожу с языка потерянных денег на язык работающей системы.</h2>
-  <div class="about-body">
-    <p>С&nbsp;2023&nbsp;года я собираю ИИ-системы, которые приносят бизнесу деньги: больше пятидесяти проектов, от голосового ассистента для общепита до операционной системы фулфилмент-склада.</p>
-    <p>Предприниматель говорит про маржу, простой кадра и потерянные сделки. Технология отвечает моделями, агентами и интеграциями. Эти два языка почти не пересекаются, и я держу оба: слушаю, где у вас утекают деньги, и собираю под это конкретное решение. Мини&#8209;MBA и десять лет в обучении дают общий язык с управленцем&nbsp;— про процессы, роли и деньги говорим без переводчика.</p>
-    <p>Основная работа&nbsp;— собирать системы руками под конкретный бизнес; полсотни таких за три года. Параллельно веду три своих продукта: OpenCowork, Micmiky и Ozon-юнит. Держу их не для витрины: на них я проверяю то, что потом ставлю клиентам.</p>
-  </div>
-</section>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">О себе</span>
+      </nav>
 
-<!-- ====== КАК ПРИШЁЛ ====== -->
-<section class="container about-section" data-screen-label="03 Origin">
-  <div class="label">Как я оказался в ИИ</div>
-  <h2>Через педагогику, а не через код.</h2>
-  <div class="about-body">
-    <p>В начале 2023&nbsp;года меня позвали в <strong>Skillbox</strong> методистом&nbsp;— писать логику курса по ИИ. До этого я десять лет учил людей: вожатый, методист в Орлёнке и Сириусе, преподаватель в Китае, разработчик образовательных программ.</p>
-    <p>На этом проекте я обнаружил странную вещь. Проектирование ИИ-агента и проектирование обучающей программы&nbsp;— одна и та же работа. Чтобы агент работал хорошо, ему нужно объяснить контекст так же, как объясняешь его новому сотруднику: какая роль, какие правила, какие ограничения, какие сценарии, как реагировать на нештатное.</p>
-    <p>Я зашёл в ИИ с той стороны, с которой в него обычно не заходят: со стороны <strong>умения объяснять, выстраивать логику и проектировать поведение</strong>. Тот человек, который тогда позвал меня в Skillbox, через год сам ушёл строить ИИ-направление. Я пошёл по той же дороге, но с другой стороны.</p>
-  </div>
-  <div class="callout">Сейчас я считаю, что <strong>методист&nbsp;— самая удачная исходная позиция для работы с ИИ</strong>. Технологии меняются каждые шесть месяцев, а навык объяснять и проектировать остаётся.</div>
-</section>
+      <div class="about-hero-spread">
+        <div class="team-portrait-card spotlight-box on-dark" data-reveal>
+          <div class="team-portrait-media">
+            <img src="assets/about-photo11.jpg" alt="Сергей Воробьев, основатель Sparrow" />
+          </div>
+        </div>
 
-<!-- ====== ПРИНЦИПЫ ====== -->
-<section class="container about-section" data-screen-label="04 Principles">
-  <div class="label">Во что я верю</div>
-  <h2>Четыре принципа, по которым я работаю.</h2>
-  <div class="sub">Каждое из этих правил я вывел на конкретном проекте, и три из четырёх&nbsp;— дорогой ценой. С них начинается любой следующий.</div>
+        <div class="team-content-card spotlight-box" data-reveal>
+          <div>
+            <div class="page-eyebrow">О себе и команде</div>
+            <h1 class="page-title" style="font-size:clamp(30px, 3.6vw, 48px);">ИИ: не магия и не угроза. Это инструмент, который нужно правильно настроить.</h1>
+            <p class="page-sub" style="margin-top:14px;">Меня зовут Сергей Воробьев, я делаю собственный софт и ИИ-системы для российского бизнеса. Здесь рассказываю, во что я верю, как попал в эту работу и что у меня сейчас на руках.</p>
+          </div>
 
-  <div class="principles">
-    <div class="principle">
-      <div class="num-label">01</div>
-      <h3>ИИ должен зарабатывать клиенту больше, чем стоит.</h3>
-      <p>У меня был кейс, где мы технически решили задачу автоматической проверки экологических отчётов. Технология работала. Но при честном подсчёте оказалось, что содержать двух специалистов руками в моменте дешевле, чем обслуживать систему. Бизнес отказался, и был прав. С тех пор я считаю экономику до того, как пишу код.</p>
-      <aside class="sidenote">В честный подсчёт входят инфраструктура, API-вызовы, мониторинг, дежурство инженера, перетренировка моделей. На эту строку в оценках чаще всего и не смотрят.</aside>
-    </div>
-    <div class="principle">
-      <div class="num-label">02</div>
-      <h3>Лучше увидеть отклонение, чем запретить работу.</h3>
-      <p>На складе можно поставить жёсткую защиту: нельзя списать больше, чем есть на остатке. На практике это сразу ломается: поставщик прислал 515&nbsp;шт вместо 500, и упаковщик честно работает с фактом. Лучше уйти в минус, но мгновенно уведомить менеджера. Жёсткая стенка превращается в детектор. Так я делаю везде: пусть система сначала покажет проблему живому человеку.</p>
-    </div>
-    <div class="principle">
-      <div class="num-label">03</div>
-      <h3>Один продукт внутри часто оказывается тремя.</h3>
-      <p>На крупных проектах одна система обслуживает три-четыре роли, и у каждой свой язык. Упаковщику нужна понятная работа и видимый заработок. Менеджеру&nbsp;— операции на виду и сигнал об аномалии. Владельцу&nbsp;— биллинг и масштаб. Универсальный интерфейс для всех проигрывает каждому из них, поэтому я делаю разные экраны поверх одного доменного ядра.</p>
-    </div>
-    <div class="principle">
-      <div class="num-label">04</div>
-      <h3>Проверять инфраструктуру до того, как обещать результат.</h3>
-      <p>У меня был проект, где мы спроектировали голосовую систему для торговой сети. Технология, деньги и команда были на месте, а специализированного железа для нужного масштаба в стране не нашлось, и проект остановился. С тех пор в каждой оценке у меня есть отдельная строка: «риск инфраструктуры». Вопрос не только в том, умеем ли мы это сделать, но и в том, существует ли в природе то, на что мы рассчитываем.</p>
-    </div>
-  </div>
-</section>
+          <div class="team-facts">
+            <div>
+              <div class="tf-val mono">10&nbsp;лет</div>
+              <div class="tf-lbl">в методологии и обучении</div>
+            </div>
+            <div>
+              <div class="tf-val mono">5&nbsp;лет</div>
+              <div class="tf-lbl">своего бизнеса на МП</div>
+            </div>
+            <div>
+              <div class="tf-val mono">5&nbsp;продуктов</div>
+              <div class="tf-lbl">работают в продакшене</div>
+            </div>
+          </div>
 
-<!-- ====== ЧТО У МЕНЯ СЕЙЧАС ====== -->
-<section class="container about-section" data-screen-label="05 Now" id="products">
-  <div class="label">Что у меня сейчас</div>
-  <h2>Разработка под задачу и три своих продукта.</h2>
-
-  <div class="directions">
-    <a class="direction" href="cases/opencowork.html">
-      <div class="d-lbl">Флагман своих продуктов&nbsp;· сооснователь</div>
-      <div class="d-title">OpenCowork</div>
-      <div class="d-sub">AI-сотрудник для многошаговых задач. Ставите задачу&nbsp;— агент собирает контекст, делает работу и возвращает результат команде на проверку. Тендеры, документы, сверки, отчёты. Делаю его вместе с партнёром.</div>
-      <div class="d-link">Разбор продукта</div>
-    </a>
-    <a class="direction" href="cases/micmiky.html">
-      <div class="d-lbl">Свой продукт</div>
-      <div class="d-title">Micmiky</div>
-      <div class="d-sub">Пишет встречу без бота в звонке, после отдаёт задачи, резюме и черновик КП. В продакшене: десктоп под Windows и macOS, платные тарифы, девять интеграций.</div>
-      <div class="d-link">micmiky.ru <span class="arr">↗</span></div>
-    </a>
-    <a class="direction" href="cases.html">
-      <div class="d-lbl">Основная работа</div>
-      <div class="d-title">50+ внедрений руками</div>
-      <div class="d-sub">Проекты в e-commerce, производстве, финтехе и юридических услугах: больше пятидесяти за три года, из них двенадцать самых показательных разобраны здесь с цифрами. Придумываю и собираю сам; на технически тяжёлых участках подключается ведущий разработчик, поддержку держит второй.</div>
-      <div class="d-link">Открыть кейсы</div>
-    </a>
-    <a class="direction" href="cases/ozon-unit.html">
-      <div class="d-lbl">Свой продукт</div>
-      <div class="d-title">Ozon-юнит</div>
-      <div class="d-sub">Считает юнит-экономику селлера на маркетплейсе: показывает маржу с учётом 15+&nbsp;статей расходов. Работает в продакшене и приносит деньги без моего участия.</div>
-      <div class="d-link">ozon-calculator.ru <span class="arr">↗</span></div>
-    </a>
-  </div>
-</section>
-
-<!-- ====== ОТКУДА Я ====== -->
-<section class="container about-section" data-screen-label="06 Places" style="padding-top: 120px;">
-  <div class="label">Откуда я</div>
-  <h2>Три места, которые меня сформировали.</h2>
-
-  <div class="places">
-    <div class="place">
-      <h3>Крым, 2015.</h3>
-      <p>Привёз первую делегацию русских детей в Крым под Департаментом культуры Москвы и Московской области. Был руководителем организационной группы: власть в регионе менялась, базы не было, инфраструктуры тоже, стабильного руководства тем более. Координировал вожатых, художников, звуковиков и всю бытовую логистику, чтобы детям было комфортно, несмотря на хаос вокруг. Там я научился <strong>собирать работающий процесс из ничего</strong>. В моих ИИ-проектах этот навык работает не меньше педагогического.</p>
-    </div>
-    <div class="place">
-      <h3>Китай.</h3>
-      <p>Восемь лет жил и работал в Китае. Преподавал, потом строил бизнес на маркетплейсах. Главный урок Китая: <strong>системы важнее людей</strong>. Когда границы закрываются, поставки рвутся, локдауны опечатывают подъезды металлом, выживают те, у кого процессы выстроены так, что не зависят от настроения одного человека. Я перенёс эту логику в работу с ИИ.</p>
-    </div>
-    <div class="place">
-      <h3>Потеря груза на 25&nbsp;миллионов.</h3>
-      <p>Однажды я потерял груз стоимостью 25&nbsp;миллионов рублей. Это были мой бизнес, мои деньги и мой кризис. После этого я перестроил процессы так, чтобы важное жило в системе, доступной каждому, кто за это отвечает. Отсюда моя мотивация к автоматизации: я уже знаю, что бывает, когда её нет.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ====== КОНТАКТЫ ====== -->
-<section class="container about-section" data-screen-label="07 Contacts" id="contacts" style="padding-bottom: 80px;">
-  <div class="label">Контакты</div>
-  <h2>Если есть проект&nbsp;— пишите.</h2>
-  <div class="sub">Я отвечаю каждому, кто пишет лично, и отвечаю сам, без менеджера. Это занимает время, поэтому ответ не всегда мгновенный, но он будет.</div>
-
-  <div class="contacts-list">
-    <div class="row">
-      <div class="k">Telegram</div>
-      <a class="v" href="https://t.me/SergChina">@SergChina</a>
-    </div>
-    <div class="row">
-      <div class="k">Сайт</div>
-      <a class="v" href="index.html">sparrow-ai.tech</a>
-    </div>
-  </div>
-</section>
-
-<!-- ====== FOOTER ====== -->
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
+          <div class="roster-list">
+            <div class="roster-item">
+              <div class="ri-name">Сергей Воробьев · архитектор</div>
+              <div class="ri-desc">Лично вовлечён в каждый проект: процесс, экраны, запуск и связь в Telegram.</div>
+            </div>
+            <div class="roster-item">
+              <div class="ri-name">Ведущий инженер · финтех</div>
+              <div class="ri-desc">Опыт Т-Банка: сложные интеграции, нагрузка и нестандартная математика.</div>
+            </div>
+            <div class="roster-item">
+              <div class="ri-name">Инженер · продакшен</div>
+              <div class="ri-desc">Собирает рабочие контуры, держит стабильность в бою и ведёт развитие.</div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="products.html">Продукты</a></li>
-          <li><a href="cases.html">Кейсы</a></li>
+    </div>
+  </section>
+
+  <!-- КТО Я -->
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="cs-label">Кто я</div>
+      <h2 class="cs-title">Перевожу с языка потерянных денег на язык работающей системы.</h2>
+      <div class="prose" data-reveal>
+        <p>С 2023&nbsp;года я собираю ИИ-системы и внутренний софт, которые приносят бизнесу результат: больше пятидесяти проектов, от голосового ассистента для общепита до операционной системы фулфилмент-склада.</p>
+        <p>Предприниматель говорит про маржу, простой кадра и потерянные сделки. Технология отвечает моделями, агентами и интеграциями. Эти два языка почти не пересекаются, и я держу оба: слушаю, где у вас утекают деньги, и собираю под это конкретное решение. Мини-MBA и десять лет в обучении дают общий язык с управленцем: про процессы, роли и деньги говорим без переводчика.</p>
+        <p>Основная работа: собирать системы руками под конкретный бизнес; полсотни таких за три года, и пятнадцать из них разобраны публично на сайте. Параллельно веду пять своих продуктов в продакшене: <strong>Ozon-юнит</strong>, <strong>LLMTOKENAPI</strong>, <strong>Ритм</strong>, <strong>OpenCowork</strong> и <strong>Micmiky</strong>. Держу их не для витрины: на них я проверяю то, что потом ставлю клиентам.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАК Я ОКАЗАЛСЯ В ИИ -->
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Как я оказался в ИИ</div>
+      <h2 class="cs-title">Через педагогику, а не через код.</h2>
+      <div class="prose" data-reveal>
+        <p>В начале 2023&nbsp;года меня позвали в <strong>Skillbox</strong> методистом, писать логику курса по ИИ. До этого я десять лет учил людей: вожатый, методист в Орлёнке и Сириусе, преподаватель в Китае, разработчик образовательных программ.</p>
+        <p>На этом проекте я обнаружил странную вещь. Проектирование ИИ-агента и проектирование обучающей программы: одна и та же работа. Чтобы агент работал хорошо, ему нужно объяснить контекст так же, как объясняешь его новому сотруднику: какая роль, какие правила, какие ограничения, какие сценарии, как реагировать на нештатное.</p>
+        <p>Я зашёл в ИИ с той стороны, с которой в него обычно не заходят: со стороны <strong>умения объяснять, выстраивать логику и проектировать поведение</strong>. Тот человек, который тогда позвал меня в Skillbox, через год сам ушёл строить ИИ-направление. Я пошёл по той же дороге, но с другой стороны.</p>
+      </div>
+
+      <div class="callout-panel on-dark spotlight-box" style="margin-top:24px;" data-reveal>
+        <div class="cs-label" style="color:var(--lime); margin-bottom:2px;">Вывод</div>
+        <p style="font-size:17px; color:var(--white); max-width:66ch;">Сейчас я считаю, что <strong>методист: самая удачная исходная позиция для работы с ИИ</strong>. Технологии меняются каждые шесть месяцев, а навык объяснять и проектировать остаётся.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЧЕТЫРЕ ПРИНЦИПА -->
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Во что я верю</div>
+      <h2 class="cs-title">Четыре принципа, по которым я работаю.</h2>
+      <p class="cs-sub">Каждое из этих правил я вывел на конкретном проекте, и три из четырёх: дорогой ценой. С них начинается любой следующий.</p>
+
+      <div class="principles-grid">
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">01</div>
+          <h3>ИИ должен зарабатывать клиенту больше, чем стоит.</h3>
+          <p>У меня был кейс, где мы технически решили задачу автоматической проверки экологических отчётов. Технология работала. Но при честном подсчёте оказалось, что содержать двух специалистов руками в моменте дешевле, чем обслуживать систему. Бизнес отказался, и был прав. С тех пор я считаю затраты и поддержку до того, как пишу код.</p>
+          <p style="margin-top:auto; padding-top:10px; border-top:1px solid var(--line); font-size:13px;">В честный подсчёт входят инфраструктура, API-вызовы, мониторинг, дежурство инженера, обновление логики. На эту строку в оценках чаще всего и не смотрят.</p>
+        </article>
+
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">02</div>
+          <h3>Лучше увидеть отклонение, чем запретить работу.</h3>
+          <p>На складе можно поставить жёсткую защиту: нельзя списать больше, чем есть на остатке. На практике это сразу ломается: поставщик прислал 515&nbsp;шт вместо 500, и упаковщик честно работает с фактом. Лучше уйти в минус, но мгновенно уведомить менеджера. Жёсткая стенка превращается в детектор. Так я делаю везде: пусть система сначала покажет проблему живому человеку.</p>
+        </article>
+
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">03</div>
+          <h3>Один продукт внутри часто оказывается тремя.</h3>
+          <p>На крупных проектах одна система обслуживает три-четыре роли, и у каждой свой язык. Упаковщику нужна понятная работа и видимый заработок. Менеджеру: операции на виду и сигнал об аномалии. Владельцу: биллинг и масштаб. Универсальный интерфейс для всех проигрывает каждому из них, поэтому я делаю разные экраны поверх одного доменного ядра.</p>
+        </article>
+
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">04</div>
+          <h3>Проверять инфраструктуру до того, как обещать результат.</h3>
+          <p>У меня был проект, где мы спроектировали голосовую систему для торговой сети. Технология, деньги и команда были на месте, а специализированного железа для нужного масштаба в стране не нашлось, и проект остановился. С тех пор в каждой оценке у меня есть отдельная строка: «риск инфраструктуры». Вопрос не только в том, умеем ли мы это сделать, но и в том, существует ли в природе то, на что мы рассчитываем.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЧТО У МЕНЯ СЕЙЧАС -->
+  <section class="case-section" id="products">
+    <div class="wrap">
+      <div class="cs-label">Что у меня сейчас</div>
+      <h2 class="cs-title">Разработка под задачу и пять своих продуктов.</h2>
+      <p class="cs-sub">Придумываю и собираю системы сам; на технически тяжёлых участках подключается ведущий разработчик с опытом Т-Банка, продакшен и развитие держит второй инженер.</p>
+
+      <div class="sol-grid">
+        <a class="sol-card spotlight-box" href="cases/ozon-unit.html" data-reveal>
+          <div class="sc-num">Свой продукт · Селлерам</div>
+          <h3>Ozon-юнит</h3>
+          <p>Считает юнит-экономику селлера на маркетплейсе: показывает реальную маржу с учётом 18&nbsp;статей расходов и FIFO. 15&nbsp;111&nbsp;расчётов, 186&nbsp;селлеров в проде.</p>
+          <span class="text-link" style="margin-top:auto;">Разбор продукта</span>
+        </a>
+
+        <a class="sol-card spotlight-box" href="products.html?product=llm#products" data-reveal>
+          <div class="sc-num">Свой продукт · Инфраструктура</div>
+          <h3>LLMTOKENAPI</h3>
+          <p>Собственный API-контур для AI-агентов и приложений: DeepSeek, GLM, MiniMax и Kimi по подписке. 47,2&nbsp;млрд токенов проведено, доступность 99,44%.</p>
+          <span class="text-link" style="margin-top:auto;">Смотреть в продуктах</span>
+        </a>
+
+        <a class="sol-card spotlight-box" href="products.html?product=rhythm#products" data-reveal>
+          <div class="sc-num">Свой продукт · Директ</div>
+          <h3>Ритм</h3>
+          <p>Автономный ИИ-менеджер Яндекс Директа: режет мусорный трафик через Радар ЕПК, следит за целями Метрики и снижает стоимость заявки.</p>
+          <span class="text-link" style="margin-top:auto;">Как работает Ритм</span>
+        </a>
+
+        <a class="sol-card spotlight-box" href="cases/opencowork.html" data-reveal>
+          <div class="sc-num">Свой продукт · Сооснователь</div>
+          <h3>OpenCowork</h3>
+          <p>AI-сотрудник для многошаговых задач и юридической работы: договоры, претензии, хронология дел, 8&nbsp;сценариев и 7&nbsp;подключённых сервисов.</p>
+          <span class="text-link" style="margin-top:auto;">Разбор продукта</span>
+        </a>
+
+        <a class="sol-card spotlight-box" href="cases/micmiky.html" data-reveal>
+          <div class="sc-num">Свой продукт · Встречи</div>
+          <h3>Micmiky</h3>
+          <p>Десктоп-блокнот под Windows и macOS: пишет звонок без бота, собирает решения, ставит задачи и готовит черновик КП. Поддержка MCP для Claude и Codex.</p>
+          <span class="text-link" style="margin-top:auto;">Разбор продукта</span>
+        </a>
+
+        <a class="sol-card spotlight-box" href="cases.html" data-reveal>
+          <div class="sc-num">Основная работа</div>
+          <h3>50+ внедрений руками</h3>
+          <p>Проекты в e-commerce, складах, клиниках, производстве, финтехе и телекоме за три года. Пятнадцать самых показательных разобраны в каталоге с цифрами.</p>
+          <span class="text-link" style="margin-top:auto;">Открыть 15 кейсов</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ТРИ МЕСТА -->
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Откуда я</div>
+      <h2 class="cs-title">Три места, которые меня сформировали.</h2>
+
+      <div class="places-grid" style="margin-top:24px;">
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">01</div>
+          <h3>Крым, 2015.</h3>
+          <p>Привёз первую делегацию русских детей в Крым под Департаментом культуры Москвы и Московской области. Был руководителем организационной группы: власть в регионе менялась, базы не было, инфраструктуры тоже, стабильного руководства тем более. Координировал вожатых, художников, звуковиков и всю бытовую логистику, чтобы детям было комфортно, несмотря на хаос вокруг. Там я научился <strong>собирать работающий процесс из ничего</strong>. В моих ИИ-проектах этот навык работает не меньше педагогического.</p>
+        </article>
+
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">02</div>
+          <h3>Китай.</h3>
+          <p>Восемь лет жил и работал в Китае. Преподавал, потом строил бизнес на маркетплейсах. Главный урок Китая: <strong>системы важнее людей</strong>. Когда границы закрываются, поставки рвутся, локдауны опечатывают подъезды металлом, выживают те, у кого процессы выстроены так, что не зависят от настроения одного человека. Я перенёс эту логику в работу с ИИ.</p>
+        </article>
+
+        <article class="sol-card spotlight-box" data-reveal>
+          <div class="sc-num">03</div>
+          <h3>Потеря груза на 25&nbsp;миллионов.</h3>
+          <p>Однажды я потерял груз стоимостью 25&nbsp;миллионов рублей. Это были мой бизнес, мои деньги и мой кризис. После этого я перестроил процессы так, чтобы важное жило в системе, доступной каждому, кто за это отвечает. Отсюда моя мотивация к автоматизации: я уже знаю, что бывает, когда её нет.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="case-section" id="contacts">
+    <div class="wrap" style="display:grid; gap:24px;">
+      <div>
+        <div class="cs-label">Контакты</div>
+        <h2 class="cs-title">Если есть проект, пишите лично.</h2>
+        <p class="cs-sub" style="margin-bottom:0;">Я отвечаю каждому, кто пишет лично, и отвечаю сам, без менеджеров. Это занимает время, поэтому ответ не всегда мгновенный, но он будет.</p>
+      </div>
+
+      <div class="contacts-card spotlight-box" data-reveal>
+        <div class="contact-row">
+          <span class="cr-label">Telegram (отвечаю сам)</span>
+          <a class="cr-val text-link" href="https://t.me/SergChina" target="_blank" rel="noopener">@SergChina</a>
+        </div>
+        <div class="contact-row">
+          <span class="cr-label">Сайт</span>
+          <a class="cr-val text-link" href="index.html">sparrow-ai.tech</a>
+        </div>
+        <div class="contact-row">
+          <span class="cr-label">Юрлицо для договоров и счетов</span>
+          <span class="cr-val mono">SVORG</span>
+        </div>
+      </div>
+
+      <div class="final-card spotlight-box on-dark" data-reveal>
+        <div>
+          <h2>Обсудим ваш процесс на разборе 40&nbsp;минут.</h2>
+          <p>Посмотрим, где бизнес упирается в ручную работу или теряет заявки, и честно оценим возможный сдвиг в деньгах, скорости и ошибках.</p>
+        </div>
+        <div class="final-action">
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Написать в Telegram (@SergChina)</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Забрать разбор · 0 ₽</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+          <span class="final-note mono">До 5 бесплатных разборов в месяц · 0 ₽</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="cases.html">Кейсы (15)</a></li>
+          <li><a href="products.html">Продукты (5)</a></li>
           <li><a href="about.html">О себе</a></li>
-          <li><a href="about.html#contacts">Контакты</a></li>
+          <li><a href="lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-
-<script src="motion.js?v=11" defer></script>
 </body>
 </html>

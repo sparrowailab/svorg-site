@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>WowМебель · Sparrow</title>
 <meta name="description" content="От одного замерщика до пяти за три месяца. Кейс ИИ в производстве мебели на заказ. +100% прибыли за квартал." />
 <meta name="author" content="Сергей Воробьев" />
+
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ru_RU" />
@@ -23,164 +23,306 @@
 <meta name="twitter:description" content="От одного замерщика до пяти за три месяца. Кейс ИИ в производстве мебели на заказ. +100% прибыли за квартал." />
 <meta name="twitter:image" content="https://sparrow-ai.tech/assets/sparrow-og.png" />
 
-<!-- Canonical -->
 <link rel="canonical" href="https://sparrow-ai.tech/cases/wowmebel.html" />
-
-<!-- Apple touch icon -->
 <link rel="apple-touch-icon" href="../assets/sparrow-icon.png" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../motion.css?v=11" />
-<link rel="stylesheet" href="../motion-scroll.css?v=11" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20" />
+<script src="../motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="../index.html">
       <img class="brand-mark" src="../assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="../products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="../cases.html" class="active"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="../about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="../about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="../cases.html" class="is-active">Кейсы</a>
+      <a href="../products.html">Продукты</a>
+      <a href="../index.html#formats">Услуги и цены</a>
+      <a href="../about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<div class="container">
-  <nav class="breadcrumbs">
-    <a href="../cases.html">Кейсы</a><span class="sep"><span class="arr">→</span></span><span>E-COMMERCE&nbsp;· ПРОИЗВОДСТВО</span>
-  </nav>
-</div>
+<main id="top">
 
-<section class="container case-hero" data-screen-label="Case · WowМебель">
-  <div class="cat"><span>E-COMMERCE</span><span class="dot">·</span><span>ПРОИЗВОДСТВО</span></div>
-  <h1 style="view-transition-name:case-wowmebel">WowМебель</h1>
-  <div class="sub">Производство корпусной мебели на заказ. Ночные заявки перестали лежать до утра, и за три месяца один замерщик превратился в пятерых.</div>
-  <div class="case-meta"><span>2024</span><span class="dot">·</span><span>3&nbsp;месяца внедрения</span><span class="dot">·</span><span>Архитектор и разработчик</span></div>
-  
-</section>
-
-<section class="container">
-  <div class="metrics-grid">
-    <div class="metric-card ochre"><div class="num mono">+100%</div><div class="lbl">Прибыль за квартал</div></div><div class="metric-card"><div class="num mono">+333%</div><div class="lbl">Обработано лидов&nbsp;· 120 → 520</div></div><div class="metric-card"><div class="num mono">30&nbsp;сек</div><div class="lbl">Время ответа</div></div><div class="metric-card"><div class="num mono">+242%</div><div class="lbl">Конверсия в замер</div></div>
-  </div>
-</section>
-
-<section class="container section">
-  <div class="label">Проблема</div>
-  <h2>Проигрывали конкурентам каждую ночь.</h2>
-  <ul class="pain-list"><li>Ночью и в выходные заявки висели 8&#8288;–&#8288;10&nbsp;часов без ответа.</li><li>Менеджеры тратили 80% времени на однотипные вопросы.</li><li>Один замерщик в штате простаивал 40% времени.</li><li>Теряли 60% потенциальных клиентов конкурентам.</li></ul>
-</section>
-
-<section class="container section">
-    <div class="label">Решение</div>
-    <h2>Ассистент, который отвечает, пока все спят.</h2>
-    <div class="solution-grid"><div class="sol-card"><div class="t">Мгновенный перехват</div><div class="d">Ответ за 30&nbsp;секунд, пока конкуренты спят.</div></div><div class="sol-card"><div class="t">Квалификация</div><div class="d">Выясняет потребность, консультирует по материалам, называет цены.</div></div><div class="sol-card"><div class="t">Автозапись</div><div class="d">Видит календари всех замерщиков, бронирует встречу автоматически.</div></div></div>
-  </section>
-
-<section class="container section">
-  <div class="label">Технологии</div>
-  <div class="tech-row"><span class="tech">GPT-4</span><span class="tech">Bitrix24 CRM</span><span class="tech">Google Calendar</span></div>
-</section>
-
-<section class="container section">
-  <div class="label">Результаты</div>
-  <h2>До и после</h2>
-  <table class="compare">
-    <thead><tr><th>Показатель</th><th>До</th><th>После</th><th>Изменение</th></tr></thead>
-    <tbody>
-      <tr><td>Месячная прибыль</td><td class="num">850&nbsp;000&nbsp;₽</td><td class="num">1&nbsp;700&nbsp;000&nbsp;₽</td><td>+100%</td></tr><tr><td>Обработано лидов</td><td class="num">120/&#8288;мес</td><td class="num">520/&#8288;мес</td><td>+333%</td></tr><tr><td>Конверсия в замер</td><td class="num">12%</td><td class="num">41%</td><td>+242%</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section class="container lesson">
-  <div class="label">Что я понял на этом проекте</div>
-  <p>Мы думали, что задача — научить нейросеть продавать. А задача была отнять у менеджеров рутину и оставить им только горячих. Ночной трафик, который все списывали в «низкокачественный», просто никто не обрабатывал.</p>
-</section>
-
-<section class="container period">
-  <div class="label">Период и формат работы</div>
-  <p>Проект сделан в&nbsp;2024&nbsp;году, внедрение заняло 3&nbsp;месяца с момента первой постановки задачи до выхода в продакшен.</p><p>Я работал как архитектор и основной разработчик: проектировал сценарии, собирал интеграции с Bitrix24 и Google Calendar, обучал модель на корпусе реальных переписок.</p>
-</section>
-
-<section class="container cta-row">
-  <div class="related">
-    <h3>Похожие кейсы</h3>
-    <div class="related-list">
-    <a class="related-card" href="north-west-parts.html">
-      <div class="rc-cat">E-commerce&nbsp;· Автозапчасти</div>
-      <div class="rc-title">North West Parts</div>
-      <div class="rc-sub">Идеальный склад на 19&nbsp;000&nbsp;SKU.</div>
-    </a>
-    <a class="related-card" href="werman.html">
-      <div class="rc-cat">Производство&nbsp;· B2B</div>
-      <div class="rc-title">Werman</div>
-      <div class="rc-sub">Продажа станков без техподдержки.</div>
-    </a></div>
-  </div>
-  <div class="contact-card">
-    <h3>У вас заявки тоже лежат до утра?</h3>
-    <p>Покажу, как собран этот ассистент и что в нём пришлось переделать после первого месяца. Если у вас поток другой, скажу сразу.</p>
-    <a href="../about.html#contacts" class="btn-primary">Связаться</a>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <img class="footer-mark" src="../assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="../products.html">Продукты</a></li>
-          <li><a href="../cases.html">Кейсы</a></li>
-          <li><a href="../about.html">О себе</a></li>
-          <li><a href="../about.html#contacts">Контакты</a></li>
-        </ul>
-      </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
-        </ul>
-      </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">/&nbsp;рабочий принцип</div>
+  <section class="page-hero">
+    <div class="hero-grid-bg" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="sparrow-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14, 14, 16, 0.055)" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#sparrow-grid)" />
+      </svg>
+    </div>
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a>
+        <span class="bc-sep">/</span>
+        <a href="../cases.html">Кейсы</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-curr">WowМебель</span>
+      </nav>
+      <div class="page-eyebrow">E-commerce · Производство</div>
+      <h1 class="page-title" style="view-transition-name:case-wowmebel">WowМебель</h1>
+      <p class="page-sub">Производство корпусной мебели на заказ. Ночные заявки перестали лежать до утра, и за три месяца один замерщик превратился в пятерых.</p>
+      <div class="case-meta-row">
+        <span class="sc-tag mono">2024</span>
+        <span class="sc-tag mono">3&nbsp;месяца внедрения</span>
+        <span class="sc-tag">Архитектор и разработчик</span>
       </div>
     </div>
+  </section>
+
+  <section class="case-section is-first">
+    <div class="wrap">
+      <div class="case-metrics-grid cols-4">
+        <div class="cm-card is-accent spotlight-box" data-reveal style="--d:0">
+          <div class="cm-val mono">+100%</div>
+          <div class="cm-lbl">Прибыль за квартал</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:1">
+          <div class="cm-val mono">+333%</div>
+          <div class="cm-lbl">Обработано лидов · 120 → 520</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:2">
+          <div class="cm-val mono">30&nbsp;сек</div>
+          <div class="cm-lbl">Время ответа</div>
+        </div>
+        <div class="cm-card spotlight-box" data-reveal style="--d:3">
+          <div class="cm-val mono">+242%</div>
+          <div class="cm-lbl">Конверсия в замер</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Проблема</div>
+      <h2 class="cs-title">Проигрывали конкурентам каждую ночь.</h2>
+      <div class="pain-list">
+        <div class="pain-item spotlight-box" data-reveal style="--d:0">
+          <div class="pi-num">01</div>
+          <div class="pi-title">Ночью и в выходные заявки висели 8&#8288;–&#8288;10&nbsp;часов без ответа.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:1">
+          <div class="pi-num">02</div>
+          <div class="pi-title">Менеджеры тратили 80% времени на однотипные вопросы.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:2">
+          <div class="pi-num">03</div>
+          <div class="pi-title">Один замерщик в штате простаивал 40% времени.</div>
+        </div>
+        <div class="pain-item spotlight-box" data-reveal style="--d:3">
+          <div class="pi-num">04</div>
+          <div class="pi-title">Теряли 60% потенциальных клиентов конкурентам.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Решение</div>
+      <h2 class="cs-title">Ассистент, который отвечает, пока все спят.</h2>
+      <div class="sol-grid">
+        <div class="sol-card spotlight-box" data-reveal style="--d:0">
+          <div class="sc-num">01</div>
+          <h3>Мгновенный перехват</h3>
+          <p>Ответ за 30&nbsp;секунд, пока конкуренты спят.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:1">
+          <div class="sc-num">02</div>
+          <h3>Квалификация</h3>
+          <p>Выясняет потребность, консультирует по материалам, называет цены.</p>
+        </div>
+        <div class="sol-card spotlight-box" data-reveal style="--d:2">
+          <div class="sc-num">03</div>
+          <h3>Автозапись</h3>
+          <p>Видит календари всех замерщиков, бронирует встречу автоматически.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:34px;">
+        <div class="cs-label">Технологии</div>
+        <div class="tech-row">
+          <span class="tech-pill">GPT-4</span>
+          <span class="tech-pill">Bitrix24 CRM</span>
+          <span class="tech-pill">Google Calendar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="cs-label">Результаты</div>
+      <h2 class="cs-title">До и после</h2>
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Показатель</th>
+              <th>До</th>
+              <th>После</th>
+              <th>Изменение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Месячная прибыль</td>
+              <td class="mono">850&nbsp;000&nbsp;₽</td>
+              <td class="mono is-after">1&nbsp;700&nbsp;000&nbsp;₽</td>
+              <td class="mono">+100%</td>
+            </tr>
+            <tr>
+              <td>Обработано лидов</td>
+              <td class="mono">120/&#8288;мес</td>
+              <td class="mono is-after">520/&#8288;мес</td>
+              <td class="mono">+333%</td>
+            </tr>
+            <tr>
+              <td>Конверсия в замер</td>
+              <td class="mono">12%</td>
+              <td class="mono is-after">41%</td>
+              <td class="mono">+242%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap" style="display:flex;flex-direction:column;gap:18px;">
+      <div class="reflection-card spotlight-box on-dark" data-reveal>
+        <div class="cs-label" style="color:var(--lime);">Что я понял на этом проекте</div>
+        <p>Мы думали, что нужно научить нейросеть продавать. А задача была отнять у менеджеров рутину и оставить им только горячих. Ночной трафик, который все списывали в «низкокачественный», просто никто не обрабатывал.</p>
+      </div>
+
+      <div class="period-card spotlight-box" data-reveal>
+        <div class="cs-label">Период и формат работы</div>
+        <div class="prose">
+          <p>Проект сделан в&nbsp;2024&nbsp;году, внедрение заняло 3&nbsp;месяца с момента первой постановки задачи до выхода в продакшен.</p>
+          <p>Я работал как архитектор и основной разработчик: проектировал сценарии, собирал интеграции с Bitrix24 и Google Calendar, обучал модель на корпусе реальных переписок.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="related-cta-grid">
+        <div>
+          <div class="cs-label">Похожие кейсы</div>
+          <div class="related-list">
+            <a class="related-item spotlight-box" href="north-west-parts.html">
+              <div>
+                <div class="ri-title">North West Parts</div>
+                <div class="ri-meta">E-commerce · Автозапчасти · Идеальный склад на 19&nbsp;000&nbsp;SKU</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+            <a class="related-item spotlight-box" href="werman.html">
+              <div>
+                <div class="ri-title">Werman</div>
+                <div class="ri-meta">Производство · B2B · Продажа станков без техподдержки</div>
+              </div>
+              <span class="ri-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-cta-card spotlight-box on-dark">
+          <div>
+            <h3>У вас заявки тоже лежат до утра?</h3>
+            <p>Покажу, как собран этот ассистент и что в нём пришлось переделать после первого месяца. Если у вас поток другой, скажу сразу.</p>
+          </div>
+          <a class="btn-fx btn-fx-lime" href="https://t.me/SergChina" target="_blank" rel="noopener" style="align-self:flex-start;">
+            <span class="btn-dot" aria-hidden="true"></span>
+            <span class="btn-label">Связаться</span>
+            <span class="btn-hover-copy" aria-hidden="true">
+              <span>Написать в Telegram</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="../assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
+      </div>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="../cases.html">Кейсы (15)</a></li>
+          <li><a href="../products.html">Продукты (5)</a></li>
+          <li><a href="../about.html">О себе</a></li>
+          <li><a href="../lessons.html">Разборы неудач</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="../products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
+      </div>
+    </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
-      
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="../motion.js?v=11" defer></script>
 </body>
 </html>

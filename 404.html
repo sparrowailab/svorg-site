@@ -3,145 +3,126 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<style>@view-transition{navigation:auto;}</style>
 <title>404 · Страница не найдена · Sparrow</title>
-<meta name="description" content="Страница не найдена. Возможно, ссылка устарела или вы перешли по неправильному адресу." />
+<meta name="description" content="Страница не найдена. Возможно, ссылка устарела или вы перешли по неверному адресу." />
 <meta name="robots" content="noindex" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="/assets/sparrow-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<style>
-  .err-wrap {
-    min-height: 80vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 80px 32px;
-  }
-  .err-inner { max-width: 540px; }
-  .err-code {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 14px;
-    color: var(--accent);
-    letter-spacing: 0.3em;
-    font-weight: 700;
-    margin-bottom: 24px;
-  }
-  .err-h {
-    font-size: 64px;
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    line-height: 1;
-    color: var(--ink);
-    margin-bottom: 24px;
-  }
-  .err-sub {
-    font-size: 18px;
-    color: var(--ink-soft);
-    line-height: 1.55;
-    margin-bottom: 40px;
-  }
-  .err-actions {
-    display: flex;
-    gap: 16px;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-  .err-mark {
-    margin: 0 auto 32px;
-    width: 96px;
-    height: auto;
-    opacity: 0.4;
-  }
-  @media (max-width: 700px) {
-    .err-h { font-size: 44px; }
-  }
-</style>
-<link rel="stylesheet" href="/motion.css?v=11" />
-<link rel="stylesheet" href="/motion-scroll.css?v=11" />
+<link rel="apple-touch-icon" href="/assets/sparrow-icon.png" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E0E10'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23C9F24E'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" href="/assets/fonts/faberge.woff2" as="font" type="font/woff2" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css?v=20" />
+<script src="/motion.js?v=20" defer></script>
 </head>
 <body>
-<div class="top-stripe"></div>
 
-<header class="nav">
-  <div class="container nav-inner">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="wrap header-inner">
     <a class="brand" href="/index.html">
       <img class="brand-mark" src="/assets/sparrow-mark-dark.svg" alt="" />
       <span class="brand-name">Sparrow</span>
     </a>
-    <nav class="nav-menu" id="site-menu" aria-label="Основное меню">
-      <a href="/products.html"><span class="nav-num mono">01</span>Продукты</a>
-      <a href="/cases.html"><span class="nav-num mono">02</span>Кейсы</a>
-      <a href="/about.html"><span class="nav-num mono">03</span>О себе</a>
-      <a href="/about.html#contacts"><span class="nav-num mono">04</span>Контакты</a>
-      <a class="btn-write" href="https://t.me/SergChina" target="_blank" rel="noopener">Написать</a>
+
+    <nav class="nav-menu" id="site-menu" aria-label="Основная навигация">
+      <a href="/cases.html">Кейсы</a>
+      <a href="/products.html">Продукты</a>
+      <a href="/index.html#formats">Услуги и цены</a>
+      <a href="/about.html">О себе</a>
     </nav>
-    <button class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+
+    <div class="header-right">
+      <a class="btn-fx btn-fx-dark header-cta" href="https://t.me/SergChina" target="_blank" rel="noopener" aria-label="Написать Сергею в Telegram">
+        <span class="btn-dot" aria-hidden="true"></span>
+        <span class="btn-label">Написать<span class="cta-long"> в Telegram</span></span>
+        <span class="btn-hover-copy" aria-hidden="true">
+          <span>@SergChina</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <button class="hamb" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main class="err-wrap">
-  <div class="err-inner">
-    <img class="err-mark" src="/assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="err-code">ERROR&nbsp;· 404</div>
-    <h1 class="err-h">Такой страницы нет.</h1>
-    <p class="err-sub">Либо я переехал и не оставил табличку, либо в адресе лишний символ. Загляните в кейсы&nbsp;— там двенадцать разборов с цифрами, и это самое полезное, что тут есть.</p>
-    <div class="err-actions">
-      <a href="/cases.html" class="btn-primary-lg">Открыть кейсы</a>
-      <a href="/index.html" class="btn-secondary">На главную</a>
+<main class="err-stage">
+  <div class="wrap">
+    <div class="err-card spotlight-box" style="margin-inline:auto;" data-reveal>
+      <img src="/assets/sparrow-mark-dark.svg" alt="" width="44" aria-hidden="true" />
+      <div class="page-eyebrow">ERROR · 404</div>
+      <div class="err-code">404</div>
+      <h1 class="page-title">Такой страницы нет.</h1>
+      <p class="page-sub" style="margin-top:0;">Либо я переехал и не оставил табличку, либо в адресе лишний символ. Загляните в кейсы: там пятнадцать разборов с цифрами, и это самое полезное, что тут есть.</p>
+      <div class="page-actions" style="margin-top:8px;">
+        <a class="btn-fx btn-fx-lime" href="/cases.html">
+          <span class="btn-dot" aria-hidden="true"></span>
+          <span class="btn-label">Открыть 15 кейсов</span>
+          <span class="btn-hover-copy" aria-hidden="true">
+            <span>Перейти в каталог</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+        <a class="btn-fx btn-fx-outline" href="/index.html">
+          <span class="btn-dot" aria-hidden="true"></span>
+          <span class="btn-label">На главную</span>
+          <span class="btn-hover-copy" aria-hidden="true">
+            <span>sparrow-ai.tech</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
     </div>
   </div>
 </main>
 
-<!-- ====== FOOTER ====== -->
-<footer class="footer" data-screen-label="06 Footer">
-  <div class="container">
-    <img class="footer-mark" src="/assets/sparrow-mark-dark.svg" alt="" aria-hidden="true" />
-    <div class="footer-grid-rich">
-      <div class="fr-col">
-        <div class="fr-name">Sparrow</div>
-        <div class="fr-tag">ИИ-решения для российского бизнеса</div>
-        <div class="fr-tag-mono mono">С&nbsp;2023&nbsp;· 50+ внедрений&nbsp;· 3&nbsp;продукта + внедрения</div>
+<!-- UNIFIED FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="/assets/sparrow-mark-dark.svg" alt="" />
+          <span>Sparrow</span>
+        </div>
+        <p class="f-tag">Собственный софт и ИИ-системы под бизнес за 1&nbsp;месяц. 50+&nbsp;внедрений и пять своих продуктов в продакшене.</p>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Навигация</div>
-        <ul class="fr-list">
-          <li><a href="/products.html">Продукты</a></li>
-          <li><a href="/cases.html">Кейсы</a></li>
+
+      <div class="f-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="/cases.html">Кейсы (15)</a></li>
+          <li><a href="/products.html">Продукты (5)</a></li>
           <li><a href="/about.html">О себе</a></li>
-          <li><a href="/about.html#contacts">Контакты</a></li>
+          <li><a href="/lessons.html">Разборы неудач</a></li>
         </ul>
       </div>
-      <div class="fr-col">
-        <div class="fr-lbl">Связь</div>
-        <ul class="fr-list">
-          <li><a href="https://t.me/SergChina">Telegram лично</a></li>
-          <li><a href="https://opencowork.ru">opencowork.ru</a></li>
-          <li><a href="https://micmiky.ru">micmiky.ru</a></li>
-          <li><a href="https://ozon-calculator.ru">ozon-calculator.ru</a></li>
+
+      <div class="f-col">
+        <h4>Продукты и связь</h4>
+        <ul>
+          <li><a href="https://ozon-calculator.ru" target="_blank" rel="noopener">Ozon-юнит</a></li>
+          <li><a href="https://llmtokenapi.ru" target="_blank" rel="noopener">LLMTOKENAPI</a></li>
+          <li><a href="/products.html?product=rhythm#products">Ритм (ИИ-Директ)</a></li>
+          <li><a href="https://opencowork.ru" target="_blank" rel="noopener">OpenCowork</a></li>
+          <li><a href="https://micmiky.ru" target="_blank" rel="noopener">Micmiky</a></li>
+          <li><a href="https://t.me/SergChina" target="_blank" rel="noopener">Telegram @SergChina</a></li>
         </ul>
       </div>
-      <div class="fr-col fr-col-end">
-        <div class="fr-quote">«Чем глубже смотришь, тем больше видишь.»</div>
-        <div class="fr-attr mono">рабочий принцип</div>
+
+      <div>
+        <div class="f-quote">«Чем глубже смотришь, тем больше видишь.»</div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>Sparrow&nbsp;· sparrow-ai.tech&nbsp;· 2026&nbsp;· юрлицо SVORG</span>
+      <span>Sparrow · sparrow-ai.tech · 2026 · юрлицо SVORG</span>
+      <span class="mono">С 2023 · основатель Сергей Воробьев</span>
     </div>
   </div>
 </footer>
 
-<script>
-  (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.nav-menu');if(!h||!m)return;
-    h.addEventListener('click',function(){var o=m.classList.toggle('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',o);});
-    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');h.classList.remove('open');h.setAttribute('aria-expanded','false');});});})();
-</script>
-<script src="/motion.js?v=11" defer></script>
 </body>
 </html>
